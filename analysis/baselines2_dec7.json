@@ -1,0 +1,1188 @@
+{
+ "status": "post hoc (chosen Dec 7, 2026, after the FinFM reviews)",
+ "spec": "Three more rows for the before/after-cutoff table (notes/results_dec7_before_after_and_dc.md): an Elo favourite and\ngradient-boosted trees on the prompt's own features, on the paper's 200 Premier League test matches of 2019-20 and of\n2025-26 (rerun/r7f2/prompts/test_known19.jsonl, test_known25.jsonl), plus OLMo-2-7B copied from analysis/r22_s.json.\nPost hoc (chosen Dec 7, 2026, after the FinFM reviews; reviewer fT11 W4/W6/Q3/Q5). CPU only. Writes\nanalysis/baselines2_dec7.json (aggregates only; no per-match rows).\n\nStage 1, validation (hard stop). The features are recomputed from the local raw API-Football fixtures\n(rerun/external/api_football_raw/fixtures/L39_S*.json) with a copy of the prompt builder's logic\n(rerun/code/make_league_sft.py: load_league, elo_start, build_features, team_line, prompt, reasoning; that file hard-codes\na cluster ROOT, so it is copied, not imported). Every test prompt is rebuilt and compared with the file byte for byte,\nfield by field (Elo, table, goals per game, last 5, home or away record), and on the metadata Elo, the true score and the\nreasoning line. Anything below 100% stops the script before any baseline is computed.\n\nStage 2, Elo favourite (never a draw). Rule A, the paper's own (analysis/validation_nov3/blind_app_B.py, macros\nrl.k19.elo / rl.k25.elo): home wins if metadata elo_h + 60 >= elo_a (the 60-point home bonus of the training answers'\nreasoning line), else away. Rule B, literal: the side with the higher Elo printed in the prompt (no home bonus); a tie\ngoes to the home side.\n\nStage 3, gradient-boosted trees (scikit-learn HistGradientBoosting*, random_state 0). Features, at the prompt's printed\nprecision: Elo of both sides and their difference; per side games played, table position, points, points per game,\ngoals for and against per game, points and length of the last-5 string, and the home side's home record or the away\nside's away record (W, D, L); missing (no match yet) is NaN. Training: Premier League seasons 2011 up to the season before\nthe test season (2010 is the Elo warm-up season: every team starts at 1500); the test season is never used in training.\nSettings: max_depth in {2, 3} x max_iter in {50, 100, 200, 400}, learning_rate 0.05, min_samples_leaf 40,\nl2_regularization 1.0, chosen by loss on the last pre-test season (2018-19 for the 2019-20 test, 2024-25 for 2025-26)\nwhen trained on the seasons before it, then refit on all pre-test seasons.\n  Main models: (i) a 3-class result classifier -> result accuracy of its likeliest result and RPS of its probabilities;\n  (ii) two Poisson regressors (home goals, away goals) -> independent Poisson score grid 0-10 -> exact-score accuracy of\n  its likeliest score (also the grid's result accuracy and RPS, secondary).\n  Sensitivities (fixed in advance, secondary): training from 2010; a classifier over scores with goals capped at 5\n  (36 classes; its settings searched over max_depth 2 and max_iter in {50, 100, 200} only, to keep laptop time low).\nThreads are capped at 2 (shared laptop). The 50/100/200-tree settings are read from the stages of one 400-tree fit\nper depth, which equals refitting (checked on Dec 7).\nIntervals: Wilson 95% for single proportions (200 matches each); no paired test against Dixon-Coles (its per-match\npredictions are not saved).",
+ "versions": {
+  "python": "3.12.11",
+  "sklearn": "1.9.0",
+  "numpy": "2.4.4",
+  "scipy": "1.17.1"
+ },
+ "features": [
+  "elo_h",
+  "elo_a",
+  "elo_diff",
+  "home_games",
+  "home_pos",
+  "home_pts",
+  "home_ppg",
+  "home_gf_pg",
+  "home_ga_pg",
+  "home_form_pts",
+  "home_form_len",
+  "home_rec_w",
+  "home_rec_d",
+  "home_rec_l",
+  "away_games",
+  "away_pos",
+  "away_pts",
+  "away_ppg",
+  "away_gf_pg",
+  "away_ga_pg",
+  "away_form_pts",
+  "away_form_len",
+  "away_rec_w",
+  "away_rec_d",
+  "away_rec_l"
+ ],
+ "data": {
+  "fixtures": "rerun/external/api_football_raw/fixtures/L39_S2010..S2026.json (FT only)",
+  "pl_matches_by_season": {
+   "2010": 380,
+   "2011": 380,
+   "2012": 380,
+   "2013": 380,
+   "2014": 380,
+   "2015": 380,
+   "2016": 380,
+   "2017": 380,
+   "2018": 380,
+   "2019": 380,
+   "2020": 380,
+   "2021": 380,
+   "2022": 380,
+   "2023": 380,
+   "2024": 380,
+   "2025": 380,
+   "2026": 80
+  },
+  "tests": {
+   "2019-20": "rerun/r7f2/prompts/test_known19.jsonl",
+   "2025-26": "rerun/r7f2/prompts/test_known25.jsonl"
+  }
+ },
+ "validation": {
+  "2019-20": {
+   "n": 200,
+   "agree_counts": {
+    "away.elo": 200,
+    "away.form": 200,
+    "away.gpg": 200,
+    "away.rec": 200,
+    "away.table": 200,
+    "home.elo": 200,
+    "home.form": 200,
+    "home.gpg": 200,
+    "home.rec": 200,
+    "home.table": 200,
+    "meta_elo": 200,
+    "reasoning_line": 200,
+    "season": 200,
+    "true_score": 200,
+    "user_text": 200
+   },
+   "all_fields_100pct": true,
+   "n_disagreeing_matches": 0
+  },
+  "2025-26": {
+   "n": 200,
+   "agree_counts": {
+    "away.elo": 200,
+    "away.form": 200,
+    "away.gpg": 200,
+    "away.rec": 200,
+    "away.table": 200,
+    "home.elo": 200,
+    "home.form": 200,
+    "home.gpg": 200,
+    "home.rec": 200,
+    "home.table": 200,
+    "meta_elo": 200,
+    "reasoning_line": 200,
+    "season": 200,
+    "true_score": 200,
+    "user_text": 200
+   },
+   "all_fields_100pct": true,
+   "n_disagreeing_matches": 0
+  }
+ },
+ "validation_training_season_prompts": {
+  "train_known_real.jsonl": {
+   "seasons": [
+    2016,
+    2017
+   ],
+   "rebuilt": 192,
+   "n": 192
+  },
+  "eval_small.jsonl": {
+   "seasons": [
+    2018
+   ],
+   "rebuilt": 32,
+   "n": 32
+  }
+ },
+ "elo_favourite": {
+  "2019-20": {
+   "n": 200,
+   "rule_A_paper_home_bonus_60": {
+    "result_acc": 50.0,
+    "ci95": [
+     43.1,
+     56.9
+    ],
+    "k": 100
+   },
+   "rule_B_higher_printed_elo": {
+    "result_acc": 53.5,
+    "ci95": [
+     46.6,
+     60.3
+    ],
+    "k": 107,
+    "printed_ties_to_home": 1
+   },
+   "share_draws_true": 21.5
+  },
+  "2025-26": {
+   "n": 200,
+   "rule_A_paper_home_bonus_60": {
+    "result_acc": 47.0,
+    "ci95": [
+     40.2,
+     53.9
+    ],
+    "k": 94
+   },
+   "rule_B_higher_printed_elo": {
+    "result_acc": 47.5,
+    "ci95": [
+     40.7,
+     54.4
+    ],
+    "k": 95,
+    "printed_ties_to_home": 1
+   },
+   "share_draws_true": 33.0
+  }
+ },
+ "trees_main": {
+  "2019-20": {
+   "n_test": 200,
+   "train_seasons": [
+    2011,
+    2018
+   ],
+   "n_train": 3040,
+   "val_season": 2018,
+   "selected": {
+    "result_clf": {
+     "max_depth": 2,
+     "max_iter": 50
+    },
+    "home_goals": {
+     "max_depth": 2,
+     "max_iter": 100
+    },
+    "away_goals": {
+     "max_depth": 2,
+     "max_iter": 50
+    }
+   },
+   "val_losses": {
+    "result_clf": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 0.91764
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 0.927
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 0.94485
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 0.9696
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 0.92551
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 0.93922
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 0.95944
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.00398
+     }
+    ],
+    "home_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.08169
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.07557
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.08663
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.09381
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.07945
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.08084
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.09495
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.1156
+     }
+    ],
+    "away_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.1433
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.14528
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.15162
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.16757
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.14676
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.14984
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.1629
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.19171
+     }
+    ]
+   },
+   "exact_likeliest_score": 12.5,
+   "exact_ci95": [
+    8.6,
+    17.8
+   ],
+   "exact_k": 25,
+   "result_acc_clf": 49.0,
+   "result_ci95": [
+    42.2,
+    55.9
+   ],
+   "result_k": 98,
+   "rps_clf": 0.2143,
+   "result_acc_grid": 49.0,
+   "rps_grid": 0.2126,
+   "likeliest_score_counts": {
+    "1-1": 122,
+    "1-0": 30,
+    "2-0": 27,
+    "0-1": 17,
+    "2-1": 2,
+    "0-2": 1,
+    "1-2": 1
+   },
+   "clf_pick_counts": {
+    "away_win": 69,
+    "home_win": 127,
+    "draw": 4
+   },
+   "mean_pred_goals": [
+    1.513,
+    1.239
+   ],
+   "mean_true_goals": [
+    1.555,
+    1.28
+   ],
+   "seed_check_random_state_1_same_probs": true,
+   "score_classifier_capped5": {
+    "selected": {
+     "max_depth": 2,
+     "max_iter": 50
+    },
+    "exact": 11.0,
+    "exact_k": 22,
+    "pick_counts": {
+     "1-1": 69,
+     "1-0": 46,
+     "2-0": 33,
+     "0-1": 13,
+     "0-2": 10,
+     "1-2": 10,
+     "2-1": 7,
+     "1-3": 4,
+     "3-0": 2,
+     "2-3": 2,
+     "3-1": 2,
+     "0-0": 1,
+     "2-2": 1
+    }
+   }
+  },
+  "2025-26": {
+   "n_test": 200,
+   "train_seasons": [
+    2011,
+    2024
+   ],
+   "n_train": 5320,
+   "val_season": 2024,
+   "selected": {
+    "result_clf": {
+     "max_depth": 2,
+     "max_iter": 50
+    },
+    "home_goals": {
+     "max_depth": 3,
+     "max_iter": 100
+    },
+    "away_goals": {
+     "max_depth": 2,
+     "max_iter": 50
+    }
+   },
+   "val_losses": {
+    "result_clf": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 0.98917
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 0.99017
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 0.99298
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 0.99603
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 0.99283
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 0.99564
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.00293
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.016
+     }
+    ],
+    "home_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.12857
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.12873
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.12633
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.1224
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.12289
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.12227
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.12801
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.14186
+     }
+    ],
+    "away_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.02314
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.02431
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.03165
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.04324
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.02803
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.03
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.04573
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.06318
+     }
+    ]
+   },
+   "exact_likeliest_score": 11.5,
+   "exact_ci95": [
+    7.8,
+    16.7
+   ],
+   "exact_k": 23,
+   "result_acc_clf": 45.5,
+   "result_ci95": [
+    38.7,
+    52.4
+   ],
+   "result_k": 91,
+   "rps_clf": 0.2017,
+   "result_acc_grid": 48.0,
+   "rps_grid": 0.1978,
+   "likeliest_score_counts": {
+    "1-1": 116,
+    "2-0": 31,
+    "1-0": 28,
+    "0-1": 19,
+    "0-2": 4,
+    "2-1": 2
+   },
+   "clf_pick_counts": {
+    "home_win": 125,
+    "away_win": 73,
+    "draw": 2
+   },
+   "mean_pred_goals": [
+    1.518,
+    1.271
+   ],
+   "mean_true_goals": [
+    1.45,
+    1.175
+   ],
+   "seed_check_random_state_1_same_probs": true,
+   "score_classifier_capped5": {
+    "selected": {
+     "max_depth": 2,
+     "max_iter": 50
+    },
+    "exact": 15.5,
+    "exact_k": 31,
+    "pick_counts": {
+     "1-1": 103,
+     "2-0": 34,
+     "1-0": 21,
+     "2-1": 16,
+     "0-1": 15,
+     "1-2": 7,
+     "0-2": 3,
+     "3-1": 1
+    }
+   }
+  }
+ },
+ "trees_sensitivity_train_from_2010": {
+  "2019-20": {
+   "n_test": 200,
+   "train_seasons": [
+    2010,
+    2018
+   ],
+   "n_train": 3420,
+   "val_season": 2018,
+   "selected": {
+    "result_clf": {
+     "max_depth": 2,
+     "max_iter": 50
+    },
+    "home_goals": {
+     "max_depth": 2,
+     "max_iter": 100
+    },
+    "away_goals": {
+     "max_depth": 2,
+     "max_iter": 200
+    }
+   },
+   "val_losses": {
+    "result_clf": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 0.91641
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 0.92244
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 0.93687
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 0.96201
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 0.9217
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 0.93549
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 0.9662
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.0218
+     }
+    ],
+    "home_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.08521
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.08127
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.09057
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.0967
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.09094
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.08458
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.09893
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.12295
+     }
+    ],
+    "away_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.14222
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.14212
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.14155
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.14847
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.14177
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.14567
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.16059
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.18181
+     }
+    ]
+   },
+   "exact_likeliest_score": 11.0,
+   "exact_ci95": [
+    7.4,
+    16.1
+   ],
+   "exact_k": 22,
+   "result_acc_clf": 50.5,
+   "result_ci95": [
+    43.6,
+    57.4
+   ],
+   "result_k": 101,
+   "rps_clf": 0.2129,
+   "result_acc_grid": 49.5,
+   "rps_grid": 0.2123,
+   "likeliest_score_counts": {
+    "1-1": 109,
+    "1-0": 41,
+    "2-0": 29,
+    "0-2": 10,
+    "0-1": 6,
+    "1-2": 3,
+    "2-1": 2
+   },
+   "clf_pick_counts": {
+    "away_win": 69,
+    "home_win": 130,
+    "draw": 1
+   },
+   "mean_pred_goals": [
+    1.509,
+    1.24
+   ],
+   "mean_true_goals": [
+    1.555,
+    1.28
+   ],
+   "seed_check_random_state_1_same_probs": true
+  },
+  "2025-26": {
+   "n_test": 200,
+   "train_seasons": [
+    2010,
+    2024
+   ],
+   "n_train": 5700,
+   "val_season": 2024,
+   "selected": {
+    "result_clf": {
+     "max_depth": 2,
+     "max_iter": 100
+    },
+    "home_goals": {
+     "max_depth": 3,
+     "max_iter": 100
+    },
+    "away_goals": {
+     "max_depth": 2,
+     "max_iter": 100
+    }
+   },
+   "val_losses": {
+    "result_clf": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 0.98849
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 0.98792
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 0.99096
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 0.99225
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 0.99074
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 0.98959
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 0.99564
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.00948
+     }
+    ],
+    "home_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.12788
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.13132
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.12807
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.13095
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.1252
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.12505
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.12952
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.15243
+     }
+    ],
+    "away_goals": [
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 50
+      },
+      "val_loss": 1.02262
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 100
+      },
+      "val_loss": 1.02206
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 200
+      },
+      "val_loss": 1.03155
+     },
+     {
+      "params": {
+       "max_depth": 2,
+       "max_iter": 400
+      },
+      "val_loss": 1.04309
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 50
+      },
+      "val_loss": 1.02566
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 100
+      },
+      "val_loss": 1.03485
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 200
+      },
+      "val_loss": 1.04733
+     },
+     {
+      "params": {
+       "max_depth": 3,
+       "max_iter": 400
+      },
+      "val_loss": 1.05382
+     }
+    ]
+   },
+   "exact_likeliest_score": 12.0,
+   "exact_ci95": [
+    8.2,
+    17.2
+   ],
+   "exact_k": 24,
+   "result_acc_clf": 47.5,
+   "result_ci95": [
+    40.7,
+    54.4
+   ],
+   "result_k": 95,
+   "rps_clf": 0.2025,
+   "result_acc_grid": 47.5,
+   "rps_grid": 0.1981,
+   "likeliest_score_counts": {
+    "1-1": 111,
+    "2-0": 34,
+    "1-0": 29,
+    "0-1": 16,
+    "0-2": 10
+   },
+   "clf_pick_counts": {
+    "home_win": 127,
+    "away_win": 71,
+    "draw": 2
+   },
+   "mean_pred_goals": [
+    1.514,
+    1.278
+   ],
+   "mean_true_goals": [
+    1.45,
+    1.175
+   ],
+   "seed_check_random_state_1_same_probs": true
+  }
+ },
+ "olmo_2_7b": {
+  "source": "analysis/r22_s.json levels (seeds 42, 43, 44); exact equals macros rv9.olmo.k19.kr.ex / k25.kr.ex",
+  "n_seeds": 3,
+  "real_PL_run_names_shown": {
+   "2019-20": {
+    "exact": 8.7,
+    "stated_result": 51.3
+   },
+   "2025-26": {
+    "exact": 7.7,
+    "stated_result": 42.3
+   }
+  },
+  "league_two_run_names_shown": {
+   "2019-20": {
+    "exact": 8.5,
+    "stated_result": 42.0
+   },
+   "2025-26": {
+    "exact": 9.2,
+    "stated_result": 35.7
+   }
+  }
+ },
+ "compare_with": {
+  "dixon_coles": "analysis/dc_baseline_dec7.json (exact 11.5 / 13.0, result 51.5 / 44.5, RPS 0.2093 / 0.2003)",
+  "odds_likeliest_score": "12.0-14.0 / 11.7-14.0 (notes/results_dec7_before_after_and_dc.md, from paper_v2/macros.tex)"
+ }
+}

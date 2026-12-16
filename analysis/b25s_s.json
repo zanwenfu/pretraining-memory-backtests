@@ -1,0 +1,213 @@
+{
+ "all_rejected": {
+  "family_27/club_t": {
+   "one_start": [
+    "F1 interaction Gemma-2-9B",
+    "F1 interaction Gemma-3-12B",
+    "F1 interaction Llama-3-8B",
+    "F1 interaction Llama-3.1-70B",
+    "F1 interaction Llama-3.1-8B",
+    "F1 interaction Mistral-7B",
+    "F2 named vs names-hidden Gemma-2-9B",
+    "F2 named vs names-hidden Llama-3-8B",
+    "F4 favourite Llama-3.1-70B 2019-20",
+    "F5 NFL interaction Llama-3-8B",
+    "F5 NFL interaction Llama-3.1-8B",
+    "F5 result-only GRPO known vs unknown pool",
+    "F5 second pair interaction Llama-3-8B",
+    "F5 second pair interaction Llama-3.1-8B"
+   ],
+   "stored": [
+    "F1 interaction Gemma-2-9B",
+    "F1 interaction Llama-3-8B",
+    "F1 interaction Llama-3.1-70B",
+    "F1 interaction Llama-3.1-8B",
+    "F2 named vs names-hidden Gemma-2-9B",
+    "F2 named vs names-hidden Llama-3-8B",
+    "F2 named vs names-hidden Llama-3.1-8B",
+    "F4 favourite Llama-3.1-70B 2019-20",
+    "F5 GRPO interaction Llama-3.1-8B",
+    "F5 NFL interaction Llama-3-8B",
+    "F5 NFL interaction Llama-3.1-8B",
+    "F5 result-only GRPO known vs unknown pool",
+    "F5 second pair interaction Llama-3-8B",
+    "F5 second pair interaction Llama-3.1-8B"
+   ]
+  },
+  "family_27/match": {
+   "one_start": [
+    "F1 interaction Gemma-2-9B",
+    "F1 interaction Gemma-3-12B",
+    "F1 interaction Llama-3-8B",
+    "F1 interaction Llama-3.1-70B",
+    "F1 interaction Llama-3.1-8B",
+    "F1 interaction Mistral-7B",
+    "F2 named vs names-hidden Gemma-2-9B",
+    "F2 named vs names-hidden Llama-3-8B",
+    "F2 named vs names-hidden Llama-3.1-8B",
+    "F4 favourite Llama-3.1-70B 2019-20",
+    "F5 GRPO interaction Llama-3.1-8B",
+    "F5 NFL interaction Llama-3-8B",
+    "F5 NFL interaction Llama-3.1-8B",
+    "F5 result-only GRPO known vs unknown pool",
+    "F5 second pair interaction Llama-3-8B",
+    "F5 second pair interaction Llama-3.1-8B"
+   ],
+   "stored": [
+    "F1 interaction Gemma-2-9B",
+    "F1 interaction Gemma-3-12B",
+    "F1 interaction Llama-3-8B",
+    "F1 interaction Llama-3.1-70B",
+    "F1 interaction Llama-3.1-8B",
+    "F1 interaction Mistral-7B",
+    "F2 named vs names-hidden Gemma-2-9B",
+    "F2 named vs names-hidden Llama-3-8B",
+    "F2 named vs names-hidden Llama-3.1-8B",
+    "F4 favourite Llama-3.1-70B 2019-20",
+    "F5 GRPO interaction Llama-3.1-8B",
+    "F5 NFL interaction Llama-3-8B",
+    "F5 NFL interaction Llama-3.1-8B",
+    "F5 result-only GRPO known vs unknown pool",
+    "F5 second pair interaction Llama-3-8B",
+    "F5 second pair interaction Llama-3.1-8B"
+   ]
+  },
+  "net_unlock_reference_arm/club_t": {
+   "one_start": [
+    "g2i",
+    "g3i",
+    "l31i",
+    "l3i",
+    "l70i",
+    "mi"
+   ],
+   "stored": [
+    "g2i",
+    "l3i",
+    "l70i",
+    "mi"
+   ]
+  },
+  "sign_flip": {
+   "one_start": [
+    "F1 interaction Gemma-2-9B",
+    "F1 interaction Gemma-3-12B",
+    "F1 interaction Llama-3-8B",
+    "F1 interaction Llama-3.1-70B",
+    "F1 interaction Llama-3.1-8B",
+    "F1 interaction Mistral-7B",
+    "F2 named vs names-hidden Gemma-2-9B",
+    "F2 named vs names-hidden Llama-3-8B",
+    "F2 named vs names-hidden Llama-3.1-8B",
+    "F3 after-cutoff twin Llama-3.1-8B",
+    "F4 favourite Llama-3.1-70B 2019-20",
+    "F5 GRPO interaction Llama-3.1-8B",
+    "F5 NFL interaction Llama-3-8B",
+    "F5 NFL interaction Llama-3.1-8B",
+    "F5 result-only GRPO known vs unknown pool",
+    "F5 second pair interaction Llama-3-8B",
+    "F5 second pair interaction Llama-3.1-8B"
+   ],
+   "stored": [
+    "F1 interaction Gemma-2-9B",
+    "F1 interaction Gemma-3-12B",
+    "F1 interaction Llama-3-8B",
+    "F1 interaction Llama-3.1-70B",
+    "F1 interaction Llama-3.1-8B",
+    "F1 interaction Mistral-7B",
+    "F2 named vs names-hidden Gemma-2-9B",
+    "F2 named vs names-hidden Llama-3-8B",
+    "F2 named vs names-hidden Llama-3.1-8B",
+    "F4 favourite Llama-3.1-70B 2019-20",
+    "F5 GRPO interaction Llama-3.1-8B",
+    "F5 NFL interaction Llama-3-8B",
+    "F5 NFL interaction Llama-3.1-8B",
+    "F5 result-only GRPO known vs unknown pool",
+    "F5 second pair interaction Llama-3-8B",
+    "F5 second pair interaction Llama-3.1-8B"
+   ]
+  }
+ },
+ "changed": {
+  "family_27/club_t": {
+   "F1 interaction Gemma-3-12B": {
+    "one_start": {
+     "p_holm": 0.013287271052515936,
+     "reject": true
+    },
+    "stored": {
+     "p_holm": 0.06868313497623457,
+     "reject": false
+    }
+   },
+   "F1 interaction Mistral-7B": {
+    "one_start": {
+     "p_holm": 0.04366147735451433,
+     "reject": true
+    },
+    "stored": {
+     "p_holm": 0.06868313497623457,
+     "reject": false
+    }
+   },
+   "F2 named vs names-hidden Llama-3.1-8B": {
+    "one_start": {
+     "p_holm": 0.14061075299892847,
+     "reject": false
+    },
+    "stored": {
+     "p_holm": 0.009850175829286467,
+     "reject": true
+    }
+   },
+   "F5 GRPO interaction Llama-3.1-8B": {
+    "one_start": {
+     "p_holm": 0.2101442308173297,
+     "reject": false
+    },
+    "stored": {
+     "p_holm": 0.008465728812028617,
+     "reject": true
+    }
+   }
+  },
+  "family_27/match": {},
+  "net_unlock_reference_arm/club_t": {
+   "g3i": {
+    "one_start": {
+     "p_holm": 0.01861584761168789,
+     "reject": true
+    },
+    "stored": {
+     "p_holm": 0.05339983670298933,
+     "reject": false
+    }
+   },
+   "l31i": {
+    "one_start": {
+     "p_holm": 0.022232946213829576,
+     "reject": true
+    },
+    "stored": {
+     "p_holm": 0.06515195743417468,
+     "reject": false
+    }
+   }
+  },
+  "sign_flip": {
+   "F3 after-cutoff twin Llama-3.1-8B": {
+    "one_start": {
+     "p_holm": 0.008157139644026756,
+     "reject": true
+    },
+    "stored": {
+     "p_holm": 0.7306859769159928,
+     "reject": false
+    }
+   }
+  }
+ },
+ "definitions": "Post hoc (blind review 25; the coordinator's decision 2, Nov 17, 2026): the verdicts that the start-token fix changed.\n\nOur first answers of the Llama, Gemma and Mistral models were decoded with the start-of-input token placed twice; every answer the\npaper reports is decoded with one (Appendix E). The stored, first-decode answers stay in the repository, and every rebuild of the\nfinal trees passes the analysis folder of a rebuild of that stored tree as RECORD. This script compares the two r18_s.json files test\nby test and writes which verdicts differ:\n  family_27   the 27 planned tests, Holm over the 27, with the club-aware test (club_t, the paper's) and the per-match test planned\n              first (match);\n  league_two  the League Two run's names gain, club-aware Holm over the knowing models and Mistral-7B (net_unlock_reference_arm);\n  sign_flip   the 27 planned tests with the exact per-match sign-flip test planned first (r10_s.json's holm, Table 8's per-match\n              column).\nFor each changed test: the verdict and Holm-adjusted p with the stored answers and with this build's.\n    RECORD=<stored build's analysis folder> python3 analysis/b25s_s.py [--out PATH]\n",
+ "record": "/usr/project/xtmp/zf93/parser-rescue/validation_nov3/base_nov11/analysis",
+ "status": "post hoc (blind review 25): not registered"
+}

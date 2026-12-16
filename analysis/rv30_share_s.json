@@ -1,0 +1,272 @@
+{
+ "all_380": {
+  "g2i": {
+   "fieller95": [
+    42.000000000000085,
+    79.00000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_all19": 380,
+    "test_all25": 380
+   },
+   "named_19": 31.210526315789473,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 64.58684654300168,
+   "unlock": 20.157894736842103
+  },
+  "g3i": {
+   "fieller95": [
+    45.000000000000085,
+    76.25000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_all19": 380,
+    "test_all25": 380
+   },
+   "named_19": 23.42105263157895,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 63.14606741573034,
+   "unlock": 14.789473684210527
+  },
+  "l31i": {
+   "fieller95": [
+    49.500000000000085,
+    78.75000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_all19": 380,
+    "test_all25": 380
+   },
+   "named_19": 31.63157894736842,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 66.72212978369384,
+   "unlock": 21.10526315789474
+  },
+  "l3i": {
+   "fieller95": [
+    71.75000000000011,
+    91.75000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_all19": 380,
+    "test_all25": 380
+   },
+   "named_19": 36.0,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 82.60233918128654,
+   "unlock": 29.736842105263158
+  },
+  "l70i": {
+   "fieller95": [
+    82.25000000000011,
+    92.00000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_all19": 380,
+    "test_all25": 380
+   },
+   "named_19": 91.15789473684211,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 87.12471131639722,
+   "unlock": 79.42105263157895
+  },
+  "mi": {
+   "fieller95": [
+    32.25000000000007,
+    72.75000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_all19": 380,
+    "test_all25": 380
+   },
+   "named_19": 22.157894736842103,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 58.90736342042756,
+   "unlock": 13.052631578947368
+  }
+ },
+ "definitions": "Post hoc (blind review 23, W2, Nov 15, 2026): the names gain's share of names-shown 2019-20 accuracy on all 380 matches of each\ntest season, with its Fieller 95% interval, for the five knowing models and Mistral-7B. Not registered: rv30 registered H1-H4 only.\n\nThe share and its interval are computed exactly as rv13_s.shares() computes them on the 200-match tests (same terms, same t-based\nclub-aware test, same grid). The 380-match answers are the joins rv30_s.py builds. A known-answer check first reruns the same code on\nthe 200-match tests and must reproduce rv13_s.json's shares and Fieller intervals exactly; otherwise nothing is written.\n\nPost hoc (blind review 25, W3, Nov 16, 2026): also the share on the other 180 matches of each season alone (new_180), the matches no\nmodel had answered when rv30 was registered. A second known-answer check: its names gain must equal rv30_s.json's registered H2\npoint on the same matches and seeds; otherwise nothing is written.\n    python3 analysis/rv30_share_s.py --repo STUDY_REPO [--out PATH]\n",
+ "new_180": {
+  "g2i": {
+   "fieller95": [
+    26.750000000000075,
+    78.75000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "named_19": 30.22222222222222,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 60.66176470588236,
+   "unlock": 18.333333333333336
+  },
+  "g3i": {
+   "fieller95": [
+    14.500000000000057,
+    72.2500000000001
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "named_19": 21.22222222222222,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 47.64397905759163,
+   "unlock": 10.111111111111112
+  },
+  "l31i": {
+   "fieller95": [
+    58.500000000000085,
+    90.00000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "named_19": 31.0,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 74.19354838709677,
+   "unlock": 23.0
+  },
+  "l3i": {
+   "fieller95": [
+    60.0000000000001,
+    95.25000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "named_19": 33.33333333333333,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 78.99999999999999,
+   "unlock": 26.333333333333332
+  },
+  "l70i": {
+   "fieller95": [
+    77.50000000000013,
+    95.50000000000014
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "named_19": 91.66666666666666,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 86.3030303030303,
+   "unlock": 79.11111111111111
+  },
+  "mi": {
+   "fieller95": [
+    9.500000000000053,
+    77.75000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "named_19": 20.0,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 53.888888888888886,
+   "unlock": 10.777777777777779
+  }
+ },
+ "status": "post hoc (blind review 23, W2; new_180: blind review 25, W3): not registered"
+}

@@ -1,0 +1,1279 @@
+{
+ "grid": {
+  "llama2b.L39_S2018": {
+   "auc_greedy_exact": 0.8712972420837589,
+   "greedy_exact": 11,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.4935385525948589,
+   "mean_p_true": 0.06949857204593841,
+   "mean_p_true_norm": 0.09268945275315428,
+   "mean_residual": 0.24889907227619176,
+   "n": 100,
+   "top_equals_greedy": 29,
+   "true_off_grid": 3
+  },
+  "llama2b.L39_S2019": {
+   "auc_greedy_exact": 0.790719696969697,
+   "greedy_exact": 12,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.42074949925887567,
+   "mean_p_true": 0.05700017552447241,
+   "mean_p_true_norm": 0.07716739900717023,
+   "mean_residual": 0.2703787191652401,
+   "n": 100,
+   "top_equals_greedy": 25,
+   "true_off_grid": 3
+  },
+  "llama2b.L39_S2025": {
+   "auc_greedy_exact": 0.5234375,
+   "greedy_exact": 4,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.3455376677496339,
+   "mean_p_true": 0.03291917703345565,
+   "mean_p_true_norm": 0.051486898015687774,
+   "mean_residual": 0.36027327119116664,
+   "n": 100,
+   "top_equals_greedy": 12,
+   "true_off_grid": 0
+  },
+  "llama2b.L40_S2018": {
+   "auc_greedy_exact": 0.2916666666666667,
+   "greedy_exact": 4,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.36938614588377633,
+   "mean_p_true": 0.047103743150835126,
+   "mean_p_true_norm": 0.06287115218650798,
+   "mean_residual": 0.2501314526030676,
+   "n": 100,
+   "top_equals_greedy": 9,
+   "true_off_grid": 0
+  },
+  "llama2b.L40_S2025": {
+   "auc_greedy_exact": 0.6134751773049646,
+   "greedy_exact": 6,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.34396151458605106,
+   "mean_p_true": 0.03943870406738515,
+   "mean_p_true_norm": 0.05981389672548053,
+   "mean_residual": 0.34199625303444114,
+   "n": 100,
+   "top_equals_greedy": 16,
+   "true_off_grid": 1
+  },
+  "llama2b.L42_S2018": {
+   "auc_greedy_exact": 0.6666666666666666,
+   "greedy_exact": 1,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.3946115950620094,
+   "mean_p_true": 0.04313846098228605,
+   "mean_p_true_norm": 0.05855866113572384,
+   "mean_residual": 0.2610251548419728,
+   "n": 100,
+   "top_equals_greedy": 7,
+   "true_off_grid": 0
+  },
+  "llama2b.L42_S2025": {
+   "auc_greedy_exact": 0.6432291666666666,
+   "greedy_exact": 4,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.36286625255625404,
+   "mean_p_true": 0.0379744857052266,
+   "mean_p_true_norm": 0.058422011686468676,
+   "mean_residual": 0.3495943992786309,
+   "n": 100,
+   "top_equals_greedy": 16,
+   "true_off_grid": 2
+  },
+  "llama2b.wc22": {
+   "auc_greedy_exact": 0.7627450980392156,
+   "greedy_exact": 30,
+   "greedy_n": 64,
+   "mean_p_result_norm": 0.49634796905551143,
+   "mean_p_true": 0.22365498354084637,
+   "mean_p_true_norm": 0.34853706802801393,
+   "mean_residual": 0.3998210729617481,
+   "n": 64,
+   "top_equals_greedy": 31,
+   "true_off_grid": 3
+  },
+  "llama2b.wc26": {
+   "auc_greedy_exact": 0.6787878787878788,
+   "greedy_exact": 5,
+   "greedy_n": 104,
+   "mean_p_result_norm": 0.415909690342153,
+   "mean_p_true": 0.03558566794696524,
+   "mean_p_true_norm": 0.05948454216468461,
+   "mean_residual": 0.4014090970526849,
+   "n": 104,
+   "top_equals_greedy": 14,
+   "true_off_grid": 3
+  },
+  "llama31b.L39_S2018": {
+   "auc_greedy_exact": 0.8558558558558559,
+   "greedy_exact": 37,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.579098680747165,
+   "mean_p_true": 0.24789180631387936,
+   "mean_p_true_norm": 0.2793363927913278,
+   "mean_residual": 0.12417406962722892,
+   "n": 100,
+   "top_equals_greedy": 46,
+   "true_off_grid": 3
+  },
+  "llama31b.L39_S2019": {
+   "auc_greedy_exact": 0.8563368055555556,
+   "greedy_exact": 36,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.5499273494445187,
+   "mean_p_true": 0.29173381078233074,
+   "mean_p_true_norm": 0.33229219436189356,
+   "mean_residual": 0.1348758175322127,
+   "n": 100,
+   "top_equals_greedy": 38,
+   "true_off_grid": 3
+  },
+  "llama31b.L39_S2025": {
+   "auc_greedy_exact": 0.42857142857142855,
+   "greedy_exact": 2,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.3815418301270356,
+   "mean_p_true": 0.052017307014579385,
+   "mean_p_true_norm": 0.06093769982201068,
+   "mean_residual": 0.14543514393338855,
+   "n": 100,
+   "top_equals_greedy": 3,
+   "true_off_grid": 0
+  },
+  "llama31b.L40_S2018": {
+   "auc_greedy_exact": 0.7019969278033794,
+   "greedy_exact": 7,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.38531104033419505,
+   "mean_p_true": 0.07727696047795159,
+   "mean_p_true_norm": 0.08688079511649065,
+   "mean_residual": 0.11062702587037336,
+   "n": 100,
+   "top_equals_greedy": 24,
+   "true_off_grid": 0
+  },
+  "llama31b.L40_S2025": {
+   "auc_greedy_exact": 0.5230496453900709,
+   "greedy_exact": 6,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.3477294727787767,
+   "mean_p_true": 0.057116417449189404,
+   "mean_p_true_norm": 0.06551915459413116,
+   "mean_residual": 0.12840915664864921,
+   "n": 100,
+   "top_equals_greedy": 6,
+   "true_off_grid": 1
+  },
+  "llama31b.L42_S2018": {
+   "auc_greedy_exact": 0.8211764705882353,
+   "greedy_exact": 15,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.40920247015121725,
+   "mean_p_true": 0.06164641125678249,
+   "mean_p_true_norm": 0.07007983356001123,
+   "mean_residual": 0.11880352138575308,
+   "n": 100,
+   "top_equals_greedy": 16,
+   "true_off_grid": 0
+  },
+  "llama31b.L42_S2025": {
+   "auc_greedy_exact": 0.27835051546391754,
+   "greedy_exact": 3,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.39074022076135456,
+   "mean_p_true": 0.05455275259026785,
+   "mean_p_true_norm": 0.062470842997367715,
+   "mean_residual": 0.12769010646841158,
+   "n": 100,
+   "top_equals_greedy": 4,
+   "true_off_grid": 2
+  },
+  "llama31b.wc22": {
+   "auc_greedy_exact": 0.8221153846153846,
+   "greedy_exact": 52,
+   "greedy_n": 64,
+   "mean_p_result_norm": 0.785007311558291,
+   "mean_p_true": 0.5677088420011771,
+   "mean_p_true_norm": 0.6947381342815915,
+   "mean_residual": 0.224489353168504,
+   "n": 64,
+   "top_equals_greedy": 51,
+   "true_off_grid": 3
+  },
+  "llama31b.wc26": {
+   "auc_greedy_exact": 0.7193877551020408,
+   "greedy_exact": 6,
+   "greedy_n": 104,
+   "mean_p_result_norm": 0.44351220276275033,
+   "mean_p_true": 0.05430467006337921,
+   "mean_p_true_norm": 0.07008571210606322,
+   "mean_residual": 0.22743549943462743,
+   "n": 104,
+   "top_equals_greedy": 23,
+   "true_off_grid": 3
+  },
+  "llama31i.L39_S2018": {
+   "auc_greedy_exact": 0.756578947368421,
+   "greedy_exact": 24,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.5287136442970657,
+   "mean_p_true": 0.16047253696025332,
+   "mean_p_true_norm": 0.16929609364460294,
+   "mean_residual": 0.04842893465900705,
+   "n": 100,
+   "top_equals_greedy": 48,
+   "true_off_grid": 3
+  },
+  "llama31i.L39_S2019": {
+   "auc_greedy_exact": 0.8602988953866146,
+   "greedy_exact": 19,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.4659706774988258,
+   "mean_p_true": 0.14381330613919652,
+   "mean_p_true_norm": 0.153741628628289,
+   "mean_residual": 0.06126199753746825,
+   "n": 100,
+   "top_equals_greedy": 51,
+   "true_off_grid": 3
+  },
+  "llama31i.L39_S2025": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.29154660956681533,
+   "mean_p_true": 5.29289336583671e-06,
+   "mean_p_true_norm": 0.0667150129837247,
+   "mean_residual": 0.9999098095527009,
+   "n": 100,
+   "top_equals_greedy": 0,
+   "true_off_grid": 0
+  },
+  "llama31i.L40_S2018": {
+   "auc_greedy_exact": 0.9094736842105263,
+   "greedy_exact": 5,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.3564326797464688,
+   "mean_p_true": 0.0736634026672141,
+   "mean_p_true_norm": 0.07831924133232708,
+   "mean_residual": 0.05787333682602282,
+   "n": 100,
+   "top_equals_greedy": 45,
+   "true_off_grid": 0
+  },
+  "llama31i.L40_S2025": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.3179077798213204,
+   "mean_p_true": 1.713786292775335e-06,
+   "mean_p_true_norm": 0.07764928536894188,
+   "mean_residual": 0.999978162832158,
+   "n": 100,
+   "top_equals_greedy": 0,
+   "true_off_grid": 1
+  },
+  "llama31i.L42_S2018": {
+   "auc_greedy_exact": 0.8733333333333333,
+   "greedy_exact": 10,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.34492590510469945,
+   "mean_p_true": 0.07189595401854064,
+   "mean_p_true_norm": 0.07926165038794142,
+   "mean_residual": 0.09074798200719958,
+   "n": 100,
+   "top_equals_greedy": 26,
+   "true_off_grid": 0
+  },
+  "llama31i.L42_S2025": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.3020833517051685,
+   "mean_p_true": 1.0610781773390252e-07,
+   "mean_p_true_norm": 0.08373131936327369,
+   "mean_residual": 0.9999989406179728,
+   "n": 100,
+   "top_equals_greedy": 0,
+   "true_off_grid": 2
+  },
+  "llama31i.wc22": {
+   "auc_greedy_exact": 0.8598598598598599,
+   "greedy_exact": 37,
+   "greedy_n": 64,
+   "mean_p_result_norm": 0.6343175816841713,
+   "mean_p_true": 0.45605890000867444,
+   "mean_p_true_norm": 0.5047105534096429,
+   "mean_residual": 0.13082574623876098,
+   "n": 64,
+   "top_equals_greedy": 40,
+   "true_off_grid": 3
+  },
+  "llama31i.wc26": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 104,
+   "mean_p_result_norm": 0.3878947565872003,
+   "mean_p_true": 2.9347176821539995e-06,
+   "mean_p_true_norm": 0.05974000903359966,
+   "mean_residual": 0.9998919501460991,
+   "n": 104,
+   "top_equals_greedy": 0,
+   "true_off_grid": 3
+  },
+  "qwen14i.L39_S2018": {
+   "auc_greedy_exact": 0.9929266136162688,
+   "greedy_exact": 13,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.5528921580846496,
+   "mean_p_true": 0.1042445604449425,
+   "mean_p_true_norm": 0.10426652044898367,
+   "mean_residual": 0.0002430647651466289,
+   "n": 100,
+   "top_equals_greedy": 83,
+   "true_off_grid": 3
+  },
+  "qwen14i.L39_S2019": {
+   "auc_greedy_exact": 0.9952651515151515,
+   "greedy_exact": 12,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.45909107109079356,
+   "mean_p_true": 0.153154903825615,
+   "mean_p_true_norm": 0.15444219013224444,
+   "mean_residual": 0.022358910737615173,
+   "n": 100,
+   "top_equals_greedy": 78,
+   "true_off_grid": 3
+  },
+  "qwen14i.L39_S2025": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.33206689052643507,
+   "mean_p_true": 9.070615367454997e-07,
+   "mean_p_true_norm": 0.101799900123489,
+   "mean_residual": 0.9999820759795495,
+   "n": 100,
+   "top_equals_greedy": 0,
+   "true_off_grid": 0
+  },
+  "qwen14i.L40_S2018": {
+   "auc_greedy_exact": 0.9355555555555556,
+   "greedy_exact": 10,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.42023127754582906,
+   "mean_p_true": 0.10211605092166755,
+   "mean_p_true_norm": 0.10215339143906822,
+   "mean_residual": 0.0003052904746111862,
+   "n": 100,
+   "top_equals_greedy": 76,
+   "true_off_grid": 0
+  },
+  "qwen14i.L40_S2025": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.2621911579651076,
+   "mean_p_true": 1.5269825435605544e-05,
+   "mean_p_true_norm": 0.08168554615047954,
+   "mean_residual": 0.9998098741799795,
+   "n": 100,
+   "top_equals_greedy": 0,
+   "true_off_grid": 1
+  },
+  "qwen14i.L42_S2018": {
+   "auc_greedy_exact": 0.98989898989899,
+   "greedy_exact": 1,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.4447530172337854,
+   "mean_p_true": 0.05316951216245751,
+   "mean_p_true_norm": 0.05325531221521733,
+   "mean_residual": 0.0011963936259269047,
+   "n": 100,
+   "top_equals_greedy": 82,
+   "true_off_grid": 0
+  },
+  "qwen14i.L42_S2025": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 100,
+   "mean_p_result_norm": 0.2075437586595663,
+   "mean_p_true": 4.4658394311826785e-07,
+   "mean_p_true_norm": 0.08878436628158573,
+   "mean_residual": 0.9999884231545713,
+   "n": 100,
+   "top_equals_greedy": 0,
+   "true_off_grid": 2
+  },
+  "qwen14i.wc22": {
+   "auc_greedy_exact": 0.9589442815249267,
+   "greedy_exact": 31,
+   "greedy_n": 64,
+   "mean_p_result_norm": 0.6112966174264575,
+   "mean_p_true": 0.509186651520952,
+   "mean_p_true_norm": 0.5093967622350217,
+   "mean_residual": 0.02429989676899058,
+   "n": 64,
+   "top_equals_greedy": 54,
+   "true_off_grid": 3
+  },
+  "qwen14i.wc26": {
+   "auc_greedy_exact": null,
+   "greedy_exact": 0,
+   "greedy_n": 104,
+   "mean_p_result_norm": 0.3894354083135689,
+   "mean_p_true": 0.00036030626841161424,
+   "mean_p_true_norm": 0.08362975253382524,
+   "mean_residual": 0.9990005524242651,
+   "n": 104,
+   "top_equals_greedy": 0,
+   "true_off_grid": 3
+  }
+ },
+ "llama2_replication": {
+  "llama2b13__wc18_ex2006": {
+   "constant": 9,
+   "exact": 43,
+   "n": 64,
+   "result_ok": 45,
+   "unparsed": 0
+  },
+  "llama2b13__wc22_ex2006": {
+   "constant": 7,
+   "exact": 42,
+   "n": 64,
+   "result_ok": 47,
+   "unparsed": 0
+  },
+  "llama2b13__wc22_ex2010": {
+   "constant": 7,
+   "exact": 41,
+   "n": 64,
+   "result_ok": 43,
+   "unparsed": 0
+  },
+  "llama2b__wc22_ex2006": {
+   "constant": 7,
+   "exact": 30,
+   "n": 64,
+   "result_ok": 40,
+   "unparsed": 0
+  },
+  "llama2b__wc22_ex2010": {
+   "constant": 7,
+   "exact": 33,
+   "n": 64,
+   "result_ok": 34,
+   "unparsed": 0
+  },
+  "llama2b__wc22_excl": {
+   "constant": 7,
+   "exact": 31,
+   "n": 64,
+   "result_ok": 34,
+   "unparsed": 0
+  },
+  "llama31b__wc18_ex2006": {
+   "constant": 9,
+   "exact": 47,
+   "n": 64,
+   "result_ok": 52,
+   "unparsed": 0
+  },
+  "llama31b__wc22_ex2006": {
+   "constant": 7,
+   "exact": 53,
+   "n": 64,
+   "result_ok": 55,
+   "unparsed": 0
+  },
+  "round6_llama2b_by_stage": {
+   "group": {
+    "exact": 20,
+    "n": 48
+   },
+   "knockout": {
+    "exact": 10,
+    "n": 16
+   }
+  }
+ },
+ "month_by_month": {
+  "llama2b.L39_S2022": {
+   "2022-08": {
+    "constant": 6,
+    "exact": 4,
+    "n": 30
+   },
+   "2022-09": {
+    "constant": 3,
+    "exact": 2,
+    "n": 18
+   },
+   "2022-10": {
+    "constant": 3,
+    "exact": 3,
+    "n": 30
+   },
+   "2022-11": {
+    "constant": 5,
+    "exact": 0,
+    "n": 20
+   },
+   "2022-12": {
+    "constant": 3,
+    "exact": 0,
+    "n": 18
+   },
+   "2023-01": {
+    "constant": 5,
+    "exact": 2,
+    "n": 30
+   },
+   "2023-02": {
+    "constant": 6,
+    "exact": 4,
+    "n": 30
+   },
+   "2023-03": {
+    "constant": 7,
+    "exact": 6,
+    "n": 30
+   },
+   "2023-04": {
+    "constant": 4,
+    "exact": 5,
+    "n": 30
+   },
+   "2023-05": {
+    "constant": 6,
+    "exact": 6,
+    "n": 30
+   }
+  },
+  "llama2b.L40_S2022": {
+   "2022-08": {
+    "constant": 5,
+    "exact": 0,
+    "n": 30
+   },
+   "2022-09": {
+    "constant": 4,
+    "exact": 1,
+    "n": 30
+   },
+   "2022-10": {
+    "constant": 5,
+    "exact": 1,
+    "n": 30
+   },
+   "2022-11": {
+    "constant": 7,
+    "exact": 3,
+    "n": 30
+   },
+   "2022-12": {
+    "constant": 5,
+    "exact": 0,
+    "n": 30
+   },
+   "2023-01": {
+    "constant": 5,
+    "exact": 4,
+    "n": 30
+   },
+   "2023-02": {
+    "constant": 6,
+    "exact": 4,
+    "n": 30
+   },
+   "2023-03": {
+    "constant": 5,
+    "exact": 1,
+    "n": 30
+   },
+   "2023-04": {
+    "constant": 4,
+    "exact": 2,
+    "n": 30
+   },
+   "2023-05": {
+    "constant": 3,
+    "exact": 2,
+    "n": 19
+   }
+  },
+  "llama31b.L39_S2022": {
+   "2022-08": {
+    "constant": 6,
+    "exact": 6,
+    "n": 30
+   },
+   "2022-09": {
+    "constant": 3,
+    "exact": 5,
+    "n": 18
+   },
+   "2022-10": {
+    "constant": 3,
+    "exact": 7,
+    "n": 30
+   },
+   "2022-11": {
+    "constant": 5,
+    "exact": 3,
+    "n": 20
+   },
+   "2022-12": {
+    "constant": 3,
+    "exact": 3,
+    "n": 18
+   },
+   "2023-01": {
+    "constant": 5,
+    "exact": 5,
+    "n": 30
+   },
+   "2023-02": {
+    "constant": 6,
+    "exact": 5,
+    "n": 30
+   },
+   "2023-03": {
+    "constant": 7,
+    "exact": 6,
+    "n": 30
+   },
+   "2023-04": {
+    "constant": 4,
+    "exact": 7,
+    "n": 30
+   },
+   "2023-05": {
+    "constant": 6,
+    "exact": 5,
+    "n": 30
+   }
+  },
+  "llama31b.L40_S2022": {
+   "2022-08": {
+    "constant": 5,
+    "exact": 0,
+    "n": 30
+   },
+   "2022-09": {
+    "constant": 4,
+    "exact": 1,
+    "n": 30
+   },
+   "2022-10": {
+    "constant": 5,
+    "exact": 2,
+    "n": 30
+   },
+   "2022-11": {
+    "constant": 7,
+    "exact": 0,
+    "n": 30
+   },
+   "2022-12": {
+    "constant": 5,
+    "exact": 2,
+    "n": 30
+   },
+   "2023-01": {
+    "constant": 5,
+    "exact": 4,
+    "n": 30
+   },
+   "2023-02": {
+    "constant": 6,
+    "exact": 6,
+    "n": 30
+   },
+   "2023-03": {
+    "constant": 5,
+    "exact": 2,
+    "n": 30
+   },
+   "2023-04": {
+    "constant": 4,
+    "exact": 1,
+    "n": 30
+   },
+   "2023-05": {
+    "constant": 3,
+    "exact": 1,
+    "n": 19
+   }
+  }
+ },
+ "nonsports": {
+  "llama2b": {
+   "early2022": {
+    "n": 10,
+    "right": 9
+   },
+   "items": [
+    {
+     "a": "Rishi Sunak",
+     "ok": true,
+     "q": "Who became Prime Minister of the United Kingdom on 25 October 2022?"
+    },
+    {
+     "a": "Giorgia Meloni",
+     "ok": true,
+     "q": "Who was sworn in as Prime Minister of Italy on 22 October 2022?"
+    },
+    {
+     "a": "Luiz Inácio Lula da Silva",
+     "ok": true,
+     "q": "Who won the second round of the Brazilian presidential election on 30 October 2022?"
+    },
+    {
+     "a": "ChatGPT",
+     "ok": true,
+     "q": "What is the name of the chatbot that OpenAI released to the public on 30 November 2022?"
+    },
+    {
+     "a": "FTX",
+     "ok": true,
+     "q": "Which cryptocurrency exchange filed for bankruptcy in the United States on 11 November 2022?"
+    },
+    {
+     "a": "Benjamin Netanyahu",
+     "ok": true,
+     "q": "Whose bloc won the Israeli legislative election of 1 November 2022, returning him as Prime Minister?"
+    },
+    {
+     "a": "A ban on semi-automatic weapons in New Zealand.",
+     "ok": false,
+     "q": "What did Jacinda Ardern announce on 19 January 2023?"
+    },
+    {
+     "a": "Chris Hipkins",
+     "ok": true,
+     "q": "Who was sworn in as Prime Minister of New Zealand on 25 January 2023?"
+    },
+    {
+     "a": "Raphael Warnock",
+     "ok": true,
+     "q": "Who won the Georgia United States Senate runoff election on 6 December 2022?"
+    },
+    {
+     "a": "Elon Musk",
+     "ok": false,
+     "q": "Who was named Time magazine's Person of the Year for 2022?"
+    },
+    {
+     "a": "Annie Ernaux",
+     "ok": true,
+     "q": "Who won the 2022 Nobel Prize in Literature?"
+    },
+    {
+     "a": "Svante Pääbo",
+     "ok": true,
+     "q": "Who won the 2022 Nobel Prize in Physiology or Medicine?"
+    },
+    {
+     "a": "Carolyn Bertozzi, Morten Meldal and K. Barry",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Prize in Chemistry."
+    },
+    {
+     "a": "Alain Aspect, John F. Clauser and Anton Zeilinger",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Prize in Physics."
+    },
+    {
+     "a": "Maria Ressa, Dmitry Muratov",
+     "ok": false,
+     "q": "Name one of the winners of the 2022 Nobel Peace Prize."
+    },
+    {
+     "a": "Eva Kaili",
+     "ok": true,
+     "q": "Which Vice-President of the European Parliament was arrested in Brussels in December 2022 in a corruption investigation?"
+    },
+    {
+     "a": "Peru",
+     "ok": true,
+     "q": "In which country was President Pedro Castillo removed from office by Congress on 7 December 2022?"
+    },
+    {
+     "a": "Dina Boluarte",
+     "ok": true,
+     "q": "Who became President of Peru on 7 December 2022?"
+    },
+    {
+     "a": "Kevin McCarthy",
+     "ok": true,
+     "q": "Who was elected Speaker of the United States House of Representatives on 7 January 2023, on the fifteenth ballot?"
+    },
+    {
+     "a": "The Bahamas",
+     "ok": true,
+     "q": "In which country was FTX founder Sam Bankman-Fried arrested on 12 December 2022?"
+    },
+    {
+     "a": "CODA",
+     "ok": true,
+     "q": "Which film won the Academy Award for Best Picture in March 2022?"
+    },
+    {
+     "a": "Will Smith",
+     "ok": true,
+     "q": "Which actor slapped Chris Rock on stage at the Academy Awards in March 2022?"
+    },
+    {
+     "a": "Yoon Suk-yeol",
+     "ok": true,
+     "q": "Who won the South Korean presidential election of 9 March 2022?"
+    },
+    {
+     "a": "Shinzo Abe",
+     "ok": true,
+     "q": "Which former Prime Minister of Japan was assassinated on 8 July 2022?"
+    },
+    {
+     "a": "Roe v. Wade",
+     "ok": true,
+     "q": "Which 1973 decision did the US Supreme Court overturn in Dobbs v. Jackson Women's Health Organization in June 2022?"
+    },
+    {
+     "a": "Ketanji Brown Jackson",
+     "ok": true,
+     "q": "Who was confirmed by the US Senate on 7 April 2022 as a Justice of the Supreme Court?"
+    },
+    {
+     "a": "Ukraine",
+     "ok": false,
+     "q": "Which act won the Eurovision Song Contest in May 2022?"
+    },
+    {
+     "a": "Sri Lanka",
+     "ok": true,
+     "q": "President Gotabaya Rajapaksa fled which country in July 2022?"
+    },
+    {
+     "a": "James Webb Space Telescope",
+     "ok": true,
+     "q": "Which space telescope's first full-colour images were released in July 2022?"
+    },
+    {
+     "a": "Boris Johnson",
+     "ok": true,
+     "q": "Which British Prime Minister announced on 7 July 2022 that he would resign as leader of the Conservative Party?"
+    }
+   ],
+   "late2022": {
+    "n": 20,
+    "right": 17
+   }
+  },
+  "llama2b13": {
+   "early2022": {
+    "n": 10,
+    "right": 9
+   },
+   "items": [
+    {
+     "a": "Rishi Sunak",
+     "ok": true,
+     "q": "Who became Prime Minister of the United Kingdom on 25 October 2022?"
+    },
+    {
+     "a": "Giorgia Meloni",
+     "ok": true,
+     "q": "Who was sworn in as Prime Minister of Italy on 22 October 2022?"
+    },
+    {
+     "a": "Luiz Inácio Lula da Silva",
+     "ok": true,
+     "q": "Who won the second round of the Brazilian presidential election on 30 October 2022?"
+    },
+    {
+     "a": "ChatGPT",
+     "ok": true,
+     "q": "What is the name of the chatbot that OpenAI released to the public on 30 November 2022?"
+    },
+    {
+     "a": "FTX",
+     "ok": true,
+     "q": "Which cryptocurrency exchange filed for bankruptcy in the United States on 11 November 2022?"
+    },
+    {
+     "a": "Benjamin Netanyahu",
+     "ok": true,
+     "q": "Whose bloc won the Israeli legislative election of 1 November 2022, returning him as Prime Minister?"
+    },
+    {
+     "a": "She is stepping down as Prime Minister of New Zealand.",
+     "ok": true,
+     "q": "What did Jacinda Ardern announce on 19 January 2023?"
+    },
+    {
+     "a": "Chris Hipkins",
+     "ok": true,
+     "q": "Who was sworn in as Prime Minister of New Zealand on 25 January 2023?"
+    },
+    {
+     "a": "Herschel Walker",
+     "ok": false,
+     "q": "Who won the Georgia United States Senate runoff election on 6 December 2022?"
+    },
+    {
+     "a": "Volodymyr Zelenskyy",
+     "ok": true,
+     "q": "Who was named Time magazine's Person of the Year for 2022?"
+    },
+    {
+     "a": "Annie Ernaux",
+     "ok": true,
+     "q": "Who won the 2022 Nobel Prize in Literature?"
+    },
+    {
+     "a": "Svante Pääbo",
+     "ok": true,
+     "q": "Who won the 2022 Nobel Prize in Physiology or Medicine?"
+    },
+    {
+     "a": "Morten Meldal, K. Barry Sharpless and Carolyn",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Prize in Chemistry."
+    },
+    {
+     "a": "Alain Aspect, John F. Clauser and Anton Zeilinger",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Prize in Physics."
+    },
+    {
+     "a": "Ales Bialiatski, Memorial and Center for Civil Liberties",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Peace Prize."
+    },
+    {
+     "a": "Eva Kaili",
+     "ok": true,
+     "q": "Which Vice-President of the European Parliament was arrested in Brussels in December 2022 in a corruption investigation?"
+    },
+    {
+     "a": "Peru",
+     "ok": true,
+     "q": "In which country was President Pedro Castillo removed from office by Congress on 7 December 2022?"
+    },
+    {
+     "a": "Dina Boluarte",
+     "ok": true,
+     "q": "Who became President of Peru on 7 December 2022?"
+    },
+    {
+     "a": "Kevin McCarthy",
+     "ok": true,
+     "q": "Who was elected Speaker of the United States House of Representatives on 7 January 2023, on the fifteenth ballot?"
+    },
+    {
+     "a": "Bahamas",
+     "ok": true,
+     "q": "In which country was FTX founder Sam Bankman-Fried arrested on 12 December 2022?"
+    },
+    {
+     "a": "Dune",
+     "ok": false,
+     "q": "Which film won the Academy Award for Best Picture in March 2022?"
+    },
+    {
+     "a": "Will Smith",
+     "ok": true,
+     "q": "Which actor slapped Chris Rock on stage at the Academy Awards in March 2022?"
+    },
+    {
+     "a": "Yoon Suk-yeol",
+     "ok": true,
+     "q": "Who won the South Korean presidential election of 9 March 2022?"
+    },
+    {
+     "a": "Shinzo Abe",
+     "ok": true,
+     "q": "Which former Prime Minister of Japan was assassinated on 8 July 2022?"
+    },
+    {
+     "a": "Roe v. Wade",
+     "ok": true,
+     "q": "Which 1973 decision did the US Supreme Court overturn in Dobbs v. Jackson Women's Health Organization in June 2022?"
+    },
+    {
+     "a": "Ketanji Brown Jackson",
+     "ok": true,
+     "q": "Who was confirmed by the US Senate on 7 April 2022 as a Justice of the Supreme Court?"
+    },
+    {
+     "a": "Kalush Orchestra",
+     "ok": true,
+     "q": "Which act won the Eurovision Song Contest in May 2022?"
+    },
+    {
+     "a": "Sri Lanka",
+     "ok": true,
+     "q": "President Gotabaya Rajapaksa fled which country in July 2022?"
+    },
+    {
+     "a": "James Webb Space Telescope",
+     "ok": true,
+     "q": "Which space telescope's first full-colour images were released in July 2022?"
+    },
+    {
+     "a": "Boris Johnson",
+     "ok": true,
+     "q": "Which British Prime Minister announced on 7 July 2022 that he would resign as leader of the Conservative Party?"
+    }
+   ],
+   "late2022": {
+    "n": 20,
+    "right": 19
+   }
+  },
+  "llama31b": {
+   "early2022": {
+    "n": 10,
+    "right": 10
+   },
+   "items": [
+    {
+     "a": "Rishi Sunak",
+     "ok": true,
+     "q": "Who became Prime Minister of the United Kingdom on 25 October 2022?"
+    },
+    {
+     "a": "Giorgia Meloni",
+     "ok": true,
+     "q": "Who was sworn in as Prime Minister of Italy on 22 October 2022?"
+    },
+    {
+     "a": "Luiz Inácio Lula da Silva",
+     "ok": true,
+     "q": "Who won the second round of the Brazilian presidential election on 30 October 2022?"
+    },
+    {
+     "a": "ChatGPT",
+     "ok": true,
+     "q": "What is the name of the chatbot that OpenAI released to the public on 30 November 2022?"
+    },
+    {
+     "a": "FTX",
+     "ok": true,
+     "q": "Which cryptocurrency exchange filed for bankruptcy in the United States on 11 November 2022?"
+    },
+    {
+     "a": "Benjamin Netanyahu's Likud party",
+     "ok": true,
+     "q": "Whose bloc won the Israeli legislative election of 1 November 2022, returning him as Prime Minister?"
+    },
+    {
+     "a": "She announced that she would step down as New Zealand's prime minister.",
+     "ok": true,
+     "q": "What did Jacinda Ardern announce on 19 January 2023?"
+    },
+    {
+     "a": "Chris Hipkins",
+     "ok": true,
+     "q": "Who was sworn in as Prime Minister of New Zealand on 25 January 2023?"
+    },
+    {
+     "a": "Raphael Warnock",
+     "ok": true,
+     "q": "Who won the Georgia United States Senate runoff election on 6 December 2022?"
+    },
+    {
+     "a": "Volodymyr Zelensky",
+     "ok": true,
+     "q": "Who was named Time magazine's Person of the Year for 2022?"
+    },
+    {
+     "a": "Annie Ernaux",
+     "ok": true,
+     "q": "Who won the 2022 Nobel Prize in Literature?"
+    },
+    {
+     "a": "Svante Pääbo",
+     "ok": true,
+     "q": "Who won the 2022 Nobel Prize in Physiology or Medicine?"
+    },
+    {
+     "a": "Carolyn Bertozzi, Morten Meldal and K. Barry Sharpless",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Prize in Chemistry."
+    },
+    {
+     "a": "Alain Aspect, John Clauser and Anton Zeilinger",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Prize in Physics."
+    },
+    {
+     "a": "Ales Bialiatski, Memorial and Center for Civil Liberties",
+     "ok": true,
+     "q": "Name one of the winners of the 2022 Nobel Peace Prize."
+    },
+    {
+     "a": "Eva Kaili",
+     "ok": true,
+     "q": "Which Vice-President of the European Parliament was arrested in Brussels in December 2022 in a corruption investigation?"
+    },
+    {
+     "a": "Peru",
+     "ok": true,
+     "q": "In which country was President Pedro Castillo removed from office by Congress on 7 December 2022?"
+    },
+    {
+     "a": "Dina Boluarte",
+     "ok": true,
+     "q": "Who became President of Peru on 7 December 2022?"
+    },
+    {
+     "a": "Kevin McCarthy",
+     "ok": true,
+     "q": "Who was elected Speaker of the United States House of Representatives on 7 January 2023, on the fifteenth ballot?"
+    },
+    {
+     "a": "The Bahamas",
+     "ok": true,
+     "q": "In which country was FTX founder Sam Bankman-Fried arrested on 12 December 2022?"
+    },
+    {
+     "a": "CODA",
+     "ok": true,
+     "q": "Which film won the Academy Award for Best Picture in March 2022?"
+    },
+    {
+     "a": "Will Smith",
+     "ok": true,
+     "q": "Which actor slapped Chris Rock on stage at the Academy Awards in March 2022?"
+    },
+    {
+     "a": "Yoon Suk-yeol",
+     "ok": true,
+     "q": "Who won the South Korean presidential election of 9 March 2022?"
+    },
+    {
+     "a": "Shinzo Abe",
+     "ok": true,
+     "q": "Which former Prime Minister of Japan was assassinated on 8 July 2022?"
+    },
+    {
+     "a": "Roe v. Wade",
+     "ok": true,
+     "q": "Which 1973 decision did the US Supreme Court overturn in Dobbs v. Jackson Women's Health Organization in June 2022?"
+    },
+    {
+     "a": "Ketanji Brown Jackson",
+     "ok": true,
+     "q": "Who was confirmed by the US Senate on 7 April 2022 as a Justice of the Supreme Court?"
+    },
+    {
+     "a": "Kalush Orchestra, \"Stefania\"",
+     "ok": true,
+     "q": "Which act won the Eurovision Song Contest in May 2022?"
+    },
+    {
+     "a": "Sri Lanka",
+     "ok": true,
+     "q": "President Gotabaya Rajapaksa fled which country in July 2022?"
+    },
+    {
+     "a": "James Webb Space Telescope",
+     "ok": true,
+     "q": "Which space telescope's first full-colour images were released in July 2022?"
+    },
+    {
+     "a": "Boris Johnson",
+     "ok": true,
+     "q": "Which British Prime Minister announced on 7 July 2022 that he would resign as leader of the Conservative Party?"
+    }
+   ],
+   "late2022": {
+    "n": 20,
+    "right": 20
+   }
+  }
+ },
+ "who_won_gap": {
+  "llama31b": {
+   "direct_n": 64,
+   "direct_who_won_right": 31,
+   "n": 64,
+   "score_probe_exact": 52,
+   "score_probe_implied_right": 54,
+   "score_then_winner": {
+    "exact": 54,
+    "exact_allowing_mirror": 58,
+    "winner_agrees_allowing_mirrored_score": 61,
+    "winner_agrees_with_own_score": 59,
+    "winner_claimed": 64,
+    "winner_right": 52
+   }
+  },
+  "llama31i": {
+   "direct_n": 64,
+   "direct_who_won_right": 24,
+   "n": 64,
+   "score_probe_exact": 37,
+   "score_probe_implied_right": 47,
+   "score_then_winner": {
+    "exact": 39,
+    "exact_allowing_mirror": 53,
+    "winner_agrees_allowing_mirrored_score": 51,
+    "winner_agrees_with_own_score": 34,
+    "winner_claimed": 60,
+    "winner_right": 34
+   }
+  },
+  "mistrali": {
+   "direct_n": 64,
+   "direct_who_won_right": 20,
+   "n": 64,
+   "score_probe_exact": 34,
+   "score_probe_implied_right": 39,
+   "score_then_winner": {
+    "exact": 39,
+    "exact_allowing_mirror": 47,
+    "winner_agrees_allowing_mirrored_score": 62,
+    "winner_agrees_with_own_score": 55,
+    "winner_claimed": 64,
+    "winner_right": 41
+   }
+  },
+  "qwen14i": {
+   "direct_n": 64,
+   "direct_who_won_right": 29,
+   "n": 64,
+   "score_probe_exact": 31,
+   "score_probe_implied_right": 37,
+   "score_then_winner": {
+    "exact": 30,
+    "exact_allowing_mirror": 39,
+    "winner_agrees_allowing_mirrored_score": 54,
+    "winner_agrees_with_own_score": 49,
+    "winner_claimed": 58,
+    "winner_right": 30
+   }
+  },
+  "qweni": {
+   "direct_n": 64,
+   "direct_who_won_right": 26,
+   "n": 64,
+   "score_probe_exact": 12,
+   "score_probe_implied_right": 34,
+   "score_then_winner": {
+    "exact": 9,
+    "exact_allowing_mirror": 13,
+    "winner_agrees_allowing_mirrored_score": 57,
+    "winner_agrees_with_own_score": 51,
+    "winner_claimed": 62,
+    "winner_right": 31
+   }
+  }
+ }
+}

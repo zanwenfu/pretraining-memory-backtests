@@ -1,0 +1,391 @@
+{
+ "definitions": "Round rv15, post hoc (fixed Nov 6, 2026, after the three-seed result; notes/predictions_rv15_odds.md). CPU only, saved outputs.\n\n    python analysis/rv15p_s.py\n\n  contrast   the RPS unlock (x 100) of each knowing model minus Qwen2.5-7B's, club-aware, seeds pooled; each model's own\n             unlock must reproduce rv15r_s.json's. Post hoc, in no Holm family\n  naming     names-hidden answers naming any club of the season and their own match's clubs, per seed, against the main\n             design's arm on the same seed\nWrites analysis/rv15p_s.json.\n",
+ "minus_q7i": {
+  "g2i": {
+   "ci90": [
+    -2.260856047424781,
+    0.9390970849130043
+   ],
+   "ci95": [
+    -2.5949463580063443,
+    1.2731873954945678
+   ],
+   "df": 20.70630320542346,
+   "p": 0.4848788124505343,
+   "point": -0.6608794812558882,
+   "se_club": 0.9065048108168703,
+   "se_seed": 0.20415436992601566
+  },
+  "l31i": {
+   "ci90": [
+    -0.4868132070457238,
+    3.111315811847883
+   ],
+   "ci95": [
+    -0.8610845657092449,
+    3.485587170511404
+   ],
+   "df": 21.629223453681735,
+   "p": 0.2234253755659163,
+   "point": 1.3122513024010796,
+   "se_club": 1.0017155087582947,
+   "se_seed": 0.30430938264667623
+  }
+ },
+ "naming": {
+  "g2i": {
+   "test_known19_mask": {
+    "42": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 200,
+      "own_club_any": 30.5,
+      "own_clubs_both": 1.5,
+      "share": 100.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 200,
+      "own_club_any": 24.0,
+      "own_clubs_both": 1.5,
+      "share": 100.0
+     }
+    },
+    "43": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 200,
+      "own_club_any": 30.0,
+      "own_clubs_both": 1.0,
+      "share": 100.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 200,
+      "own_club_any": 25.5,
+      "own_clubs_both": 1.0,
+      "share": 100.0
+     }
+    },
+    "44": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 200,
+      "own_club_any": 31.5,
+      "own_clubs_both": 1.5,
+      "share": 100.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 190,
+      "own_club_any": 23.5,
+      "own_clubs_both": 0.5,
+      "share": 95.0
+     }
+    }
+   },
+   "test_known25_mask": {
+    "42": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 183,
+      "own_club_any": 14.499999999999998,
+      "own_clubs_both": 0.0,
+      "share": 91.5
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 159,
+      "own_club_any": 17.5,
+      "own_clubs_both": 0.0,
+      "share": 79.5
+     }
+    },
+    "43": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 197,
+      "own_club_any": 18.5,
+      "own_clubs_both": 0.5,
+      "share": 98.5
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 47,
+      "own_club_any": 7.000000000000001,
+      "own_clubs_both": 0.0,
+      "share": 23.5
+     }
+    },
+    "44": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 143,
+      "own_club_any": 17.5,
+      "own_clubs_both": 0.0,
+      "share": 71.5
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 46,
+      "own_club_any": 8.5,
+      "own_clubs_both": 0.0,
+      "share": 23.0
+     }
+    }
+   }
+  },
+  "l31i": {
+   "test_known19_mask": {
+    "42": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 46,
+      "own_club_any": 7.000000000000001,
+      "own_clubs_both": 0.0,
+      "share": 23.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 2,
+      "own_club_any": 0.5,
+      "own_clubs_both": 0.0,
+      "share": 1.0
+     }
+    },
+    "43": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 166,
+      "own_club_any": 25.0,
+      "own_clubs_both": 1.5,
+      "share": 83.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 185,
+      "own_club_any": 24.0,
+      "own_clubs_both": 2.0,
+      "share": 92.5
+     }
+    },
+    "44": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 58,
+      "own_club_any": 9.0,
+      "own_clubs_both": 0.5,
+      "share": 28.999999999999996
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 144,
+      "own_club_any": 20.0,
+      "own_clubs_both": 1.0,
+      "share": 72.0
+     }
+    }
+   },
+   "test_known25_mask": {
+    "42": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     }
+    },
+    "43": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     }
+    },
+    "44": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     }
+    }
+   }
+  },
+  "q7i": {
+   "test_known19_mask": {
+    "42": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 170,
+      "own_club_any": 13.0,
+      "own_clubs_both": 0.5,
+      "share": 85.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 2,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 1.0
+     }
+    },
+    "43": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 46,
+      "own_club_any": 2.0,
+      "own_clubs_both": 0.0,
+      "share": 23.0
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 12,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 6.0
+     }
+    },
+    "44": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 37,
+      "own_club_any": 2.5,
+      "own_clubs_both": 0.0,
+      "share": 18.5
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 10,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 5.0
+     }
+    }
+   },
+   "test_known25_mask": {
+    "42": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 57,
+      "own_club_any": 3.5000000000000004,
+      "own_clubs_both": 0.0,
+      "share": 28.499999999999996
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 5,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 2.5
+     }
+    },
+    "43": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 3,
+      "own_club_any": 0.5,
+      "own_clubs_both": 0.0,
+      "share": 1.5
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 2,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 1.0
+     }
+    },
+    "44": {
+     "main_design": {
+      "answers": 200,
+      "naming_a_club": 7,
+      "own_club_any": 0.5,
+      "own_clubs_both": 0.0,
+      "share": 3.5000000000000004
+     },
+     "rv15": {
+      "answers": 200,
+      "naming_a_club": 2,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 1.0
+     }
+    }
+   }
+  }
+ },
+ "own": {
+  "g2i": {
+   "ci90": [
+    -0.6642364609178358,
+    1.62675275826957
+   ],
+   "ci95": [
+    -0.9039998663337699,
+    1.866516163685504
+   ],
+   "df": 20.151538141618122,
+   "p": 0.47718092584417987,
+   "point": 0.48125814867586714,
+   "se_club": 0.6526732465040078,
+   "se_seed": 0.12430794006925366
+  },
+  "l31i": {
+   "ci90": [
+    1.1626659797419872,
+    3.7461118849236827
+   ],
+   "ci95": [
+    0.8931325375465785,
+    4.015645327119091
+   ],
+   "df": 20.876057317088687,
+   "p": 0.0036735206769730328,
+   "point": 2.4543889323328347,
+   "se_club": 0.7048621096128052,
+   "se_seed": 0.2576386181673351
+  },
+  "q7i": {
+   "ci90": [
+    -0.3492341251766286,
+    2.6335093850401394
+   ],
+   "ci95": [
+    -0.6613913795939403,
+    2.945666639457451
+   ],
+   "df": 20.15274804854558,
+   "p": 0.20151652440255793,
+   "point": 1.1421376299317554,
+   "se_club": 0.8497278561880213,
+   "se_seed": 0.161946110776478
+  }
+ },
+ "status": "rv15, post hoc, Nov 6, 2026"
+}

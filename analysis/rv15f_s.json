@@ -1,0 +1,78 @@
+{
+ "definitions": "Variant B of the draft skilled-forecaster arm (notes/predictions_rv15_odds.md, DRAFT, not approved): our own statistical\nforecaster in place of the bookmakers' odds. CPU only; nothing is trained on a GPU. Post hoc (blind review 15).\n\n    python analysis/rv15f_s.py\n\nForecaster: Dixon-Coles (1997). Home goals ~ Poisson(exp(mu_league + home + att_home - def_away)), away goals ~\nPoisson(exp(mu_league + att_away - def_home)), with the low-score correction tau(rho). Fitted, for each match day of the\ntargets, on every finished Premier League (39) and Championship (40) match of API-Football's records (rerun/external/\napi_football_raw, private, never committed) that ended on an earlier calendar day and within the previous 1,095 days, each\nweighted exp(-XI * days before). One scale for both leagues: clubs that move between them link the two. A small ridge\n(LAMBDA) keeps clubs with few matches near average. Matches decided after extra time are left out (one a season). The\nresult probabilities sum the score matrix 0-0 to 10-10.\n\nTargets: the 192 Premier League 2016-18 pool matches (rerun/r7f2/prompts/train_known_real.jsonl), the 32 Premier League\n2018-19 matches of the training runs' evaluation-loss file (eval_small.jsonl; added for rv15's prompts, Nov 4) and the\n200 + 200 test matches of 2019-20 and 2025-26. Checks: coverage (every target gets probabilities from clubs with at least MIN_GAMES\nweighted matches); the RPS on each test against the market's (closing average odds, analysis/bookmaker_baseline.py) and\nagainst base rates (the share of home wins, draws and away wins in the previous three Premier League seasons), paired by\nmatch with a bootstrap over matches (10,000 draws). Writes analysis/rv15f_s.json (summaries only) and the per-match\nprobabilities, for a later prompt build, beside the raw records (git-ignored).\n",
+ "sets": {
+  "eval_2018_19": {
+   "fit_matches_max": 2841,
+   "fit_matches_min": 2800,
+   "match_days": 28,
+   "missing": [],
+   "n": 32,
+   "thin_history": [],
+   "with_probabilities": 32
+  },
+  "pool_2016_18": {
+   "fit_matches_max": 2861,
+   "fit_matches_min": 2767,
+   "match_days": 115,
+   "missing": [],
+   "n": 192,
+   "thin_history": [],
+   "with_probabilities": 192
+  },
+  "test_2019_20": {
+   "ci95_minus_base": [
+    -0.044219843808425335,
+    -0.0037440489282013828
+   ],
+   "ci95_minus_market": [
+    -0.006431263471030171,
+    0.008879871624030311
+   ],
+   "favourite_agrees_with_market": 0.895,
+   "fit_matches_max": 2852,
+   "fit_matches_min": 2605,
+   "forecaster_minus_base": -0.024458397818745738,
+   "forecaster_minus_market": 0.001236858619808357,
+   "match_days": 96,
+   "missing": [],
+   "n": 200,
+   "rps_base_rates": 0.23499553866481493,
+   "rps_forecaster": 0.21053714084606917,
+   "rps_market": 0.20930028222626085,
+   "skill_share_of_market": 0.9518643208420176,
+   "thin_history": [],
+   "with_probabilities": 200
+  },
+  "test_2025_26": {
+   "ci95_minus_base": [
+    -0.03494228893668042,
+    -0.007089684718940687
+   ],
+   "ci95_minus_market": [
+    -0.0008420441895370008,
+    0.011776701675754696
+   ],
+   "favourite_agrees_with_market": 0.875,
+   "fit_matches_max": 2868,
+   "fit_matches_min": 2704,
+   "forecaster_minus_base": -0.020975719910275806,
+   "forecaster_minus_market": 0.005544466534767518,
+   "match_days": 88,
+   "missing": [],
+   "n": 200,
+   "rps_base_rates": 0.2248907482700964,
+   "rps_forecaster": 0.2039150283598206,
+   "rps_market": 0.19837056182505308,
+   "skill_share_of_market": 0.7909341042433062,
+   "thin_history": [],
+   "with_probabilities": 200
+  }
+ },
+ "settings": {
+  "min_weighted_games": 20,
+  "ridge": 1.0,
+  "window_days": 1095,
+  "xi_per_day": 0.0019
+ },
+ "status": "post hoc: blind review 15, variant B of the DRAFT odds arm, Nov 3, 2026"
+}

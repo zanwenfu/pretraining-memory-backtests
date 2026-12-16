@@ -1,0 +1,17 @@
+3132072654d0e0946c6ea4cfe8dbf32d  code/rv42/club_probe_rv42.py
+08a9782ac9395c0e866ae2aa9e2af9cc  code/rv42/read_rv42.py
+3eceddcc9e65df54065b6c19adfa91c3  code/rv42/make_rv42_prompts.py
+d4606cb319eddd5b45d54412b201c561  code/rv42/stub_rv42.py
+a462f545fbafd3ba5c5480cb27029048  code/rv42/models_rv42.sh
+7e6fd9b5e68ae94fadb97343d2e5a06d  code/rv42/budget_rv42.py
+0ae4a23a259817625c7c2c500726d76a  code/rv42/tokcheck_rv42.py
+f855aa224c7119f9a609b7bf74d479a3  code/rv42/cpu_check_rv42.py
+d47a47cc5426f024797e85148a68f34f  code/budget_dec7.py
+daef5d25c1266db4140c5e22206d4ade  code/rv44/make_rv44_prompts.py
+4a99dbdaeffece2666f7f031aa9d4f8d  code/rv44/read_rv44.py
+bb568513c2f5c863ef44264337a27836  code/rv44/models_rv44.sh
+fb2ee04663ccd9434daedc920e38bcc0  code/rv44/submit_rv44.sh
+f220fb0dc975d9ba6c2013712161d801  code/rv44/budget_rv44.py
+a8cd62d69c82866874349f2c552783cb  code/rv44/tokfirst_rv44.py
+6c339f3932332b934fbac313877f93b8  code/rv44/cpu_check_rv44.sbatch
+97dff7a44356becf2d8d28d2afa52423  code/rv44/dry_run_rv44.sh

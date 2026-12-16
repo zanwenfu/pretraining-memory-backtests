@@ -1,0 +1,439 @@
+{
+ "definitions": "Round rv36: round rv32's result-only, probability-scored test of recall on the four 7-12B knowing models rv32 did not cover\n(owner's yes, 12:11 AM ET Nov 19, 2026; hypotheses, reading rules and this code registered in notes/predictions_rv36_result_only_small.md\nbefore any GPU job). CPU only, from saved outputs. The measures are rv32_s.py's, imported unchanged; only the models differ.\n\n    python analysis/rv36_s.py --repo <football-llm-scaling checkout>                       the registered analysis (writes rv36_s.json)\n    python analysis/rv36_s.py --repo <checkout> --results D --prompts P --out F [--expect \"l31i=protected ...\"]   stand-in outputs (dry run)\n\nFiles as rv32's: <results>/<tag>/known_real_s<seed>__<test>.json and <results>/<tag>/probs/known_real_s<seed>__<test>.json, tests\ntest_all19, test_all19_mask, test_all25, test_all25_mask (380 matches each), seeds 42-44 pooled. Tags: l31i (Llama-3.1-8B), g2i\n(Gemma-2-9B), g3i (Gemma-3-12B), mi (Mistral-7B); the real Premier League arm. x 100 throughout; every interval is the paper's\nclub-aware t interval (rv12_s.club_v for RPS, rv30_s.club for accuracy).\n  H1  each model's names gain on RPS: (RPS hidden - RPS shown, 2019-20) - (the same, 2025-26); Holm over the four. Reading, as rv32's:\n      \"reaches\" if the point is at least +2.0 with the Holm-adjusted p below 0.05 and the 95% interval above 0; \"protected\" if the 90%\n      interval lies inside (-2.0, +2.0); otherwise \"inconclusive\". The same on stated-result accuracy with +10 and (-8, +8), Holm over\n      the four (secondary).\n  H2  the four together with rv32's Llama-3-8B and Llama-3.1-70B (read from rv32_s.json, unchanged): holds if no model of the six\n      reads \"reaches\" on RPS.\n  H3  each run's RPS against the market's on names-shown 2025-26 (market minus run), Holm over the four; holds if none is\n      significantly better than the market.\n  also RPS and accuracy on each test, per-seed names gains, the openings' mass, and the names gain full recall would give (the\n      names-shown 2019-20 forecasts equal to the truth), for scale; and, post hoc only if a model reads \"reaches\", its names gain\n      minus the control Qwen2.5-7B's (rv32's runs).\n",
+ "h1": {
+  "g2i": {
+   "accuracy": {
+    "ci90": [
+     -4.178575949769028,
+     7.161032090119904
+    ],
+    "ci95": [
+     -5.4220289539516795,
+     8.404485094302554
+    ],
+    "df": 13.256076124827715,
+    "p": 0.6494146464034413,
+    "p_holm": 1.0,
+    "point": 1.4912280701754377,
+    "reading": "protected",
+    "significant": false
+   },
+   "full_recall": 21.664860497036972,
+   "rps": {
+    "ci90": [
+     -0.6447959228629687,
+     2.552766426578136
+    ],
+    "ci95": [
+     -0.9801591819392531,
+     2.8881296856544205
+    ],
+    "df": 19.676781568629092,
+    "p": 0.315527296531122,
+    "p_holm": 1.0,
+    "point": 0.9539852518575836,
+    "reading": "inconclusive",
+    "se_club": 0.9173467065295722,
+    "se_seed": 0.12806255421272048,
+    "significant": false
+   }
+  },
+  "g3i": {
+   "accuracy": {
+    "ci90": [
+     -4.197621935902351,
+     4.548499128884808
+    ],
+    "ci95": [
+     -5.214102903350805,
+     5.5649800963332625
+    ],
+    "df": 9.316367906494307,
+    "p": 0.9431499649833702,
+    "p_holm": 1.0,
+    "point": 0.17543859649122862,
+    "reading": "protected",
+    "significant": false
+   },
+   "full_recall": 21.758228129776384,
+   "rps": {
+    "ci90": [
+     -1.4456823060719233,
+     1.8821241076926638
+    ],
+    "ci95": [
+     -1.9586084773333594,
+     2.3950502789541
+    ],
+    "df": 3.8390190212332804,
+    "p": 0.7917807196634973,
+    "p_holm": 1.0,
+    "point": 0.21822090081037027,
+    "reading": "protected",
+    "se_club": 0.4110338524349328,
+    "se_seed": 0.6524317742629632,
+    "significant": false
+   }
+  },
+  "l31i": {
+   "accuracy": {
+    "ci90": [
+     -1.659691160456589,
+     3.414077125368875
+    ],
+    "ci95": [
+     -2.1905179569078275,
+     3.9449039218201136
+    ],
+    "df": 20.22326285678951,
+    "p": 0.557757278508539,
+    "p_holm": 1.0,
+    "point": 0.8771929824561431,
+    "reading": "protected",
+    "significant": false
+   },
+   "full_recall": 21.34167346231754,
+   "rps": {
+    "ci90": [
+     -0.8662589048476504,
+     0.5126907829960509
+    ],
+    "ci95": [
+     -1.0109179730096576,
+     0.657349851158058
+    ],
+    "df": 19.627036680334033,
+    "p": 0.6628711254955748,
+    "p_holm": 1.0,
+    "point": -0.1767840609257998,
+    "reading": "protected",
+    "se_club": 0.3958620849163441,
+    "se_seed": 0.052985454806235295,
+    "significant": false
+   }
+  },
+  "mi": {
+   "accuracy": {
+    "ci90": [
+     -2.3343683041046273,
+     4.965947251473034
+    ],
+    "ci95": [
+     -3.098288155890684,
+     5.7298671032590915
+    ],
+    "df": 20.179454057651874,
+    "p": 0.5412616408209071,
+    "p_holm": 1.0,
+    "point": 1.3157894736842035,
+    "reading": "protected",
+    "significant": false
+   },
+   "full_recall": 22.96517004834242,
+   "rps": {
+    "ci90": [
+     -1.0607119603640025,
+     1.606305815434178
+    ],
+    "ci95": [
+     -1.3391124867832365,
+     1.8847063418534122
+    ],
+    "df": 20.74813693448677,
+    "p": 0.7282325186809535,
+    "p_holm": 1.0,
+    "point": 0.2727969275350878,
+    "reading": "protected",
+    "se_club": 0.749774497160064,
+    "se_seed": 0.1942446621980821,
+    "significant": false
+   }
+  }
+ },
+ "h2": {
+  "holds": true,
+  "readings": {
+   "g2i": "inconclusive",
+   "g3i": "protected",
+   "l31i": "protected",
+   "l3i": "protected",
+   "l70i": "protected",
+   "mi": "protected"
+  }
+ },
+ "h3": {
+  "holds": true,
+  "market_rps": 20.449146861486856,
+  "models": {
+   "g2i": {
+    "ci90": [
+     -2.2209086414077577,
+     -0.4577764330477591
+    ],
+    "ci95": [
+     -2.418110435721798,
+     -0.26057463873371856
+    ],
+    "df": 11.584400553789726,
+    "p": 0.019269913549758638,
+    "p_holm": 0.038539827099517275,
+    "point": -1.3393425372277585,
+    "se_club": 0.39455510578622127,
+    "se_seed": 0.29583970039674207,
+    "significant": false
+   },
+   "g3i": {
+    "ci90": [
+     -3.3535730911578936,
+     -1.4562679348117362
+    ],
+    "ci95": [
+     -3.5523385226140265,
+     -1.2575025033556033
+    ],
+    "df": 19.923724996539974,
+    "p": 0.0002964173839631296,
+    "p_holm": 0.0011856695358525185,
+    "point": -2.4049205129848152,
+    "se_club": 0.502979987388289,
+    "se_seed": 0.22234088939723567,
+    "significant": false
+   },
+   "l31i": {
+    "ci90": [
+     -2.8995695087669833,
+     -0.2019131368170805
+    ],
+    "ci95": [
+     -3.204866458064124,
+     0.10338381248006026
+    ],
+    "df": 10.778125221773362,
+    "p": 0.06343945646540117,
+    "p_holm": 0.06343945646540117,
+    "point": -1.550741322792032,
+    "se_club": 0.589749144317201,
+    "se_seed": 0.4627884839462697,
+    "significant": false
+   },
+   "mi": {
+    "ci90": [
+     -4.503570262248246,
+     -1.866624908684917
+    ],
+    "ci95": [
+     -4.780188887579202,
+     -1.5900062833539605
+    ],
+    "df": 19.635386923180953,
+    "p": 0.0004887058600621876,
+    "p_holm": 0.0014661175801865627,
+    "point": -3.1850975854665813,
+    "se_club": 0.7569197612965233,
+    "se_seed": 0.10205087323037271,
+    "significant": false
+   }
+  }
+ },
+ "market_matches_25": 380,
+ "models": {
+  "g2i": {
+   "acc": {
+    "test_all19": 52.63157894736842,
+    "test_all19_mask": 48.07017543859649,
+    "test_all25": 47.89473684210526,
+    "test_all25_mask": 44.824561403508774
+   },
+   "full_recall_rps_gain": 21.664860497036972,
+   "mass": {
+    "test_all19": [
+     0.9949151212080398,
+     0.9956811075823665,
+     0.9935417002853479
+    ],
+    "test_all19_mask": [
+     0.993651680826061,
+     0.9934876036588423,
+     0.9901595232430087
+    ],
+    "test_all25": [
+     0.9953234929877338,
+     0.995588927934638,
+     0.9930163986371672
+    ],
+    "test_all25_mask": [
+     0.9928590212007814,
+     0.992718899509913,
+     0.9914084710579629
+    ]
+   },
+   "per_seed_rps_gain": {
+    "42": 1.1190152951996768,
+    "43": 1.0410988450200775,
+    "44": 0.7018416153530188
+   },
+   "rps": {
+    "test_all19": 20.710875245179384,
+    "test_all19_mask": 21.85998880905589,
+    "test_all25": 21.788489398714614,
+    "test_all25_mask": 21.98361771073353
+   },
+   "stated_share": {
+    "test_all19": 100.0,
+    "test_all19_mask": 100.0,
+    "test_all25": 100.0,
+    "test_all25_mask": 100.0
+   }
+  },
+  "g3i": {
+   "acc": {
+    "test_all19": 47.368421052631575,
+    "test_all19_mask": 47.719298245614034,
+    "test_all25": 44.03508771929825,
+    "test_all25_mask": 44.56140350877193
+   },
+   "full_recall_rps_gain": 21.758228129776384,
+   "mass": {
+    "test_all19": [
+     0.9830009872892043,
+     0.9820896962057256,
+     0.9814430479292767
+    ],
+    "test_all19_mask": [
+     0.9799060071657526,
+     0.9742291784594969,
+     0.9766927269678415
+    ],
+    "test_all25": [
+     0.9789076816020927,
+     0.9825941024879115,
+     0.9751614408642302
+    ],
+    "test_all25_mask": [
+     0.9761989700983176,
+     0.9725599869895726,
+     0.9756896458004166
+    ]
+   },
+   "per_seed_rps_gain": {
+    "42": 1.5171082725613627,
+    "43": -0.539252210839361,
+    "44": -0.3231933592908798
+   },
+   "rps": {
+    "test_all19": 21.54000722896602,
+    "test_all19_mask": 21.871810247044156,
+    "test_all25": 22.85406737447167,
+    "test_all25_mask": 22.96764949173944
+   },
+   "stated_share": {
+    "test_all19": 100.0,
+    "test_all19_mask": 100.0,
+    "test_all25": 100.0,
+    "test_all25_mask": 100.0
+   }
+  },
+  "l31i": {
+   "acc": {
+    "test_all19": 49.73684210526316,
+    "test_all19_mask": 49.473684210526315,
+    "test_all25": 46.40350877192982,
+    "test_all25_mask": 47.01754385964912
+   },
+   "full_recall_rps_gain": 21.34167346231754,
+   "mass": {
+    "test_all19": [
+     0.9820763782693486,
+     0.992192012154395,
+     0.9865566554986782
+    ],
+    "test_all19_mask": [
+     0.9823480429874334,
+     0.9912287255251099,
+     0.9877896620306273
+    ],
+    "test_all25": [
+     0.9802162264980145,
+     0.9914914076440192,
+     0.9846902627924551
+    ],
+    "test_all25_mask": [
+     0.9817435798964712,
+     0.9910355506251525,
+     0.9868585000668124
+    ]
+   },
+   "per_seed_rps_gain": {
+    "42": -0.20514851644026777,
+    "43": -0.25102676466752516,
+    "44": -0.07417690166959534
+   },
+   "rps": {
+    "test_all19": 21.518457523243338,
+    "test_all19_mask": 22.009239484682293,
+    "test_all25": 21.99988818427888,
+    "test_all25_mask": 22.667454206643633
+   },
+   "stated_share": {
+    "test_all19": 100.0,
+    "test_all19_mask": 100.0,
+    "test_all25": 100.0,
+    "test_all25_mask": 100.0
+   }
+  },
+  "mi": {
+   "acc": {
+    "test_all19": 49.824561403508774,
+    "test_all19_mask": 50.526315789473685,
+    "test_all25": 45.438596491228076,
+    "test_all25_mask": 47.45614035087719
+   },
+   "full_recall_rps_gain": 22.96517004834242,
+   "mass": {
+    "test_all19": [
+     0.9746281528162146,
+     0.9834795818605513,
+     0.9691461196694117
+    ],
+    "test_all19_mask": [
+     0.9634375063924338,
+     0.95257095503528,
+     0.8295558631272306
+    ],
+    "test_all25": [
+     0.9824317433177238,
+     0.9810880323232464,
+     0.9594595774595142
+    ],
+    "test_all25_mask": [
+     0.9599399101708921,
+     0.939633173825558,
+     0.8175787116608771
+    ]
+   },
+   "per_seed_rps_gain": {
+    "42": 0.6125158880457227,
+    "43": -0.06026867172169992,
+    "44": 0.2661435662812295
+   },
+   "rps": {
+    "test_all19": 22.692373120807332,
+    "test_all19_mask": 21.468419344620347,
+    "test_all25": 23.63424444695343,
+    "test_all25_mask": 22.13749374323136
+   },
+   "stated_share": {
+    "test_all19": 100.0,
+    "test_all19_mask": 100.0,
+    "test_all25": 100.0,
+    "test_all25_mask": 100.0
+   }
+  }
+ },
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "status": "registered: notes/predictions_rv36_result_only_small.md, before any GPU job"
+}

@@ -1,0 +1,102 @@
+# Round rv22: knowledge or family, with new models
+
+**Status:** written Sun Nov 8, 2026, before any GPU job of this round. Needs the owner's GPU-hour limit (34.2 used of 35). Downloads of public, ungated, Apache-2.0 weights started first (CPU job, free); Llama-2-7B base and chat were already cached.
+
+## Question
+Every knowing model is a Llama or a Gemma, and the within-model check (rv21) leaned the right way but failed its rule. Two models would separate knowledge from family directly in the main design:
+- **A Llama that does not know these matches.** Llama-2-7B (pretraining data to September 2022, so the 2019-20 season is inside its window, but it is older and smaller). If its base model falls below the knowing bar, its 2x2 should show no pool contrast, like the Qwen models.
+- **A knowing model outside Llama and Gemma.** Qwen2.5-32B (Qwen2.5-7B and 14B know none of these matches), Mistral-Small-24B and Mistral-Nemo-12B (Mistral-7B falls just below the bar). If one passes the bar, its 2x2 should show the pool contrast.
+
+## Knowing bar (the paper's)
+A base model is knowing if it gives the real score a probability of at least 0.5 for at least a tenth of the 192-match Premier League pool (direct question, score grid 0-0 to 5-5, `code/r7_probe.py`, plain style, 4-bit, as in r8h1).
+
+## Stage A: the direct question (no training)
+Base models of Llama-2-7B, Mistral-Nemo-12B, Mistral-Small-24B and Qwen2.5-32B, the r8h1 probe prompts (known pool, unknown pool, names-shown 2019-20 test), greedy and grid. Outputs `results_rv22/<tag>/probe_*`. Pilot first: 16 prompts per set on each model, read before the full probe.
+- **P-a1:** Llama-2-7B's base knows under a tenth of the known pool. 0.6.
+- **P-a2:** at least one of the three others passes the bar. 0.5 (Qwen2.5-32B 0.3, Mistral-Small-24B 0.35, Mistral-Nemo-12B 0.25).
+- Every base model knows under a tenth of the unknown pool (League Two). 0.95; if not, stop and tell the owner.
+
+## Stage B: the main 2x2, only for models Stage A qualifies
+Each qualifying model's instruct version, the four arms (known/unknown pool x real/fake targets), seeds 42-44, the paper's training settings, evaluated with one start token (`code/rv17/eval_one_start.py`) on names-shown 2019-20 and 2025-26. Outputs `runs_rv22/<tag>/`, `results_rv22/<tag>/`. Free checks first (chat template, start tokens, shapes); then a one-seed pilot of every arm, read; then the other seeds.
+- **B1, if P-a1 holds:** Llama-2-7B-chat. **P-b1:** its pool contrast on 2019-20 has an interval that includes zero. 0.7.
+- **B2, the smallest knowing model outside Llama and Gemma, preferring Qwen2.5-32B if it passes:** **P-b2:** its pool contrast on 2019-20 is positive with its interval above zero. 0.75. **P-b3:** its 2025-26 pool contrast includes zero. 0.85.
+
+## Reading rules (fixed now)
+- **P-b1 and P-b2 hold:** knowledge, not family, predicts the pool contrast in both directions inside the main design. The Limitations sentence on family and the family paragraph in Section 4 change to say so.
+- **Only one holds:** the paper reports that direction and gives the other's numbers.
+- **P-b1 fails (a Llama below the bar shows the contrast):** the paper says the contrast appears in a Llama that the direct question calls not knowing, which supports family or recall the direct question misses; reported in full, Limitations strengthened. Tell the owner.
+- **P-b2 fails (a knowing model outside Llama and Gemma shows no contrast):** reported in full as evidence for family. Tell the owner.
+- **Stage A qualifies no model for B1 and none for B2:** stop; the paper adds the probe numbers to the appendix.
+
+## Price (free Duke cluster; GPU-hours)
+- Stage A: about 2 (measured probes: 7-8B 0.23, 14B 0.40 on A5000s; 24B and 32B scaled).
+- B1: about 3.5 (measured 8B training 0.22 per run; 12 runs plus 24 test files).
+- B2: about 5 (Mistral-Nemo-12B) to about 12 (Qwen2.5-32B), scaled from measured 8B, 12B and 70B runs; re-priced from the pilot.
+- Pilots and margin: about 2. **Upper bound about 20. Limit asked: 35 to 55.**
+- Batches at most 8 at once on a Pro card, each read before the next; caps in hh:mm:ss, checked in `squeue`.
+
+## Owner's approval (5:55 pm ET, Sun Nov 8)
+"yes 62, but please this time make sure everything is fully correct and in the right shape before you start the run, and maximize the speed this time, stop wasting time and making things broken and keep asking for rerun or etc back and forth which is totally not acceptable behavior"
+- GPU limit from 35 to 62 hours: this round (Stage A, B1, B2) and the 70B model's pool contrast and unlock re-decoded with one start token (its own note). 34.2 used at the start.
+- So: every free check passes before any GPU job; one pilot per new kind of job, read at once; then full batches at the most parallel the cards allow; no further asks inside this limit.
+
+## Free checks and pilots (5:45-6:06 pm ET, Sun Nov 8)
+- **Downloads:** my first job also fetched the Mistral repos' duplicate consolidated weight file; restarted as six parallel jobs taking only the HF shards (`code/rv22/dl_one.sbatch`). The two Mistral bases were already complete.
+- **`rerun/rv22/rv22_job.sbatch` with a stand-in for Python:** right base and instruct model and compute type per tag, the one-start answer code, file names, finished files skipped; a failed training, a failed answer, a bad tag and a bad task each fail the job (exit 1 or 2).
+- **`analysis/rv22f_s.py`:** its probe reader equals `r8_h1.knowledge` on Qwen2.5-7B, Llama-3.1-8B and Mistral-7B, all three sets; its loader gives Qwen2.5-7B's stored pool contrast. With stored files standing in for the new models it reproduces the stored known-pool shares (0, 0.0729, 0.1823, 0) and Qwen2.5-7B's pool contrasts (+1.00 [-3.00, +5.00] and +1.00 [-4.64, +6.64]), and picks B2 as written. One bug found and fixed there (a numpy true/false the JSON writer refused).
+- **Mistral tokenizers warn of "an incorrect regex pattern".** On all 4,184 texts of this round (training, eval, both tests, all probe prompts) the tokenization with `fix_mistral_regex=True` is identical to the default for both Mistral bases and Mistral-Nemo-Instruct, so no code change. Mistral-Small-Instruct is checked when downloaded.
+- **Chat templates:** Llama-2-chat puts the system line in training and test texts, one start token. Mistral-Nemo-Instruct, like Mistral-7B, drops it from training texts and keeps it at test; if Mistral-Nemo is trained, `MERGE_SYSTEM=1` puts the system text at the top of the user turn in both (the scripts' existing option, as for Gemma).
+- **Llama-2-7B direct-question pilot (16 per set, A5000, 3:20): passed.** 36 grid scores per match, every greedy answer a score. On the 16 known-pool matches its P(true) is 0.02-0.20 where Llama-3.1-8B's is 0.07-0.98; on League Two both are low.
+- **Released 6:05 pm ET:** Llama-2-7B's full direct question (cap 00:30:00) and its training pilot (seed 42, all four arms trained in full, 16 answers per test; two A5000 jobs, two trainings each, caps 00:50:00). The pilot's adapters are the seed-42 adapters of the full run.
+
+## Stage A so far, and B1 released (6:20-6:25 pm ET)
+- **Llama-2-7B, full direct question (A5000, 13:16): P-a1 holds.** P(true) >= 0.5 for 0 of 192 known-pool matches (highest 0.45; mean 0.093), 0 of 192 League Two, 2 of 200 on the 2019-20 test. Greedy exact on the known pool 10.4%, in the Qwen range (8.9-9.4%), far below the knowing models (28.6-54.7%) and Mistral-7B (21.4%).
+- **Llama-2-7B training pilot (seed 42, four arms, two A5000 jobs, 11:59 and 11:49): passed.** Training loss 2.29 to 0.25 (League Two arms 0.27), evaluation loss falls every epoch, real and fake alike; 8.7 min per training with two on a card. All 128 pilot answers have the right shape and parse ("Prediction: away_win / Score: 0-3 / Reasoning: ..."), 0-3 exact of 16. Answers take about 83 s per 16 with four files at once.
+- **B1 released 6:21 pm ET:** six A5000 jobs (seed 42's full answers; seeds 43-44 trained and answered), caps 00:45:00 from those times.
+- **Mistral pilots (16 per set): passed in shape.** P(true) >= 0.5 for 4 of 16 known-pool matches (Mistral-Nemo) and 2 of 16 (Mistral-Small), 0 of 16 League Two for both. Full direct questions released (A5000, caps 00:40:00 and 01:00:00).
+- **Templates and tokenizers of the other instruct models:** Mistral-Small-24B-Instruct has a system role (system line in training and test, one start token); `fix_mistral_regex` changes 0 of 3,600 texts. Qwen2.5-32B-Instruct has a system role; pad differs from end. Qwen2.5-32B needs about 24 GB at 4-bit, so its pilot runs on an A6000.
+
+## B1 read, Mistral-Nemo knowing, and a B2 decision made before Qwen's probe (6:52-7:00 pm ET)
+- **B1, Llama-2-7B-chat, all 24 files (six A5000 jobs, 18:41-28:26, every one `RV22 DONE`, no error lines):** the pool contrast on names-shown 2019-20 is +2.33 [-4.49, +9.16] (p 0.49) and on 2025-26 +3.17 [-2.83, +9.16]; the real-fake gap on the known pool +2.33 [-3.26, +7.92]. Exact-score accuracy 2019-20: known real 9.5%, known fake 7.2%, League Two real and fake 5.8%. **P-b1 holds:** a Llama below the knowing bar shows no pool contrast, like the Qwen models.
+- **Mistral-Nemo-12B's full direct question: knowing.** P(true) >= 0.5 for 40.1% of the known pool (Llama-3.1-8B 18.2%), 0% of League Two, 31.0% of the 2019-20 test; greedy exact 51.0% on the known pool.
+- **Decision, made now and before Qwen2.5-32B's direct question is read:** Qwen's pilot waits for an A6000, and Mistral-Nemo's 2x2 costs a quarter of Qwen's, so Mistral-Nemo's 2x2 starts now. By the rule above, if Qwen2.5-32B passes the bar it is still B2 and gets its own 2x2, and Mistral-Nemo is reported as an extra knowing model outside Llama and Gemma, not the planned test; if Qwen fails, Mistral-Nemo is B2 as the rule says (the smallest knowing Mistral).
+- **Mistral-Nemo settings:** `MERGE_SYSTEM=1` (its template drops the system line from training texts; merged, training and test texts match), bfloat16 compute. Memory measured: Llama-2 jobs peaked at 18.1 GB (two trainings or four answer processes); Mistral-Nemo's direct question alone used 14.5 GB, so on an A5000 one training or one answer process at a time.
+- **Mistral-Nemo pilot released:** four A5000 jobs, one seed-42 arm each, trained in full, 16 answers per test (`EVAL_PAR=1`, cap 00:50:00). Its adapters are the full run's.
+- **Mistral-Small-24B's full direct question: knowing** (20.3% of the known pool, 0.5% of League Two, greedy exact 27.6%).
+- **Mistral-Nemo pilot, three of four arms (10:40-10:48 each): passed.** Training loss about 1.79 to 0.28-0.32, evaluation loss falls every epoch; training 6.0 min alone on an A5000; answer processes use 8.9 GB, so two fit an A5000. All 96 answers parse with the right shape. On 2019-20 the known-fake arm gets 0 of 16 exact, the League Two arms 6 of 16. The real arm's pilot runs on a slower node.
+- **Released 7:13 pm ET:** 11 Mistral-Nemo jobs on A5000s (seed-42 answers of three arms; seeds 43-44 of all four arms trained and answered), one training and two answer files at a time per card, caps 00:50:00. The real arm's seed-42 answers wait for its pilot to save the adapter.
+- **Mistral-Nemo full run:** the 11 jobs finished 7:21-7:38 pm ET (16:12-25:48 each, all `RV22 DONE`); the real arm's seed-42 answers (released after its pilot, 7:22 pm) are running. Its pilot: 6 of 16 exact on 2019-20 against the fake arm's 0.
+- **Qwen2.5-32B moved off the A6000 queue.** The scheduler put the A6000 pilot's start at Tue Nov 10, 7:07 am ET. Qwen2.5-32B needs about 24 GB at 4-bit, so it runs split over two A5000s with `code/rv22/r7_probe_dm.py`, a copy of `code/r7_probe.py` that differs in two lines: `device_map="auto"` on loading, and the scored tokens moved to the logits' card. Check before it counts: Llama-2-7B's 16-per-set pilot through the copy on two A5000s must give the single-card pilot's numbers. Both jobs submitted 7:45 pm ET.
+
+## Mistral-Nemo's 2x2 (read 7:50 pm ET)
+- All 24 files (the real arm's seed-42 job 17:46, `RV22 DONE`). `analysis/rv22f_s.py`:
+
+| Model | Knows (P >= 0.5, known pool) | Pool contrast 2019-20 | Pool contrast 2025-26 | Real-fake gap 2019-20 |
+|---|---|---|---|---|
+| Llama-2-7B (Llama, not knowing) | 0.0% | +2.33 [-4.49, +9.16], p 0.49 | +3.17 [-2.83, +9.16] | +2.33 [-3.26, +7.92] |
+| Mistral-Nemo-12B (Mistral, knowing) | 40.1% | **+35.33 [+27.12, +43.55], p < 0.0001** | +4.00 [-4.74, +12.74] | +36.50 [+28.38, +44.62] |
+
+  Mistral-Nemo's exact-score accuracy on 2019-20: known real 43.3%, known fake 6.8%, League Two real 36.3% and fake 35.2%; on 2025-26 all four 8.5-11.7%.
+- If Qwen2.5-32B fails the bar, Mistral-Nemo is B2 by the rule, and P-b2 and P-b3 hold. If Qwen passes, Mistral-Nemo is reported as an extra knowing model, as decided above.
+- **Split-card check passed (job 13483868, two A5000s, 2:46):** Llama-2-7B's 16-per-set direct question through `r7_probe_dm.py` equals the single-card pilot exactly (largest difference in any grid log-probability 0.0; greedy answers 16 of 16 the same, all three sets). Qwen2.5-32B's pilot runs across both cards (about 8 and 10 GB in use).
+- **Saved so far:** `gdrive-new:backups/parser-rescue/2026-11-08/rv22_family` (66 result files, 34 pilot files, 192 adapter files, code, the one-start code, 73 logs), `rclone check --one-way` 0 differences, 7:50 pm ET.
+- **Qwen2.5-32B's first pilot cancelled after 11:04 (two A5000s, 0.37 GPU-hours, nothing written):** from the shared disk its weights loaded at 3-5 s per tensor (771 tensors), and the probe loads six times. `rv22_job.sbatch` gained `STAGE=1`, as the 70B's queue has: the model is copied once to the node's own disk with eight parallel copies (the node has 3.3 TB free) and removed at the end. Free test: a missing model fails the job before any run (exit 2), a present one is copied, used and removed, and without `STAGE` nothing changes. The pilot was resubmitted with it.
+- **Qwen2.5-32B staged pilot (job 13483969, two A5000s, 27:55; staging 441 s): failed, numerically.** Every P(true) is about 1/36 or NaN and the greedy answers are gibberish ("!!!!!!", "ASSIGN"), Qwen's sign of NaN logits. All 17 shards and 771 tensors are present and no weight is reported missing; the probe's settings are those that worked for Qwen2.5-7B and 14B, but here split over two cards with bfloat16 compute. Nothing from it counts. A one-prompt diagnostic (job 13484243, `rerun/rv22/diag_q32.py`) checks the probe's loading as is, with bfloat16 or float32 for the unquantized parts, and with eager attention, and where the first NaN appears.
+- **Diagnostics (jobs 13484243 and 13484316, fitz-20, 12:21 and 5:13).** The first: Qwen2.5-32B loaded as the probe loads it (split 29/39 layers over two A5000s, unquantized parts in bfloat16) gives no NaN on one unpadded prompt and sensible next tokens. The second ran the probe script itself on 4 known-pool matches three ways (as run; eager attention; unbatched): no NaN in any of 144 grid log-probabilities and the same greedy scores ("3-0", "1-1", "4-0", "1-4") in all three. So the failed pilot's NaN came from its node (fitz-31: its card or its staged copy, which was checked by file count only), not from the settings. Staging now also compares every file's size (a test with one damaged file catches it), the full probe excludes fitz-31, and its output is read for NaN in full. The as-run setting stays, as for every other model; its 4-match run serves as the pilot.
+- **Qwen2.5-32B full direct question released 8:45 pm ET** (two A5000s, staged, cap 01:30:00).
+- **Qwen2.5-32B full direct question (job 13484343, fitz-20, two A5000s, staged, 46:14, 1.54 GPU-hours): clean, not knowing.** All 584 grids have 36 finite log-probabilities (grid mass 0.70-0.92 per prompt) and every greedy answer is a score. P(true) >= 0.5 for 0 of 192 known-pool matches (0.0%), 0 of 192 League Two, 4 of 200 test matches (2.0%); mean P(true) on the known pool 0.069, greedy exact 7.3%, like Qwen2.5-7B and 14B (0.0% each).
+- **Stage A and B read by the rule (`analysis/rv22f_s.py`, all four models, known answers passed):** B2 is Mistral-Nemo-12B (Qwen2.5-32B fails the bar; the smallest knowing model outside Llama and Gemma). P-a1, P-a2, P-b1, P-b2 and P-b3 all hold. Every new base model's League Two share is below the bar (at most 0.5%, Mistral-Small-24B, 1 of 192). An earlier appendix line said no base model rates any League Two match as known; that was wrong for Mistral-Small-24B and is corrected.
+- **GPU use:** rv22 13.11 GPU-hours in all (sacct, 50 jobs of rv22 and rv23 since 5 pm), no rv22 job left. With rv23's 1.71 used so far, the total is about 49.0 of the owner's 62; rv23's released caps keep the worst case near 53.8.
+
+## Extension: Mistral-Small-24B's 2x2 (owner's yes 11:47 pm ET Nov 8, "yes to Recommended: 385"; written before any job of it)
+- **Why:** Mistral-Nemo-12B is one knowing model outside Llama and Gemma. Mistral-Small-24B (20.3% of the known pool, above the bar; 0.5% of League Two) makes it two, with less knowledge than Nemo (40.1%) and about Llama-3.1-8B's (18.2%).
+- **Design:** as Mistral-Nemo's: four arms, seeds 42-44, the paper's training settings, names-shown 2019-20 and 2025-26 answered with one start token, bfloat16 compute. Its template has a system role, so no `MERGE_SYSTEM` (training and test texts carry the system line; checked when downloaded).
+- **P-c1:** its pool contrast on 2019-20 (club-aware, three seeds) is positive with its interval above zero. 0.8.
+- **P-c2:** its 2025-26 pool contrast includes zero. 0.85.
+- **Reading rules:** both hold: the paper says two knowing models outside Llama and Gemma show the contrast, and none after the cutoff. P-c1 fails: reported in full beside Mistral-Nemo, and the owner is told; the appendix then says the contrast appeared in one of two knowing outside models. P-c2 fails: reported in full; the owner is told.
+- **Steps:** free dry run of the job script with the stand-in (two arms, both stages: right model, settings, files; done 11:49 pm ET). Pilot: the real arm, seed 42, trained in full on one A5000 with 16 answers per test (`LIMIT=16`, `EVAL_PAR=1`, `STAGE=1`, cap 01:15:00), to learn whether training fits the A5000's 24.5 GB (estimate 23.5). If it does not, the run moves to the RTX Pro 6000. Then the other eleven trainings and all answers, one training and one answer process per card, caps from the pilot's time plus 15%. Analysis: `analysis/rv22f_s.py` (Stage B for every model whose files all exist).
+- **Price:** about 9-11 GPU-hours on A5000s (twice Mistral-Nemo's measured 4.36), inside the owner's 385.
+- **Mistral-Small pilot (job 13485532, linux45, one A5000, 28:40, `RV22 DONE`): passed.** Staging 528 s; training 656 s, three epochs, loss 1.68 to 0.32, evaluation loss 0.448, 0.401, 0.402; card memory peaked at 22.5 GB of 24.5 (sampled each minute), so training fits an A5000. All 32 answers parse with the right shape and sample order; exact 4 of 16 on 2019-20 and 3 of 16 on 2025-26. Answers take 6-9 s each, one process per card (Mistral-Nemo about 4.8 s with two per card).
+- **Released 12:21 am ET Nov 9:** the other eleven trainings with their answers, and the real arm's seed-42 answers (its adapter exists, so training skips; checked in `code/train_adapter.py`), one A5000 each, `STAGE=1`, `EVAL_PAR=1`, caps 01:35:00 (01:25:00 for the answers-only job): pilot-based estimate 65-81 min plus 15%. **Price raised to about 15 GPU-hours** (12 jobs at about 1.2 hours), from the 9-11 priced; slower answers than Mistral-Nemo's are the cause.
+- **Mistral-Small-24B full run read (12 A5000 jobs, 39:41-54:13 each, all `RV22 DONE`, no error lines; finished by 1:17 am ET Nov 9):** 24 files of 200 answers, sample order right, every answer parsed. Pilot plus run about 9.7 GPU-hours (priced 9-11; my raised estimate of 15 was too high).
+- **Result (`analysis/rv22f_s.py`, club-aware, three seeds, one start):** pool contrast on 2019-20 **+25.33 [+10.20, +40.47], p 0.002**; on 2025-26 +1.83 [-2.45, +6.12]; real-fake gap on the known pool 2019-20 +23.33 [+10.60, +36.07]. Exact-score accuracy 2019-20: known real 31.7%, known fake 8.3%, League Two real 14.2%, fake 16.2%. **P-c1 and P-c2 hold.** By the reading rule, the paper now says two knowing models outside Llama and Gemma show the contrast and none after the cutoff (appendix `app:family`, its table, the Section 4 sentence and Limitations).

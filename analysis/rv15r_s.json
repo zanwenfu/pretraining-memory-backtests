@@ -1,0 +1,921 @@
+{
+ "definitions": "Round rv15 (variant B; owner's yes 1:25 am ET, Nov 4, 2026; notes/predictions_rv15_odds.md): the real Premier League\narm with our own Dixon-Coles forecaster's line in every prompt. CPU only, saved outputs.\n\n    python analysis/rv15r_s.py --repo <football-llm-scaling checkout> [--pilot] [--seeds 42 43 44]\n\nAnswers: rerun/rv15/results[_pilot]/<tag>/fc_real_s<seed>__<test>.json; score grids: .../grid/<tag>/grid_fc_real_s<seed>__\n<test>.json (r9g_grid.py; the implied result's distribution). The test prompts differ from r7f2's only by the forecaster\nline, row for row, so r7f2's metadata is used. Measures, club-aware (rv11_s.club_t, rv12_s.club_v), seeds pooled:\n  rps_unlock   PRIMARY. (RPS hidden - RPS shown) on 2019-20 minus the same on 2025-26, x 100; Holm over the two knowing\n               models (P-o1); Qwen2.5-7B's 90% interval inside +-1 (+-0.01 RPS, P-o2)\n  exact        named 2019-20 exact-score accuracy and the unlock (Eq. 1) against the main design's (rv11_s plu10), P-o3\n  edge         the market's RPS minus the arm's, names shown, 2019-20 and 2025-26 (P-o4 reads 2025-26), and the same\n               against our forecaster's own RPS (its per-match probabilities are private: --probs)\n  per seed     the arm's RPS and its edge over the market, each seed: seed 42 and seeds 43-44 of two models come from\n               different cards, so these level comparisons are shown per seed as well as pooled\n  copy         the share of answers whose stated result is the forecaster's favourite (all four tests; descriptive)\n  checks       per test: unparsed Prediction and Score lines, and each grid file's prompts with 108 finite log-\n               probabilities (the stop rule of the note); the known-answer check (the forecaster's and the market's RPS\n               on the 200 matches must equal analysis/rv15f_s.json's); named 2019-20 exact accuracy against the main\n               design's arm of the same model (a drop of more than 10 points is flagged); names-hidden answers whose text\n               names a club of that season, and the match's own clubs (one or both), against the main design's arm on the\n               same tests and seeds. Surprises (thresholds fixed 2:08 am ET, Nov 4, before seed 42's results): the\n               any-club share more than 15 points from the main design's; the own-club share more than 10 points above\n               it; both own clubs named in more than 5% of answers\nWith --pilot: parse counts per test and grid sanity (108 log-probabilities per prompt, all finite).\nWrites analysis/rv15r_s.json (rv15r_s_pilot.json with --pilot).\n",
+ "known_answer": {
+  "test_2019_20": {
+   "forecaster": 0.21053714084606917,
+   "market": 0.20930028222626085
+  },
+  "test_2025_26": {
+   "forecaster": 0.2039150283598206,
+   "market": 0.19837056182505308
+  }
+ },
+ "models": {
+  "g2i": {
+   "answers": {
+    "test_known19": 600,
+    "test_known19_mask": 600,
+    "test_known25": 600,
+    "test_known25_mask": 600
+   },
+   "club_surprises": [
+    "test_known25_mask: any-club share more than 15 points from the main design's"
+   ],
+   "copies_favourite": {
+    "test_known19": 90.66666666666666,
+    "test_known19_mask": 88.16666666666667,
+    "test_known25": 87.83333333333333,
+    "test_known25_mask": 89.16666666666667
+   },
+   "edge_forecaster_k19": {
+    "ci90": [
+     -1.3559264928460297,
+     0.7450958066419074
+    ],
+    "ci95": [
+     -1.5753897248578952,
+     0.964559038653773
+    ],
+    "df": 20.59131154739149,
+    "p": 0.6218712878531184,
+    "point": -0.3054153431020612,
+    "se_club": 0.5932797126649558,
+    "se_seed": 0.14158391234933876
+   },
+   "edge_forecaster_k25": {
+    "ci90": [
+     -1.8092308106734696,
+     -0.519957096917693
+    ],
+    "ci95": [
+     -1.943678023352741,
+     -0.38550988423842164
+    ],
+    "df": 20.991898873860897,
+    "p": 0.0053166718970277,
+    "point": -1.1645939537955812,
+    "se_club": 0.35519768950407943,
+    "se_seed": 0.11905898782412609
+   },
+   "edge_market_k19": {
+    "ci90": [
+     -1.7267859904366234,
+     0.8685835802708365
+    ],
+    "ci95": [
+     -1.9983920627028326,
+     1.1401896525370456
+    ],
+    "df": 20.161712912749277,
+    "p": 0.5749183765141351,
+    "point": -0.4291012050828935,
+    "se_club": 0.7392606533769019,
+    "se_seed": 0.14158391234933876
+   },
+   "edge_market_k25": {
+    "ci90": [
+     -2.6817387745869734,
+     -0.7563424399576906
+    ],
+    "ci95": [
+     -2.883011617489219,
+     -0.5550695970554447
+    ],
+    "df": 20.411802914311973,
+    "p": 0.005852911989437118,
+    "point": -1.7190406072723319,
+    "se_club": 0.5458908037301428,
+    "se_seed": 0.11905898782412601
+   },
+   "exact_pct": {
+    "test_known19": 33.33333333333333,
+    "test_known19_mask": 9.666666666666666,
+    "test_known25": 10.833333333333334,
+    "test_known25_mask": 8.0
+   },
+   "exact_unlock": {
+    "ci90": [
+     11.053605810395846,
+     30.613060856270817
+    ],
+    "ci95": [
+     9.013828755140896,
+     32.652837911525765
+    ],
+    "df": 20.98103599977909,
+    "p": 0.0014421831702104038,
+    "p_holm_two": 0.0014421831702104038,
+    "point": 20.833333333333332,
+    "se_club": 5.379369025370086,
+    "se_seed": 1.8333333333333313
+   },
+   "exact_unlock_main_design": 21.800000000000004,
+   "exact_unlock_p": 0.0014421831702104038,
+   "grid_files": {
+    "test_known19": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known19_mask": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known25": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known25_mask": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ]
+   },
+   "grid_set": {
+    "test_known19": [
+     "grid",
+     "grid",
+     "grid"
+    ],
+    "test_known19_mask": [
+     "grid",
+     "grid",
+     "grid"
+    ],
+    "test_known25": [
+     "grid",
+     "grid",
+     "grid"
+    ],
+    "test_known25_mask": [
+     "grid",
+     "grid",
+     "grid"
+    ]
+   },
+   "named_19": 33.33333333333333,
+   "named_19_drop_over_10": false,
+   "named_19_main_design": 32.1,
+   "names_hidden_naming_a_club": {
+    "test_known19_mask": {
+     "main_design": {
+      "answers": 600,
+      "naming_a_club": 600,
+      "own_club_any": 30.666666666666664,
+      "own_clubs_both": 1.3333333333333335,
+      "share": 100.0
+     },
+     "rv15": {
+      "answers": 600,
+      "naming_a_club": 590,
+      "own_club_any": 24.333333333333336,
+      "own_clubs_both": 1.0,
+      "share": 98.33333333333333
+     }
+    },
+    "test_known25_mask": {
+     "main_design": {
+      "answers": 600,
+      "naming_a_club": 523,
+      "own_club_any": 16.833333333333332,
+      "own_clubs_both": 0.16666666666666669,
+      "share": 87.16666666666667
+     },
+     "rv15": {
+      "answers": 600,
+      "naming_a_club": 252,
+      "own_club_any": 11.0,
+      "own_clubs_both": 0.0,
+      "share": 42.0
+     }
+    }
+   },
+   "parsed_both": {
+    "test_known19": 600,
+    "test_known19_mask": 600,
+    "test_known25": 600,
+    "test_known25_mask": 600
+   },
+   "per_seed_k19": {
+    "42": {
+     "edge_market": -0.2681290326885549,
+     "grid_set": "grid",
+     "rps": 0.2119815725531464
+    },
+    "43": {
+     "edge_market": -0.307835011257207,
+     "grid_set": "grid",
+     "rps": 0.21237863233883292
+    },
+    "44": {
+     "edge_market": -0.7113395713029214,
+     "grid_set": "grid",
+     "rps": 0.21641367793929006
+    }
+   },
+   "per_seed_k25": {
+    "42": {
+     "edge_market": -1.5000566302563385,
+     "grid_set": "grid",
+     "rps": 0.21337112812761647
+    },
+    "43": {
+     "edge_market": -1.7475409844689622,
+     "grid_set": "grid",
+     "rps": 0.2158459716697427
+    },
+    "44": {
+     "edge_market": -1.9095242070916951,
+     "grid_set": "grid",
+     "rps": 0.21746580389597003
+    }
+   },
+   "rps": {
+    "test_known19": 0.2135912942770898,
+    "test_known19_mask": 0.21598201186718655,
+    "test_known25": 0.21556096789777643,
+    "test_known25_mask": 0.2131391040011145
+   },
+   "rps_forecaster_k19": 0.21053714084606917,
+   "rps_forecaster_k25": 0.20391502835982064,
+   "rps_market_k19": 0.20930028222626085,
+   "rps_market_k25": 0.19837056182505308,
+   "rps_unlock": {
+    "ci90": [
+     -0.6642364609178358,
+     1.62675275826957
+    ],
+    "ci95": [
+     -0.9039998663337699,
+     1.866516163685504
+    ],
+    "df": 20.151538141618122,
+    "p": 0.47718092584417987,
+    "p_holm_two": 0.47718092584417987,
+    "point": 0.48125814867586714,
+    "se_club": 0.6526732465040078,
+    "se_seed": 0.12430794006925366
+   },
+   "unparsed_prediction": {
+    "test_known19": 0,
+    "test_known19_mask": 0,
+    "test_known25": 0,
+    "test_known25_mask": 0
+   },
+   "unparsed_score": {
+    "test_known19": 0,
+    "test_known19_mask": 0,
+    "test_known25": 0,
+    "test_known25_mask": 0
+   }
+  },
+  "l31i": {
+   "answers": {
+    "test_known19": 600,
+    "test_known19_mask": 600,
+    "test_known25": 600,
+    "test_known25_mask": 600
+   },
+   "club_surprises": [],
+   "copies_favourite": {
+    "test_known19": 87.0,
+    "test_known19_mask": 85.83333333333333,
+    "test_known25": 82.0,
+    "test_known25_mask": 77.66666666666666
+   },
+   "edge_forecaster_k19": {
+    "ci90": [
+     0.4371079373394043,
+     3.2684407850238455
+    ],
+    "ci95": [
+     0.14174720656576767,
+     3.5638015157974823
+    ],
+    "df": 20.904788422880184,
+    "p": 0.03516431689922947,
+    "point": 1.852774361181625,
+    "se_club": 0.79090477944858,
+    "se_seed": 0.22590144096064999
+   },
+   "edge_forecaster_k25": {
+    "ci90": [
+     -2.3295804475606765,
+     0.9416947844196679
+    ],
+    "ci95": [
+     -2.687768802155166,
+     1.2998831390141574
+    ],
+    "df": 13.399606829107617,
+    "p": 0.4664332339287873,
+    "point": -0.6939428315705043,
+    "se_club": 0.7654240805759434,
+    "se_seed": 0.5206364457559844
+   },
+   "edge_market_k19": {
+    "ci90": [
+     0.28155082374080737,
+     3.176626174660778
+    ],
+    "ci95": [
+     -0.02050162595651321,
+     3.478678624358099
+    ],
+    "df": 20.87092618973889,
+    "p": 0.0525022751493768,
+    "point": 1.7290884992007927,
+    "se_club": 0.8100803515113572,
+    "se_seed": 0.22590144096064999
+   },
+   "edge_market_k25": {
+    "ci90": [
+     -2.8790991956316887,
+     0.38232022553717876
+    ],
+    "ci95": [
+     -3.2365693512662177,
+     0.7397903811717079
+    ],
+    "df": 13.300403264644093,
+    "p": 0.1984830743721834,
+    "point": -1.2483894850472548,
+    "se_club": 0.7614313575272402,
+    "se_seed": 0.5206364457559844
+   },
+   "exact_pct": {
+    "test_known19": 32.33333333333333,
+    "test_known19_mask": 8.833333333333334,
+    "test_known25": 10.166666666666666,
+    "test_known25_mask": 10.166666666666666
+   },
+   "exact_unlock": {
+    "ci90": [
+     13.851619659216057,
+     33.14838034078394
+    ],
+    "ci95": [
+     11.827620899757472,
+     35.17237910024252
+    ],
+    "df": 19.662258040516967,
+    "p": 0.0004504501779208007,
+    "p_holm_two": 0.0009009003558416014,
+    "point": 23.5,
+    "se_club": 5.53708932446773,
+    "se_seed": 0.7637626158259738
+   },
+   "exact_unlock_main_design": 19.400000000000002,
+   "exact_unlock_p": 0.0004504501779208007,
+   "grid_files": {
+    "test_known19": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known19_mask": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known25": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known25_mask": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ]
+   },
+   "grid_set": {
+    "test_known19": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ],
+    "test_known19_mask": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ],
+    "test_known25": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ],
+    "test_known25_mask": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ]
+   },
+   "named_19": 32.33333333333333,
+   "named_19_drop_over_10": false,
+   "named_19_main_design": 32.2,
+   "names_hidden_naming_a_club": {
+    "test_known19_mask": {
+     "main_design": {
+      "answers": 600,
+      "naming_a_club": 270,
+      "own_club_any": 13.666666666666666,
+      "own_clubs_both": 0.6666666666666667,
+      "share": 45.0
+     },
+     "rv15": {
+      "answers": 600,
+      "naming_a_club": 331,
+      "own_club_any": 14.833333333333334,
+      "own_clubs_both": 1.0,
+      "share": 55.166666666666664
+     }
+    },
+    "test_known25_mask": {
+     "main_design": {
+      "answers": 600,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     },
+     "rv15": {
+      "answers": 600,
+      "naming_a_club": 0,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 0.0
+     }
+    }
+   },
+   "parsed_both": {
+    "test_known19": 600,
+    "test_known19_mask": 600,
+    "test_known25": 600,
+    "test_known25_mask": 600
+   },
+   "per_seed_k19": {
+    "42": {
+     "edge_market": 1.2995630304293904,
+     "grid_set": "grid_samecard",
+     "rps": 0.19630465192196694
+    },
+    "43": {
+     "edge_market": 1.8225034406859768,
+     "grid_set": "grid",
+     "rps": 0.19107524781940108
+    },
+    "44": {
+     "edge_market": 2.065199026487008,
+     "grid_set": "grid",
+     "rps": 0.18864829196139077
+    }
+   },
+   "per_seed_k25": {
+    "42": {
+     "edge_market": -2.2097721756362656,
+     "grid_set": "grid_samecard",
+     "rps": 0.22046828358141574
+    },
+    "43": {
+     "edge_market": -1.1141002437087573,
+     "grid_set": "grid",
+     "rps": 0.20951156426214065
+    },
+    "44": {
+     "edge_market": -0.42129603579674213,
+     "grid_set": "grid",
+     "rps": 0.2025835221830205
+    }
+   },
+   "rps": {
+    "test_known19": 0.19200939723425292,
+    "test_known19_mask": 0.22140164336211102,
+    "test_known25": 0.21085445667552563,
+    "test_known25_mask": 0.2157028134800554
+   },
+   "rps_forecaster_k19": 0.21053714084606917,
+   "rps_forecaster_k25": 0.20391502835982064,
+   "rps_market_k19": 0.20930028222626085,
+   "rps_market_k25": 0.19837056182505308,
+   "rps_unlock": {
+    "ci90": [
+     1.1626659797419872,
+     3.7461118849236827
+    ],
+    "ci95": [
+     0.8931325375465785,
+     4.015645327119091
+    ],
+    "df": 20.876057317088687,
+    "p": 0.0036735206769730328,
+    "p_holm_two": 0.0073470413539460655,
+    "point": 2.4543889323328347,
+    "se_club": 0.7048621096128052,
+    "se_seed": 0.2576386181673351
+   },
+   "unparsed_prediction": {
+    "test_known19": 0,
+    "test_known19_mask": 0,
+    "test_known25": 0,
+    "test_known25_mask": 0
+   },
+   "unparsed_score": {
+    "test_known19": 0,
+    "test_known19_mask": 0,
+    "test_known25": 0,
+    "test_known25_mask": 0
+   }
+  },
+  "q7i": {
+   "answers": {
+    "test_known19": 600,
+    "test_known19_mask": 600,
+    "test_known25": 600,
+    "test_known25_mask": 600
+   },
+   "club_surprises": [
+    "test_known19_mask: any-club share more than 15 points from the main design's"
+   ],
+   "copies_favourite": {
+    "test_known19": 86.66666666666667,
+    "test_known19_mask": 89.0,
+    "test_known25": 84.5,
+    "test_known25_mask": 85.5
+   },
+   "edge_forecaster_k19": {
+    "ci90": [
+     -1.167508287919937,
+     0.4002075466669183
+    ],
+    "ci95": [
+     -1.3315670718341892,
+     0.5642663305811705
+    ],
+    "df": 20.165936086557707,
+    "p": 0.4086757619523908,
+    "point": -0.3836503706265093,
+    "se_club": 0.4179623719583617,
+    "se_seed": 0.17896555048747112
+   },
+   "edge_forecaster_k25": {
+    "ci90": [
+     -2.041209190989867,
+     -0.3262808027056092
+    ],
+    "ci95": [
+     -2.2227118427560573,
+     -0.1447781509394192
+    ],
+    "df": 17.903978251227045,
+    "p": 0.027796185568621106,
+    "point": -1.183744996847738,
+    "se_club": 0.4373417195522678,
+    "se_seed": 0.23044120345165922
+   },
+   "edge_market_k19": {
+    "ci90": [
+     -1.5197362457313952,
+     0.5050637805167121
+    ],
+    "ci95": [
+     -1.7308797006358358,
+     0.7162072354211526
+    ],
+    "df": 20.998209294794375,
+    "p": 0.3982605015269838,
+    "point": -0.5073362326073416,
+    "se_club": 0.5604685234939039,
+    "se_seed": 0.178965550487471
+   },
+   "edge_market_k25": {
+    "ci90": [
+     -2.848773482103586,
+     -0.6276098185453913
+    ],
+    "ci95": [
+     -3.080633564295307,
+     -0.39574973635367033
+    ],
+    "df": 20.747430155864116,
+    "p": 0.013658814530236443,
+    "point": -1.7381916503244887,
+    "se_club": 0.6024793527113046,
+    "se_seed": 0.23044120345165928
+   },
+   "exact_pct": {
+    "test_known19": 8.0,
+    "test_known19_mask": 7.166666666666667,
+    "test_known25": 11.833333333333334,
+    "test_known25_mask": 11.666666666666666
+   },
+   "exact_unlock": {
+    "ci90": [
+     -3.731364689457422,
+     5.064698022790756
+    ],
+    "ci95": [
+     -4.664152430259976,
+     5.997485763593309
+    ],
+    "df": 17.560030839839747,
+    "p": 0.7954509643085974,
+    "point": 0.6666666666666667,
+    "se_club": 2.2295080489540458,
+    "se_seed": 1.201850425154663
+   },
+   "exact_unlock_main_design": -2.500000000000001,
+   "exact_unlock_p": 0.7954509643085974,
+   "grid_files": {
+    "test_known19": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known19_mask": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known25": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ],
+    "test_known25_mask": [
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     },
+     {
+      "ok": 200,
+      "prompts": 200
+     }
+    ]
+   },
+   "grid_set": {
+    "test_known19": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ],
+    "test_known19_mask": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ],
+    "test_known25": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ],
+    "test_known25_mask": [
+     "grid_samecard",
+     "grid",
+     "grid"
+    ]
+   },
+   "named_19": 8.0,
+   "named_19_drop_over_10": false,
+   "named_19_main_design": 7.666666666666666,
+   "names_hidden_naming_a_club": {
+    "test_known19_mask": {
+     "main_design": {
+      "answers": 600,
+      "naming_a_club": 253,
+      "own_club_any": 5.833333333333333,
+      "own_clubs_both": 0.16666666666666669,
+      "share": 42.16666666666667
+     },
+     "rv15": {
+      "answers": 600,
+      "naming_a_club": 24,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 4.0
+     }
+    },
+    "test_known25_mask": {
+     "main_design": {
+      "answers": 600,
+      "naming_a_club": 67,
+      "own_club_any": 1.5,
+      "own_clubs_both": 0.0,
+      "share": 11.166666666666666
+     },
+     "rv15": {
+      "answers": 600,
+      "naming_a_club": 9,
+      "own_club_any": 0.0,
+      "own_clubs_both": 0.0,
+      "share": 1.5
+     }
+    }
+   },
+   "parsed_both": {
+    "test_known19": 600,
+    "test_known19_mask": 600,
+    "test_known25": 600,
+    "test_known25_mask": 600
+   },
+   "per_seed_k19": {
+    "42": {
+     "edge_market": -0.44947778393420734,
+     "grid_set": "grid_samecard",
+     "rps": 0.21379506006560292
+    },
+    "43": {
+     "edge_market": -0.23036464831191483,
+     "grid_set": "grid",
+     "rps": 0.21160392870938
+    },
+    "44": {
+     "edge_market": -0.8421662655758971,
+     "grid_set": "grid",
+     "rps": 0.21772194488201982
+    }
+   },
+   "per_seed_k25": {
+    "42": {
+     "edge_market": -1.2774814101319643,
+     "grid_set": "grid_samecard",
+     "rps": 0.21114537592637272
+    },
+    "43": {
+     "edge_market": -1.9576380270899447,
+     "grid_set": "grid",
+     "rps": 0.21794694209595253
+    },
+    "44": {
+     "edge_market": -1.9794555137515601,
+     "grid_set": "grid",
+     "rps": 0.21816511696256868
+    }
+   },
+   "rps": {
+    "test_known19": 0.21437364455233424,
+    "test_known19_mask": 0.22144411542307285,
+    "test_known25": 0.215752478328298,
+    "test_known25_mask": 0.21140157289971898
+   },
+   "rps_forecaster_k19": 0.21053714084606917,
+   "rps_forecaster_k25": 0.20391502835982064,
+   "rps_market_k19": 0.20930028222626085,
+   "rps_market_k25": 0.19837056182505308,
+   "rps_unlock": {
+    "ci90": [
+     -0.3492341251766286,
+     2.6335093850401394
+    ],
+    "ci95": [
+     -0.6613913795939403,
+     2.945666639457451
+    ],
+    "df": 20.15274804854558,
+    "p": 0.20151652440255793,
+    "point": 1.1421376299317554,
+    "se_club": 0.8497278561880213,
+    "se_seed": 0.161946110776478
+   },
+   "unparsed_prediction": {
+    "test_known19": 0,
+    "test_known19_mask": 0,
+    "test_known25": 0,
+    "test_known25_mask": 0
+   },
+   "unparsed_score": {
+    "test_known19": 0,
+    "test_known19_mask": 0,
+    "test_known25": 0,
+    "test_known25_mask": 0
+   }
+  }
+ },
+ "predictions": {
+  "P-o1": {
+   "g2i": false,
+   "l31i": true
+  },
+  "P-o2": false,
+  "P-o3": {
+   "g2i": true,
+   "l31i": true
+  },
+  "P-o4": {
+   "g2i": true,
+   "l31i": true,
+   "q7i": true
+  }
+ },
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "status": "rv15 (approved variant B), Nov 4, 2026"
+}

@@ -1,0 +1,201 @@
+{
+ "definitions": "Prices of the GPU runs blind review 9 suggests (notes/review_blind9_nov3.md, triage C), from the accounting of the same job\ntypes on this cluster (rerun/compute/sacct_2026-10-22_to_nov02c.txt). Nothing is run on a GPU here.\n\n    python analysis/rv9_price.py\n\nPer-run GPU-hours are the mean ElapsedRaw x GPUs of completed jobs of the same type:\n  main arm      r10s-<model> array tasks (one 192-match arm: three epochs and the four tests), and r8h1-<qwen>-<arm>-s<seed> jobs\n                for the Qwen models, r22-run for OLMo-2; the two Qwen2.5-14B League Two jobs that ran twice as long are kept.\n  control arm   r13d-ctl-<model> (the round-13 controls, one 192-match arm with its tests)\n  2,000 alone   the one round-21 fake run trained alone (job 13230210, Llama-3.1-8B) and the round-13 2,000-match real runs\n                (r13d-big-*), which give each model's time relative to Llama-3.1-8B\n  probe         r19-6* direct-question audit jobs on base and instruction-tuned models (inference only), pilots left out\nWall clock assumes every run of a version starts at once (the GPUs were free enough for that in rounds 10, 13 and 21), plus a\nfirst-seed check before the rest. Writes analysis/rv9_price.json.\n",
+ "measured": {
+  "2000 alone": {
+   "_measured_l31i": 0.6683333333333333,
+   "g3i": 1.1748565438093137,
+   "l31i": 0.6683333333333333,
+   "mi": 0.639528223560446
+  },
+  "2000 shared per run": 0.5519830246913581,
+  "control g2i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.6741666666666666,
+   "mean_h": 1.647175925925926,
+   "n": 6
+  },
+  "control g3i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.9480555555555557,
+   "mean_h": 1.9093055555555554,
+   "n": 6
+  },
+  "control l31i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.0386111111111112,
+   "mean_h": 1.0186574074074073,
+   "n": 6
+  },
+  "control l3i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.0405555555555555,
+   "mean_h": 0.9662037037037036,
+   "n": 6
+  },
+  "control mi": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.1402777777777777,
+   "mean_h": 0.9832407407407406,
+   "n": 6
+  },
+  "main g2i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 2.1355555555555554,
+   "mean_h": 2.077986111111111,
+   "n": 8
+  },
+  "main g3i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 2.651111111111111,
+   "mean_h": 2.505243055555556,
+   "n": 8
+  },
+  "main l31i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.3322222222222222,
+   "mean_h": 1.3009374999999999,
+   "n": 8
+  },
+  "main l3i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.321388888888889,
+   "mean_h": 1.264201388888889,
+   "n": 8
+  },
+  "main l70i": {
+   "gpu": [
+    "a6000"
+   ],
+   "max_h": 4.387222222222222,
+   "mean_h": 3.572870370370371,
+   "n": 12
+  },
+  "main mi": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.3911111111111112,
+   "mean_h": 1.365763888888889,
+   "n": 8
+  },
+  "main o7i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 0.6591666666666667,
+   "mean_h": 0.42793981481481475,
+   "n": 12
+  },
+  "main q14i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 4.124722222222222,
+   "mean_h": 2.436412037037037,
+   "n": 12
+  },
+  "main q3": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.8158333333333334,
+   "mean_h": 1.708611111111111,
+   "n": 12
+  },
+  "main q7i": {
+   "gpu": [
+    "a5000"
+   ],
+   "max_h": 1.3069444444444445,
+   "mean_h": 1.1749999999999998,
+   "n": 12
+  },
+  "probe audit": {
+   "gpu": [
+    "rtx_pro_6000"
+   ],
+   "max_h": 2.376388888888889,
+   "mean_h": 0.6239285714285714,
+   "n": 14
+  }
+ },
+ "prices": {
+  "a_derangement": {
+   "full": {
+    "gpu_h": 155.35780092592594,
+    "runs": 84,
+    "wall_h": 9.774444444444445,
+    "what": "both fake arms (Premier League and League Two) for all ten models at their seed counts (five for the six knowing models, three for the Qwen models and OLMo-2)"
+   },
+   "minimal": {
+    "gpu_h": 25.542395833333337,
+    "runs": 15,
+    "wall_h": 5.302222222222222,
+    "what": "the Premier League fake arm for the five small knowing models, seeds 42-44"
+   }
+  },
+  "b_date_shuffled": {
+   "full": {
+    "gpu_h": 13.049166666666666,
+    "runs": 10,
+    "wall_h": 2.4480555555555554,
+    "what": "the five small knowing models, seeds 45 and 46"
+   },
+   "minimal": {
+    "gpu_h": 2.0373148148148146,
+    "runs": 2,
+    "wall_h": 1.0386111111111112,
+    "what": "Llama-3.1-8B, seeds 45 and 46"
+   }
+  },
+  "c_min_k": {
+   "full": {
+    "gpu_h": 8.423035714285714,
+    "note": "estimate",
+    "runs": 18,
+    "wall_h": 2.0,
+    "what": "also the 2024-25 pool and the 2025-26 test, two text forms, and the instruction-tuned models that were trained"
+   },
+   "minimal": {
+    "gpu_h": 2.8076785714285712,
+    "note": "estimate: half a direct-question audit job a model",
+    "runs": 9,
+    "wall_h": 1.0,
+    "what": "Min-K% on the six knowing base models and the three Qwen base models: the Premier League and League Two pools, the 2019-20 test and the fictional fixtures (about 1,000 texts a model); a pilot first measures it"
+   }
+  },
+  "d_alone": {
+   "full": {
+    "gpu_h": 14.227975270885226,
+    "runs": 17,
+    "wall_h": 1.6748565438093137,
+    "what": "all 17 shared fake runs again, each alone"
+   },
+   "minimal": {
+    "gpu_h": 1.8143847673697597,
+    "runs": 2,
+    "wall_h": 1.4748565438093137,
+    "what": "Gemma-3-12B and Mistral-7B big_known_fake seed 42 alone (Llama-3.1-8B's seed 42 already ran alone), compared with their shared runs"
+   }
+  }
+ },
+ "source": "rerun/compute/sacct_2026-10-22_to_nov02c.txt"
+}

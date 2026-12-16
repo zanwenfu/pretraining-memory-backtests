@@ -1,0 +1,7 @@
+98a5ac56c4e65fd8686550497bb2f6ec code/rv50/answer_rv50.py
+8fe0fa29f2862e24d71b5dcb02b73aaf code/rv50/train_rv50.py
+ac2b39e0d20064e7b13244b3ca98d4f6 code/rv50/tok_rv50.py
+e7c541a549e0a24620efa383796a972e code/rv50/cpi_rv50.py
+a6ade98cb791ab7103b758cc6c4a356a code/rv50/read_rv50.py
+ea8c8be880770303c7e6c6ef1b27cfbd code/rv50/stub_rv50.py
+455bb6a22ab0bb3a7c3bdb4c49b91e5f code/rv50/budget_rv50.py

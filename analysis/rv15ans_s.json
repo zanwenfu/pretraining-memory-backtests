@@ -1,0 +1,92 @@
+{
+ "definitions": "Round rv15, the card and written answers (notes/predictions_rv15_odds.md): one adapter's answers from two cards, row for row.\nPost hoc: a check on the method, not one of the round's predictions. CPU only, saved outputs.\n\n    python analysis/rv15ans_s.py --repo <football-llm-scaling checkout> --second <folder with the second card's answers>\n\nPer test, second card against the saved answers (rerun/rv15/results/l31i): the share of identical answers, of answers with a\ndifferent score line and with a different stated result, exact-score accuracy on each, hits gained and lost, and the change\nin accuracy with its paired and club-aware intervals. Writes analysis/rv15ans_s.json.\n",
+ "second": "13260859",
+ "status": "rv15 card and written answers, post hoc, Nov 4, 2026",
+ "tests": {
+  "test_known19": {
+   "change": {
+    "ci90_paired": [
+     -1.9335426906771591,
+     0.9335426906771591
+    ],
+    "ci95_paired": [
+     -2.2106226476816193,
+     1.210622647681619
+    ],
+    "largest_abs": 100.0,
+    "mean": -0.5,
+    "mean_abs": 1.5,
+    "n": 200,
+    "sd": 12.267946550373216,
+    "se_paired": 0.8674748197003014
+   },
+   "change_club": {
+    "ci90": [
+     -1.9999791739123745,
+     0.9999791739123733
+    ],
+    "ci95": [
+     -2.3156456642262415,
+     1.3156456642262406
+    ],
+    "df": 19.0,
+    "p": 0.571120280417449,
+    "point": -0.5000000000000004,
+    "se_club": 0.8674748197003013,
+    "se_seed": 0.0
+   },
+   "exact_first": 32.0,
+   "exact_second": 31.5,
+   "hits_gained": 1,
+   "hits_lost": 2,
+   "identical_pct": 59.0,
+   "n": 200,
+   "other_result_pct": 4.5,
+   "other_score_pct": 8.0,
+   "unparsed_second": 0
+  },
+  "test_known19_mask": {
+   "change": {
+    "ci90_paired": [
+     -2.246691187902974,
+     3.246691187902974
+    ],
+    "ci95_paired": [
+     -2.7775809069173327,
+     3.7775809069173327
+    ],
+    "largest_abs": 100.0,
+    "mean": 0.5,
+    "mean_abs": 5.5,
+    "n": 200,
+    "sd": 23.50558577900305,
+    "se_paired": 1.6620959100095132
+   },
+   "change_club": {
+    "ci90": [
+     -2.373984573892917,
+     3.3739845738929173
+    ],
+    "ci95": [
+     -2.978806720383579,
+     3.97880672038358
+    ],
+    "df": 19.0,
+    "p": 0.7668150738567221,
+    "point": 0.5000000000000004,
+    "se_club": 1.6620959100095134,
+    "se_seed": 0.0
+   },
+   "exact_first": 7.5,
+   "exact_second": 8.0,
+   "hits_gained": 6,
+   "hits_lost": 5,
+   "identical_pct": 27.0,
+   "n": 200,
+   "other_result_pct": 8.0,
+   "other_score_pct": 31.5,
+   "unparsed_second": 0
+  }
+ },
+ "under_1_point_on_each": true
+}

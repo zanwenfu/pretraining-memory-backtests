@@ -1,0 +1,175 @@
+{
+ "definitions": "Round rv27: the placebo unlock between two seasons after every model's cutoff (owner's yes Nov 12, 2026, after blind review 19;\npredictions, reading rules and this code registered in notes/predictions_rv27_placebo2425.md before any job on the test).\nCPU only, from saved answers.\n\n    python analysis/rv27p_s.py --repo <football-llm-scaling checkout>                 the registered analysis (writes rv27p_s.json)\n    python analysis/rv27p_s.py --repo <checkout> --known-answer                       the same code on the 2019-20 files (writes nothing)\n\nThe unlock (Eq. 1) assumes that, without memory, hiding names costs the same in the two seasons it compares. Its placebo compares\ntwo seasons that neither the model nor anything else lets it recall: (shown - hidden on Premier League 2024-25) - (shown - hidden\non 2025-26), for the real Premier League arm (trained on 2016-18), exact-score accuracy, in the five models whose documented cutoff\nor release precedes 2024-25 (Llama-3-8B, Llama-3.1-8B, Llama-3.1-70B, Mistral-7B, Gemma-2-9B). Seeds and 2025-26 files are those of\nrv11_s.pl_runs (Table 2's unlock). Answers: rerun/rv27/results/<tag>/known_real_s<seed>__test_known24[_mask].json; prompts:\nrerun/rv27/prompts/test_known24[_mask].jsonl. Every interval is the paper's club-aware t interval (r18_s.spec and r18_s.t_based).\n  per model   the placebo, its 95% and 90% intervals, and Holm's correction over the five (r13_s.holm).\n  pooled      the mean of the five placebos (coefficients 1/5; each model's seeds under its own label, so each keeps its seed term).\n  margins     each model's half_at from rv15_s.json (the extra pre-cutoff cost of hiding names that would halve its share), read here,\n              not retyped.\n--known-answer runs every measure with the 2019-20 files in place of the 2024-25 ones; each model's value must equal its unlock in\nrv11_s.json (plu10), as in rv26h_s.py.\n",
+ "models": {
+  "g2i": {
+   "ci90": [
+    -10.63784054072273,
+    -0.9621594592772738
+   ],
+   "ci95": [
+    -11.639675147968042,
+    0.03967514796803934
+   ],
+   "df": 22.89463490832674,
+   "half_at": 5.7500000000000036,
+   "includes_zero_95": true,
+   "n": {
+    "test_known24": 200,
+    "test_known25": 200
+   },
+   "p": 0.051449290558271965,
+   "p_holm": 0.2572464527913598,
+   "point": -5.800000000000001,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "significant": false,
+   "within_half_at_90": false
+  },
+  "l31i": {
+   "ci90": [
+    -6.751853448606504,
+    1.1518534486065017
+   ],
+   "ci95": [
+    -7.57963501718587,
+    1.9796350171858683
+   ],
+   "df": 19.984165966464577,
+   "half_at": 3.3000000000000007,
+   "includes_zero_95": true,
+   "n": {
+    "test_known24": 200,
+    "test_known25": 200
+   },
+   "p": 0.23590471993618864,
+   "p_holm": 0.9436188797447546,
+   "point": -2.800000000000001,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "significant": false,
+   "within_half_at_90": false
+  },
+  "l3i": {
+   "ci90": [
+    -2.6219171074195398,
+    5.6219171074195415
+   ],
+   "ci95": [
+    -3.475194285640905,
+    6.475194285640907
+   ],
+   "df": 22.9982614871547,
+   "half_at": 13.600000000000005,
+   "includes_zero_95": true,
+   "n": {
+    "test_known24": 200,
+    "test_known25": 200
+   },
+   "p": 0.5389658948339946,
+   "p_holm": 1.0,
+   "point": 1.5000000000000007,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "significant": false,
+   "within_half_at_90": true
+  },
+  "l70i": {
+   "ci90": [
+    -6.066956753048293,
+    4.4669567530482945
+   ],
+   "ci95": [
+    -7.170618366649259,
+    5.57061836664926
+   ],
+   "df": 19.902171150328567,
+   "half_at": 34.35,
+   "includes_zero_95": true,
+   "n": {
+    "test_known24": 200,
+    "test_known25": 200
+   },
+   "p": 0.7959907710103573,
+   "p_holm": 1.0,
+   "point": -0.7999999999999994,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "significant": false,
+   "within_half_at_90": true
+  },
+  "mi": {
+   "ci90": [
+    -4.374837633979666,
+    2.174837633979664
+   ],
+   "ci95": [
+    -5.056263174682236,
+    2.8562631746822347
+   ],
+   "df": 21.576190072878898,
+   "half_at": 3.049999999999997,
+   "includes_zero_95": true,
+   "n": {
+    "test_known24": 200,
+    "test_known25": 200
+   },
+   "p": 0.5697274248149199,
+   "p_holm": 1.0,
+   "point": -1.100000000000001,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "significant": false,
+   "within_half_at_90": false
+  }
+ },
+ "pooled": {
+  "ci90": [
+   -4.242269982758081,
+   0.6422699827580817
+  ],
+  "ci95": [
+   -4.745530536060833,
+   1.1455305360608323
+  ],
+  "df": 24.432873329210928,
+  "n": {
+   "test_known24": 200,
+   "test_known25": 200
+  },
+  "p": 0.21955143822130363,
+  "point": -1.8000000000000003
+ },
+ "q1": {
+  "holds": true
+ },
+ "q2": {
+  "holds": true,
+  "margin": 5.0
+ },
+ "status": "registered: notes/predictions_rv27_placebo2425.md, before any job on the test"
+}

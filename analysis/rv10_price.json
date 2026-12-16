@@ -1,0 +1,990 @@
+{
+ "definitions": "Prices of blind reviews 10, 11, 12 and 13's GPU runs (notes/predictions_rv10.md, notes/predictions_rv12.md): the result-only\narm with the standard adapters re-evaluated on the same 380-match tests (review 10, item 11), the stronger anonymisation\n(review 10, item 12), the standard adapters on all 380 matches of three seasons and 20-shot prompting (review 11, items 9 and\n10), what a +-2 equivalence test of the stated result could show, the answer-format grid and the main arms re-decoded with\nthe repetition penalty off (review 12, items 8 and 9), the grid's no-reasoning-line cell for the 70B, the answer grids\nthat would give the four other small knowing models an RPS backtest, and the line split on a second large knowing model\n(review 13); the real Premier League arm without the reasoning line for the 70B and Llama-3.1-8B, the rest of their 2x2,\nand the planted-memory check (review 14). Nothing is run on a GPU here.\n\n    python analysis/rv10_price.py\n\nEvery stage is timed from the logs of the same job type on this cluster (rerun/rv10/log_seconds.tsv, read from the round-10 S\nmain-arm jobs, which trained one 192-match arm and answered six 200-match tests, and from the grid correction's answer-\nprobability jobs), and the job totals are checked against the accounting (rerun/compute/sacct_2026-10-22_to_nov02c.txt):\n  train      mean TRAIN SECONDS of the model's round-10 S runs (three epochs on 192 matches; the result-only target is a few\n             tokens shorter, so this is an upper bound)\n  answer     mean EVAL SECONDS per 200-prompt test (model load included), scaled by prompts for a 180-prompt test. Answer\n             processes share the GPU at the counts measured in round 21 (PAR in rerun/rv10/submit_rv10.sh), so a job's\n             answer stage takes ceil(tests / PAR) test times\n  probs      three result openings per prompt, prompt computed once: priced at the cached 108-opening grid's time per\n             prompt (Mistral-7B, the grid correction), an upper bound, scaled to each model by its answer time\n  stage      the 70B's copy to node-local disk, once per job\nEach job is one GPU; GPU-hours are job hours. Wall clock assumes every job of a step starts at once. Writes\nanalysis/rv10_price.json.\n",
+ "equivalence_projection": {
+  "g2i": {
+   "hw90_200": 7.502715037874737,
+   "hw90_380_one_season": 5.934413127786055,
+   "hw90_380_two_seasons": 5.418811351008578,
+   "point_200": 4.700000000000005,
+   "zero_effect_passes_pm2_two_seasons": false
+  },
+  "g3i": {
+   "hw90_200": 4.67262160643979,
+   "hw90_380_one_season": 3.834790824380372,
+   "hw90_380_two_seasons": 3.5673076678704665,
+   "point_200": 4.400000000000004,
+   "zero_effect_passes_pm2_two_seasons": false
+  },
+  "l31i": {
+   "hw90_200": 3.820979367112787,
+   "hw90_380_one_season": 2.8771806523098142,
+   "hw90_380_two_seasons": 2.5538474136431026,
+   "point_200": 0.5000000000000004,
+   "zero_effect_passes_pm2_two_seasons": false
+  },
+  "l3i": {
+   "hw90_200": 6.085836018776466,
+   "hw90_380_one_season": 4.639909754355686,
+   "hw90_380_two_seasons": 4.149796098871814,
+   "point_200": 2.400000000000002,
+   "zero_effect_passes_pm2_two_seasons": false
+  },
+  "l70i": {
+   "hw90_200": 4.482965445737524,
+   "hw90_380_one_season": 3.9579716889351384,
+   "hw90_380_two_seasons": 3.799287371344896,
+   "point_200": -2.099999999999996,
+   "zero_effect_passes_pm2_two_seasons": false
+  },
+  "mi": {
+   "hw90_200": 4.086388749224945,
+   "hw90_380_one_season": 3.220023660056536,
+   "hw90_380_two_seasons": 2.9343164970879836,
+   "point_200": 4.0999999999999925,
+   "zero_effect_passes_pm2_two_seasons": false
+  }
+ },
+ "grid_per_prompt_s": 0.5726190476190476,
+ "measured": {
+  "g2i": {
+   "job_minus_stages_s": 0.125,
+   "jobs_matched": 8,
+   "n_tests": 48,
+   "n_train": 8,
+   "probs_per_prompt_s": 0.8755554025699005,
+   "test200_s": 1173.3125,
+   "train_s": 440.75
+  },
+  "g3i": {
+   "job_minus_stages_s": 0.375,
+   "jobs_matched": 8,
+   "n_tests": 48,
+   "n_train": 8,
+   "probs_per_prompt_s": 1.0144776681883352,
+   "test200_s": 1359.4791666666667,
+   "train_s": 861.625
+  },
+  "l31i": {
+   "job_minus_stages_s": 0.0,
+   "jobs_matched": 8,
+   "n_tests": 48,
+   "n_train": 8,
+   "probs_per_prompt_s": 0.5428166770740007,
+   "test200_s": 727.4166666666666,
+   "train_s": 318.875
+  },
+  "l3i": {
+   "job_minus_stages_s": 0.5,
+   "jobs_matched": 8,
+   "n_tests": 48,
+   "n_train": 8,
+   "probs_per_prompt_s": 0.526492999936651,
+   "test200_s": 705.5416666666666,
+   "train_s": 317.375
+  },
+  "l70i": {
+   "job_minus_stages_s": 3.5,
+   "jobs_matched": 12,
+   "n_tests": 64,
+   "n_train": 12,
+   "probs_per_prompt_s": 1.4326008848819574,
+   "stage_s": 840.9166666666666,
+   "test200_s": 1919.796875,
+   "train_s": 1779.0
+  },
+  "mi": {
+   "job_minus_stages_s": 0.375,
+   "jobs_matched": 8,
+   "n_tests": 48,
+   "n_train": 8,
+   "probs_per_prompt_s": 0.5726190476190476,
+   "test200_s": 767.3541666666666,
+   "train_s": 312.25
+  }
+ },
+ "par": {
+  "g2i": 2,
+  "g3i": 2,
+  "l31i": 3,
+  "l3i": 3,
+  "l70i": 1,
+  "mi": 4
+ },
+ "prices": {
+  "anonymisation": {
+   "full": {
+    "gpu_h": 13.574464699074074,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_run_h": {
+     "g2i": 0.34258680555555554,
+     "g3i": 0.39429976851851856,
+     "l31i": 0.21872685185185184,
+     "l3i": 0.21265046296296294,
+     "l70i": 1.3168084490740741,
+     "mi": 0.22982060185185185
+    },
+    "runs": 30,
+    "seeds": 5,
+    "wall_h_if_gpus_free": 2.6336168981481483
+   },
+   "minimal": {
+    "gpu_h": 8.144678819444444,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_run_h": {
+     "g2i": 0.34258680555555554,
+     "g3i": 0.39429976851851856,
+     "l31i": 0.21872685185185184,
+     "l3i": 0.21265046296296294,
+     "l70i": 1.3168084490740741,
+     "mi": 0.22982060185185185
+    },
+    "runs": 18,
+    "seeds": 3,
+    "wall_h_if_gpus_free": 2.6336168981481483
+   }
+  },
+  "fewshot20": {
+   "full": {
+    "factor": 1.5,
+    "gpu_h": 7.15777199074074,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 0.9944270833333333,
+     "g3i": 1.1495659722222222,
+     "l31i": 0.6228472222222222,
+     "l3i": 0.6046180555555556,
+     "l70i": 3.4499160879629627,
+     "mi": 0.33639756944444443
+    },
+    "tests_per_model": 4,
+    "wall_h_if_gpus_free": 3.4499160879629627
+   },
+   "full_380": {
+    "factor": 1.5,
+    "gpu_h": 13.384890046296297,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 1.9721875,
+     "g3i": 2.282465277777778,
+     "l31i": 0.9259375,
+     "l3i": 0.89859375,
+     "l70i": 6.649577546296297,
+     "mi": 0.6561284722222223
+    },
+    "tests_per_model": 8,
+    "wall_h_if_gpus_free": 6.649577546296297
+   }
+  },
+  "format_grid": {
+   "full": {
+    "cells": {
+     "l31i i": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 1520,
+      "train": true
+     },
+     "l31i ii": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 0,
+      "train": true
+     },
+     "l31i iii": {
+      "a180": 4,
+      "a200": 0,
+      "probs": 0,
+      "train": false
+     },
+     "l31i iv": {
+      "a180": 4,
+      "a200": 0,
+      "probs": 1120,
+      "train": false
+     },
+     "l31i v": {
+      "a180": 4,
+      "a200": 1,
+      "probs": 1520,
+      "train": false
+     },
+     "l3i i": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 1520,
+      "train": true
+     },
+     "l3i ii": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 0,
+      "train": true
+     },
+     "l3i iii": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 0,
+      "train": true
+     },
+     "l3i iv": {
+      "a180": 4,
+      "a200": 0,
+      "probs": 1520,
+      "train": false
+     },
+     "l3i v": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 1520,
+      "train": true
+     },
+     "l70i i": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 1520,
+      "train": true
+     },
+     "l70i ii": {
+      "a180": 4,
+      "a200": 4,
+      "probs": 0,
+      "train": true
+     },
+     "l70i iii": {
+      "a180": 4,
+      "a200": 0,
+      "probs": 0,
+      "train": false
+     },
+     "l70i iv": {
+      "a180": 4,
+      "a200": 0,
+      "probs": 1120,
+      "train": false
+     },
+     "l70i v": {
+      "a180": 4,
+      "a200": 1,
+      "probs": 1520,
+      "train": false
+     }
+    },
+    "gpu_h": 81.14574811801214,
+    "gpu_h_cells": 79.99332038363714,
+    "gpu_h_pilot": 1.1524277343750002,
+    "models": [
+     "l70i",
+     "l31i",
+     "l3i"
+    ],
+    "per_cell": {
+     "l31i i": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 2.852147652071512,
+      "probability_prompts": 1520,
+      "train": true
+     },
+     "l31i ii": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 2.1342708333333333,
+      "probability_prompts": 0,
+      "train": true
+     },
+     "l31i iii": {
+      "answers_180": 4,
+      "answers_200": 0,
+      "gpu_h": 1.262361111111111,
+      "probability_prompts": 0,
+      "train": false
+     },
+     "l31i iv": {
+      "answers_180": 4,
+      "answers_200": 0,
+      "gpu_h": 1.7992990374912892,
+      "probability_prompts": 1120,
+      "train": false
+     },
+     "l31i v": {
+      "answers_180": 4,
+      "answers_200": 1,
+      "gpu_h": 1.9802379298492898,
+      "probability_prompts": 1520,
+      "train": false
+     },
+     "l3i i": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 2.7750387026975356,
+      "probability_prompts": 1520,
+      "train": true
+     },
+     "l3i ii": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 2.07875,
+      "probability_prompts": 0,
+      "train": true
+     },
+     "l3i iii": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 2.07875,
+      "probability_prompts": 0,
+      "train": true
+     },
+     "l3i iv": {
+      "answers_180": 4,
+      "answers_200": 0,
+      "gpu_h": 1.9226081471419803,
+      "probability_prompts": 1520,
+      "train": false
+     },
+     "l3i v": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 2.7750387026975356,
+      "probability_prompts": 1520,
+      "train": true
+     },
+     "l70i i": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 16.929445712864368,
+      "probability_prompts": 1520,
+      "train": true
+     },
+     "l70i ii": {
+      "answers_180": 4,
+      "answers_200": 4,
+      "gpu_h": 15.034826388888888,
+      "probability_prompts": 0,
+      "train": true
+     },
+     "l70i iii": {
+      "answers_180": 4,
+      "answers_200": 0,
+      "gpu_h": 7.153003472222221,
+      "probability_prompts": 0,
+      "train": false
+     },
+     "l70i iv": {
+      "answers_180": 4,
+      "answers_200": 0,
+      "gpu_h": 8.570089167903717,
+      "probability_prompts": 1120,
+      "train": false
+     },
+     "l70i v": {
+      "answers_180": 4,
+      "answers_200": 1,
+      "gpu_h": 10.647453525364368,
+      "probability_prompts": 1520,
+      "train": false
+     }
+    },
+    "runs": {
+     "eval": 21,
+     "train": 24
+    },
+    "version": "full: 380 matches per season",
+    "wall_h_if_gpus_free": 12.017220825358653
+   },
+   "minimal": {
+    "cells": {
+     "l31i i": {
+      "a180": 0,
+      "a200": 4,
+      "probs": 800,
+      "train": true
+     },
+     "l31i ii": {
+      "a180": 0,
+      "a200": 4,
+      "probs": 0,
+      "train": true
+     },
+     "l31i iv": {
+      "a180": 0,
+      "a200": 0,
+      "probs": 400,
+      "train": false
+     },
+     "l31i v": {
+      "a180": 0,
+      "a200": 1,
+      "probs": 800,
+      "train": false
+     },
+     "l3i i": {
+      "a180": 0,
+      "a200": 4,
+      "probs": 800,
+      "train": true
+     },
+     "l3i ii": {
+      "a180": 0,
+      "a200": 4,
+      "probs": 0,
+      "train": true
+     },
+     "l3i iv": {
+      "a180": 0,
+      "a200": 0,
+      "probs": 800,
+      "train": false
+     },
+     "l70i i": {
+      "a180": 0,
+      "a200": 4,
+      "probs": 800,
+      "train": true
+     },
+     "l70i ii": {
+      "a180": 0,
+      "a200": 4,
+      "probs": 0,
+      "train": true
+     },
+     "l70i iv": {
+      "a180": 0,
+      "a200": 0,
+      "probs": 400,
+      "train": false
+     },
+     "l70i v": {
+      "a180": 0,
+      "a200": 1,
+      "probs": 800,
+      "train": false
+     }
+    },
+    "gpu_h": 32.70905162053657,
+    "gpu_h_cells": 31.55662388616157,
+    "gpu_h_pilot": 1.1524277343750002,
+    "models": [
+     "l70i",
+     "l31i",
+     "l3i"
+    ],
+    "per_cell": {
+     "l31i i": {
+      "answers_180": 0,
+      "answers_200": 4,
+      "gpu_h": 1.920277090271556,
+      "probability_prompts": 800,
+      "train": true
+     },
+     "l31i ii": {
+      "answers_180": 0,
+      "answers_200": 4,
+      "gpu_h": 1.5280902777777776,
+      "probability_prompts": 0,
+      "train": true
+     },
+     "l31i iv": {
+      "answers_180": 0,
+      "answers_200": 0,
+      "gpu_h": 0.261247920135778,
+      "probability_prompts": 400,
+      "train": false
+     },
+     "l31i v": {
+      "answers_180": 0,
+      "answers_200": 1,
+      "gpu_h": 1.048367368049334,
+      "probability_prompts": 800,
+      "train": false
+     },
+     "l3i i": {
+      "answers_180": 0,
+      "answers_200": 4,
+      "gpu_h": 1.871191513846656,
+      "probability_prompts": 800,
+      "train": true
+     },
+     "l3i ii": {
+      "answers_180": 0,
+      "answers_200": 4,
+      "gpu_h": 1.4907986111111111,
+      "probability_prompts": 0,
+      "train": true
+     },
+     "l3i iv": {
+      "answers_180": 0,
+      "answers_200": 0,
+      "gpu_h": 0.4308095694022118,
+      "probability_prompts": 800,
+      "train": false
+     },
+     "l70i i": {
+      "answers_180": 0,
+      "answers_200": 4,
+      "gpu_h": 9.670562265268526,
+      "probability_prompts": 800,
+      "train": true
+     },
+     "l70i ii": {
+      "answers_180": 0,
+      "answers_200": 4,
+      "gpu_h": 8.635503472222222,
+      "probability_prompts": 0,
+      "train": true
+     },
+     "l70i iv": {
+      "answers_180": 0,
+      "answers_200": 0,
+      "gpu_h": 1.3112057203078744,
+      "probability_prompts": 400,
+      "train": false
+     },
+     "l70i v": {
+      "answers_180": 0,
+      "answers_200": 1,
+      "gpu_h": 3.3885700777685273,
+      "probability_prompts": 800,
+      "train": false
+     }
+    },
+    "runs": {
+     "eval": 15,
+     "train": 18
+    },
+    "version": "minimal: the 200-match tests",
+    "wall_h_if_gpus_free": 7.177965193628092
+   }
+  },
+  "format_grid_with_vi": {
+   "full": {
+    "gpu_h": 98.16618522265891,
+    "models": [
+     "l70i",
+     "l31i",
+     "l3i"
+    ],
+    "wall_h_if_gpus_free": 12.017220825358653
+   },
+   "minimal": {
+    "gpu_h": 43.11053756925417,
+    "models": [
+     "l70i",
+     "l31i",
+     "l3i"
+    ],
+    "wall_h_if_gpus_free": 7.177965193628092
+   }
+  },
+  "no_reason70": {
+   "full": {
+    "gpu_h": 17.020437104646774,
+    "gpu_h_cell": 16.2895134211977,
+    "gpu_h_pilot": 0.7309236834490741,
+    "models": [
+     "l70i"
+    ],
+    "per_run_h": 5.4298378070659,
+    "runs": {
+     "train": 3
+    },
+    "seeds": 3,
+    "wall_h_if_gpus_free": 6.160761490514974
+   },
+   "minimal": {
+    "gpu_h": 10.4014859487176,
+    "gpu_h_cell": 9.670562265268526,
+    "gpu_h_pilot": 0.7309236834490741,
+    "models": [
+     "l70i"
+    ],
+    "per_run_h": 3.223520755089509,
+    "runs": {
+     "train": 3
+    },
+    "seeds": 3,
+    "wall_h_if_gpus_free": 3.954444438538583
+   }
+  },
+  "no_reason_pair": {
+   "real_pl": {
+    "gpu_h": 11.875409731300133,
+    "models": [
+     "l70i",
+     "l31i"
+    ],
+    "note": "wall: short pilot, then one seed to the end, then the other two at once",
+    "per_model": {
+     "l31i": {
+      "gpu_h_seeds": 1.7393381979135558,
+      "gpu_h_short_pilot": 0.21211921296296302,
+      "per_run_h": 0.5797793993045186
+     },
+     "l70i": {
+      "gpu_h_seeds": 9.19302863697454,
+      "gpu_h_short_pilot": 0.7309236834490741,
+      "per_run_h": 3.0643428789915137
+     }
+    },
+    "seeds": 3,
+    "wall_h_if_gpus_free": 6.859609441432101
+   }
+  },
+  "no_reason_rest": {
+   "fake_pl_real_lt": {
+    "cells": [
+     "known_fake",
+     "unknown_real"
+    ],
+    "gpu_h": 20.54778862847222,
+    "models": [
+     "l70i",
+     "l31i"
+    ],
+    "per_model": {
+     "l31i": {
+      "gpu_h": 3.1167986111111112,
+      "per_run_h": 0.5194664351851852
+     },
+     "l70i": {
+      "gpu_h": 17.430990017361108,
+      "per_run_h": 2.905165002893518
+     }
+    },
+    "seeds": 3,
+    "wall_h_if_gpus_free": 2.905165002893518
+   }
+  },
+  "planted": {
+   "draft": {
+    "gpu_h": 1.1541012267000053,
+    "gpu_h_arms": 0.7923630704365078,
+    "gpu_h_plant_and_gate": 0.3617381562634975,
+    "gpu_h_retry": 0.5071773139459157,
+    "gpu_h_with_retry": 1.661278540645921,
+    "model": "Qwen2.5-7B-Instruct (Mistral-7B stage times x 0.83)",
+    "per_arm_h": 0.2641210234788359,
+    "seeds": 3,
+    "wall_h_if_gpus_free": 0.6258591797423334
+   }
+  },
+  "redecode_penalty_off": {
+   "full": {
+    "adapters": 120,
+    "cells": 4,
+    "gpu_h": 97.68796296296296,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 13.370833333333334,
+     "g3i": 15.440740740740742,
+     "l31i": 8.415740740740741,
+     "l3i": 8.175462962962962,
+     "l70i": 47.68668981481481,
+     "mi": 4.598495370370371
+    },
+    "seeds": 5,
+    "wall_h_if_gpus_free": 2.3843344907407404
+   },
+   "minimal": {
+    "adapters": 60,
+    "cells": 2,
+    "gpu_h": 48.84398148148148,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 6.685416666666667,
+     "g3i": 7.720370370370371,
+     "l31i": 4.207870370370371,
+     "l3i": 4.087731481481481,
+     "l70i": 23.843344907407406,
+     "mi": 2.2992476851851853
+    },
+    "seeds": 5,
+    "wall_h_if_gpus_free": 2.3843344907407404
+   }
+  },
+  "reeval_380_three_seasons": {
+   "full": {
+    "adapters": 120,
+    "cpu_first": "build the 2021-22 180-match prompt files (shown and hidden) from the saved 2021-22 fixtures",
+    "gpu_h": 148.60421296296298,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 23.147743055555555,
+     "g3i": 26.767650462962965,
+     "l31i": 10.436342592592593,
+     "l3i": 10.132523148148149,
+     "l70i": 69.26046296296296,
+     "mi": 8.85949074074074
+    },
+    "to_answer": {
+     "g2i": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     },
+     "g3i": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     },
+     "l31i": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     },
+     "l3i": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     },
+     "l70i": {
+      "tests_180": 120,
+      "tests_200_missing": 20
+     },
+     "mi": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     }
+    },
+    "wall_h_if_gpus_free": 19.981500289351853
+   },
+   "minimal": {
+    "adapters": 80,
+    "cpu_first": "build the 2021-22 180-match prompt files (shown and hidden) from the saved 2021-22 fixtures",
+    "gpu_h": 111.70403935185185,
+    "models": [
+     "l31i",
+     "mi",
+     "g2i",
+     "l70i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 23.147743055555555,
+     "l31i": 10.436342592592593,
+     "l70i": 69.26046296296296,
+     "mi": 8.85949074074074
+    },
+    "to_answer": {
+     "g2i": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     },
+     "l31i": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     },
+     "l70i": {
+      "tests_180": 120,
+      "tests_200_missing": 20
+     },
+     "mi": {
+      "tests_180": 120,
+      "tests_200_missing": 10
+     }
+    },
+    "wall_h_if_gpus_free": 19.981500289351853
+   }
+  },
+  "result_only": {
+   "full": {
+    "gpu_h": 117.11176768130727,
+    "gpu_h_if_nothing_shared": 163.40191611880726,
+    "gpu_h_pilot": 3.3411318721064815,
+    "gpu_h_reeval": 39.70801582126706,
+    "gpu_h_result_only": 74.06261998793373,
+    "models": [
+     "l31i",
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i",
+     "l70i"
+    ],
+    "per_model": {
+     "g2i": {
+      "reeval_run_h": 0.9893325935850692,
+      "result_only_run_h": 1.8287874546961802,
+      "runs": 6
+     },
+     "g3i": {
+      "reeval_run_h": 1.1437270872165564,
+      "result_only_run_h": 2.213860189068408,
+      "runs": 6
+     },
+     "l31i": {
+      "reeval_run_h": 0.6196672729127262,
+      "result_only_run_h": 0.9507158840238373,
+      "runs": 6
+     },
+     "l3i": {
+      "reeval_run_h": 0.6016726231214007,
+      "result_only_run_h": 0.9250129008991785,
+      "runs": 6
+     },
+     "l70i": {
+      "reeval_run_h": 2.802563501510345,
+      "result_only_run_h": 5.643148570954789,
+      "runs": 6
+     },
+     "mi": {
+      "reeval_run_h": 0.461039558531746,
+      "result_only_run_h": 0.7822449983465608,
+      "runs": 6
+     }
+    },
+    "reeval_runs": 36,
+    "result_only_runs": 36,
+    "wall_h_if_gpus_free": 12.017220825358653
+   },
+   "minimal": {
+    "gpu_h": 87.17572434012214,
+    "gpu_h_if_nothing_shared": 114.05186930539995,
+    "gpu_h_pilot": 2.7107253327546292,
+    "gpu_h_reeval": 29.235617559239316,
+    "gpu_h_result_only": 55.22938144812821,
+    "models": [
+     "l31i",
+     "mi",
+     "g2i",
+     "l70i"
+    ],
+    "per_model": {
+     "g2i": {
+      "reeval_run_h": 0.9893325935850692,
+      "result_only_run_h": 1.8287874546961802,
+      "runs": 6
+     },
+     "l31i": {
+      "reeval_run_h": 0.6196672729127262,
+      "result_only_run_h": 0.9507158840238373,
+      "runs": 6
+     },
+     "l70i": {
+      "reeval_run_h": 2.802563501510345,
+      "result_only_run_h": 5.643148570954789,
+      "runs": 6
+     },
+     "mi": {
+      "reeval_run_h": 0.461039558531746,
+      "result_only_run_h": 0.7822449983465608,
+      "runs": 6
+     }
+    },
+    "reeval_runs": 24,
+    "result_only_runs": 24,
+    "wall_h_if_gpus_free": 12.017220825358653
+   }
+  },
+  "rps_grids_small": {
+   "full": {
+    "adapters": 20,
+    "gpu_h": 3.93468815229326,
+    "models": [
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 1.137826315355445,
+     "g3i": 1.3054598512277797,
+     "l3i": 0.7180159490036863,
+     "mi": 0.7733860367063492
+    },
+    "seeds": 5,
+    "tests": 4,
+    "wall_h_if_gpus_free": 0.26109197024555597
+   },
+   "minimal": {
+    "adapters": 20,
+    "gpu_h": 2.2740519754521857,
+    "models": [
+     "l3i",
+     "mi",
+     "g2i",
+     "g3i"
+    ],
+    "per_model_gpu_h": {
+     "g2i": 0.6514066472610559,
+     "g3i": 0.7418611466787048,
+     "l3i": 0.4255198379277691,
+     "mi": 0.45526434358465606
+    },
+    "seeds": 5,
+    "tests": 2,
+    "wall_h_if_gpus_free": 0.14837222933574096
+   }
+  },
+  "second_large": {
+   "full": {
+    "download": "about 55 GB (bf16), gated: needs the owner's access",
+    "estimate": "linear in parameters between Gemma-2-9B and the 70B",
+    "gpu_h": 22.527207923866026,
+    "gpu_h_arms": 22.309021526908168,
+    "gpu_h_probe": 0.2181863969578567,
+    "model": "a 27B model (Gemma-2-27B), not cached",
+    "per_run_h": 3.7181702544846944,
+    "wall_h_if_gpus_free": 3.936356651442551
+   },
+   "minimal": {
+    "download": "about 55 GB (bf16), gated: needs the owner's access",
+    "estimate": "linear in parameters between Gemma-2-9B and the 70B",
+    "gpu_h": 12.917773081471646,
+    "gpu_h_arms": 12.69958668451379,
+    "gpu_h_probe": 0.2181863969578567,
+    "model": "a 27B model (Gemma-2-27B), not cached",
+    "per_run_h": 2.1165977807522984,
+    "wall_h_if_gpus_free": 2.334784177710155
+   }
+  }
+ },
+ "sources": [
+  "rerun/rv10/log_seconds.tsv",
+  "rerun/compute/sacct_2026-10-22_to_nov02c.txt"
+ ],
+ "status": "post hoc: priced after blind reviews 10, 11, 12, 13 and 14 on Nov 3, 2026; nothing run"
+}

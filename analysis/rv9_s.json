@@ -1,0 +1,2288 @@
+{
+ "arms33": {
+  "boot_excludes_0": 33,
+  "club_t_excludes_0": 31.0,
+  "club_t_not_excluding_0": [
+   "g2i knownmask_fake",
+   "l31i post24_fake"
+  ],
+  "n": 33,
+  "pl_unlock": {
+   "g2i": {
+    "ci95": [
+     11.861202650560628,
+     31.738797349439373
+    ],
+    "holds": 1.0,
+    "named_19": 32.1,
+    "p": 0.0001883520659813551,
+    "p_holm": 0.0005650561979440653,
+    "share_of_named_19": 67.9127725856698,
+    "unlock": 21.800000000000004
+   },
+   "g3i": {
+    "ci95": [
+     12.368514561593146,
+     25.631485438406855
+    ],
+    "holds": 1.0,
+    "named_19": 25.4,
+    "p": 5.106328310874958e-06,
+    "p_holm": 2.0425313243499832e-05,
+    "share_of_named_19": 74.80314960629921,
+    "unlock": 19.0
+   },
+   "l31i": {
+    "ci95": [
+     7.785207995223475,
+     31.014792004776524
+    ],
+    "holds": 1.0,
+    "named_19": 32.2,
+    "p": 0.0024139340139351126,
+    "p_holm": 0.004827868027870225,
+    "share_of_named_19": 60.24844720496895,
+    "unlock": 19.400000000000002
+   },
+   "l3i": {
+    "ci95": [
+     22.264599125450466,
+     43.335400874549535
+    ],
+    "holds": 1.0,
+    "named_19": 38.4,
+    "p": 2.4361198993681224e-06,
+    "p_holm": 1.2180599496840611e-05,
+    "share_of_named_19": 85.41666666666669,
+    "unlock": 32.800000000000004
+   },
+   "l70i": {
+    "ci95": [
+     72.71333061039846,
+     86.68666938960156
+    ],
+    "holds": 1.0,
+    "named_19": 90.7,
+    "p": 1.3613559324163692e-17,
+    "p_holm": 8.168135594498215e-17,
+    "share_of_named_19": 87.87210584343991,
+    "unlock": 79.7
+   },
+   "mi": {
+    "ci95": [
+     4.82972583073967,
+     25.37027416926032
+    ],
+    "holds": 1.0,
+    "named_19": 24.099999999999998,
+    "p": 0.006023049257651274,
+    "p_holm": 0.006023049257651274,
+    "share_of_named_19": 62.65560165975102,
+    "unlock": 15.099999999999996
+   }
+  },
+  "rows": {
+   "g2i known_real": {
+    "boot_ci95": [
+     14.3,
+     29.600000000000005
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     11.861202650560628,
+     31.738797349439373
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.0001883520659813551,
+    "club_t_point": 21.800000000000004,
+    "named_19": 32.1,
+    "point": 21.8
+   },
+   "g2i knownmask_fake": {
+    "boot_ci95": [
+     1.3333333333333335,
+     14.166666666666666
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     -2.1602284200889414,
+     17.493561753422274
+    ],
+    "club_t_excludes_0": 0.0,
+    "club_t_p": 0.1194945087777211,
+    "club_t_point": 7.666666666666666,
+    "named_19": 19.833333333333332,
+    "point": 7.666666666666668
+   },
+   "g2i knownmask_real": {
+    "boot_ci95": [
+     5.0,
+     17.5
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     0.8833120802759928,
+     21.45002125305734
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.03470308679465653,
+    "club_t_point": 11.166666666666666,
+    "named_19": 20.166666666666664,
+    "point": 11.166666666666666
+   },
+   "g2i unknown_fake": {
+    "boot_ci95": [
+     14.7,
+     28.499999999999996
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     11.538126352516977,
+     31.461873647483017
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.00021322331848861004,
+    "club_t_point": 21.499999999999996,
+    "named_19": 28.799999999999997,
+    "point": 21.5
+   },
+   "g2i unknown_real": {
+    "boot_ci95": [
+     9.6,
+     23.7
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     6.244394684357031,
+     26.955605315642966
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.0031939522686957557,
+    "club_t_point": 16.599999999999998,
+    "named_19": 28.299999999999997,
+    "point": 16.6
+   },
+   "g3i 5_shot": {
+    "boot_ci95": [
+     4.5,
+     16.5
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     3.9776627005496805,
+     17.022337299450317
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.003219216900228543,
+    "club_t_point": 10.499999999999998,
+    "named_19": 14.499999999999998,
+    "point": 10.500000000000002
+   },
+   "g3i known_real": {
+    "boot_ci95": [
+     12.4,
+     25.7
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     12.368514561593146,
+     25.631485438406855
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 5.106328310874958e-06,
+    "club_t_point": 19.0,
+    "named_19": 25.4,
+    "point": 19.0
+   },
+   "g3i knownmask_fake": {
+    "boot_ci95": [
+     7.833333333333334,
+     21.000000000000004
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     5.470157356851817,
+     23.196509309814857
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.0029468640487990186,
+    "club_t_point": 14.333333333333337,
+    "named_19": 22.166666666666668,
+    "point": 14.333333333333334
+   },
+   "g3i knownmask_real": {
+    "boot_ci95": [
+     6.999999999999999,
+     19.833333333333332
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     1.963152357701399,
+     24.703514308965275
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.023874732674738487,
+    "club_t_point": 13.333333333333336,
+    "named_19": 22.0,
+    "point": 13.333333333333334
+   },
+   "g3i unknown_fake": {
+    "boot_ci95": [
+     3.8975000000000017,
+     15.1
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     1.777215492226278,
+     17.02278450777372
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.017867027635613215,
+    "club_t_point": 9.4,
+    "named_19": 16.3,
+    "point": 9.4
+   },
+   "g3i unknown_real": {
+    "boot_ci95": [
+     6.800000000000001,
+     17.8
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     3.3243333547615994,
+     21.0756666452384
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.009307923805843945,
+    "club_t_point": 12.2,
+    "named_19": 18.5,
+    "point": 12.2
+   },
+   "l31i 5_shot": {
+    "boot_ci95": [
+     3.0000000000000004,
+     16.0
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     0.9653414399721283,
+     18.03465856002787
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.030998470941955257,
+    "club_t_point": 9.5,
+    "named_19": 18.5,
+    "point": 9.5
+   },
+   "l31i known_real": {
+    "boot_ci95": [
+     13.200000000000001,
+     25.6
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     7.785207995223475,
+     31.014792004776524
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.0024139340139351126,
+    "club_t_point": 19.400000000000002,
+    "named_19": 32.2,
+    "point": 19.400000000000002
+   },
+   "l31i knownmask_fake": {
+    "boot_ci95": [
+     8.166666666666666,
+     20.333333333333332
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     3.801582530096195,
+     24.531750803237138
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.009982428425189935,
+    "club_t_point": 14.166666666666666,
+    "named_19": 21.666666666666668,
+    "point": 14.16666666666667
+   },
+   "l31i knownmask_real": {
+    "boot_ci95": [
+     9.666666666666666,
+     24.666666666666668
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     5.077870650765119,
+     29.255462682568208
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.007600624031391298,
+    "club_t_point": 17.166666666666664,
+    "named_19": 23.5,
+    "point": 17.166666666666668
+   },
+   "l31i post24_fake": {
+    "boot_ci95": [
+     2.0000000000000004,
+     20.333333333333332
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     -3.1695883636759667,
+     24.83625503034263
+    ],
+    "club_t_excludes_0": 0.0,
+    "club_t_p": 0.11092361279595137,
+    "club_t_point": 10.833333333333332,
+    "named_19": 18.9,
+    "point": 10.833333333333334
+   },
+   "l31i post24_real": {
+    "boot_ci95": [
+     4.333333333333334,
+     18.166666666666664
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     0.6969227198694958,
+     21.63641061346384
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.03773283081594097,
+    "club_t_point": 11.166666666666668,
+    "named_19": 21.3,
+    "point": 11.166666666666668
+   },
+   "l31i unknown_fake": {
+    "boot_ci95": [
+     5.499999999999999,
+     19.3
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     2.0539299271326152,
+     22.546070072867387
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.02074739318815662,
+    "club_t_point": 12.3,
+    "named_19": 20.7,
+    "point": 12.3
+   },
+   "l31i unknown_real": {
+    "boot_ci95": [
+     6.1,
+     18.0
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     1.9030450315355787,
+     22.096954968464424
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.022232946213829576,
+    "club_t_point": 12.000000000000002,
+    "named_19": 21.3,
+    "point": 12.0
+   },
+   "l3i known_real": {
+    "boot_ci95": [
+     25.8,
+     39.900000000000006
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     22.264599125450466,
+     43.335400874549535
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 2.4361198993681224e-06,
+    "club_t_point": 32.800000000000004,
+    "named_19": 38.4,
+    "point": 32.800000000000004
+   },
+   "l3i knownmask_fake": {
+    "boot_ci95": [
+     6.666666666666665,
+     25.0
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     1.6319729823802391,
+     30.36802701761976
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.03285189608324604,
+    "club_t_point": 15.999999999999998,
+    "named_19": 24.0,
+    "point": 16.0
+   },
+   "l3i knownmask_real": {
+    "boot_ci95": [
+     11.833333333333334,
+     30.0
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     8.173782329766983,
+     34.15955100356635
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.004255454027536487,
+    "club_t_point": 21.166666666666664,
+    "named_19": 25.666666666666664,
+    "point": 21.166666666666668
+   },
+   "l3i unknown_fake": {
+    "boot_ci95": [
+     6.9,
+     18.4
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     3.6649682733263953,
+     21.335031726673602
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.00760641071738039,
+    "club_t_point": 12.5,
+    "named_19": 18.5,
+    "point": 12.5
+   },
+   "l3i unknown_real": {
+    "boot_ci95": [
+     12.000000000000002,
+     25.002499999999962
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     8.989141636469475,
+     27.61085836353052
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.0004783784731820775,
+    "club_t_point": 18.3,
+    "named_19": 22.8,
+    "point": 18.3
+   },
+   "l70i known_real": {
+    "boot_ci95": [
+     73.2,
+     86.0
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     72.71333061039846,
+     86.68666938960156
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 1.3613559324163692e-17,
+    "club_t_point": 79.7,
+    "named_19": 90.7,
+    "point": 79.7
+   },
+   "l70i post24_fake": {
+    "boot_ci95": [
+     37.1,
+     54.6
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     33.67114213980658,
+     58.12885786019343
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 2.332479818491642e-07,
+    "club_t_point": 45.9,
+    "named_19": 52.300000000000004,
+    "point": 45.9
+   },
+   "l70i post24_real": {
+    "boot_ci95": [
+     34.9,
+     53.400000000000006
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     31.089097779357942,
+     56.710902220642055
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 1.4700412283011953e-06,
+    "club_t_point": 43.9,
+    "named_19": 51.5,
+    "point": 43.9
+   },
+   "l70i unknown_real": {
+    "boot_ci95": [
+     71.5,
+     86.5
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     68.26684516631008,
+     90.13315483368993
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 2.111463474093759e-12,
+    "club_t_point": 79.2,
+    "named_19": 89.3,
+    "point": 79.2
+   },
+   "mi known_real": {
+    "boot_ci95": [
+     8.8975,
+     21.6
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     4.82972583073967,
+     25.37027416926032
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.006023049257651274,
+    "club_t_point": 15.099999999999996,
+    "named_19": 24.099999999999998,
+    "point": 15.1
+   },
+   "mi knownmask_fake": {
+    "boot_ci95": [
+     5.333333333333333,
+     18.0
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     2.825216989175003,
+     20.174783010824996
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.012063427764234363,
+    "club_t_point": 11.5,
+    "named_19": 16.666666666666664,
+    "point": 11.5
+   },
+   "mi knownmask_real": {
+    "boot_ci95": [
+     5.833333333333333,
+     18.5
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     3.126878173320087,
+     21.20645516001325
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.010767087789982244,
+    "club_t_point": 12.166666666666668,
+    "named_19": 21.166666666666668,
+    "point": 12.166666666666668
+   },
+   "mi unknown_fake": {
+    "boot_ci95": [
+     9.6,
+     20.4
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     6.950570608074319,
+     22.84942939192568
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.0009029512681225946,
+    "club_t_point": 14.899999999999999,
+    "named_19": 20.8,
+    "point": 14.899999999999999
+   },
+   "mi unknown_real": {
+    "boot_ci95": [
+     7.6,
+     19.6
+    ],
+    "boot_excludes_0": true,
+    "club_t_ci95": [
+     5.066263514296391,
+     21.933736485703605
+    ],
+    "club_t_excludes_0": 1.0,
+    "club_t_p": 0.003127901248845713,
+    "club_t_point": 13.499999999999998,
+    "named_19": 21.3,
+    "point": 13.499999999999998
+   }
+  }
+ },
+ "definitions": "Answers to blind review 9 (notes/review_blind9_nov3.md) and the writer's TODO(S) items of Nov 3, saved outputs only, CPU.\nEvery item here was added after that review; none was set in advance.\n\n    python analysis/rv9_s.py --repo <football-llm-scaling checkout>\n\nOne key per item in analysis/rv9_s.json:\n  arms33     TODO 4. The arms whose 2019-20 accuracy with names shown beats the odds level (r14_s.json, format_unlock): their\n             unlock, (shown - hidden) on 2019-20 minus the same on 2025-26, with the paper's bootstrap (r14_s) and the club-aware\n             interval (r18_s.t_based); how many 95% intervals exclude zero under each. Reader check 20 (pl_unlock): the real\n             Premier League arm's unlock for the six knowing models, Holm over the six, and its share of the arm's 2019-20\n             exact accuracy with names shown.\n  rps        TODO 5, review Q7. The 70B's reasoned-probability arm (round 20, three seeds, names shown, all 380 matches of each\n             season): its RPS and the closing odds' RPS on the same matches, before and after the cutoff, and arm minus odds,\n             with club-aware intervals.\n  fictional  TODO 6, review Q3. Each audited base model's rate of 'known' verdicts (P >= 0.5 on the real score of the\n             original match) on fictional fixtures, which no model can know, used as its false-known rate F: known shares net\n             of F as (K - F) / (1 - F), the prevalence correction for a false-positive rate F with sensitivity 1\n             (Rogan-Gladen; plain K - F is kept for comparison), the matches that survive, mean P(true) over the model's fictional level,\n             the rank correlations with the real-fake gap, and the direct-question hit table (App. tab:probehits) with each\n             flag rate corrected the same way. Models without the audit (the Qwen models) keep F = 0; they know no match.\n  labels     TODO 8. Prediction-line words the study's reader (Label.from_str) does not map, such as home_loss and away_draw:\n             how many answers, where, and how they are read (the stated result is missing; the result falls back on the\n             score).\n  score_first  Reader check 19. The stated result on the 2019-20 test (names shown, three seeds) of the known-real arm retrained to\n             write the score first, against the same seeds in the usual order and against the betting favourite (average closing\n             odds), for Llama-3.1-70B and Llama-3.1-8B, with the club-aware interval and Holm over the two models per comparison.\n  test_share Reader check 19. Each model's share of the 2019-20 test matches its direct question rates as known (P >= 0.5 on the\n             real score; the same probe and runs as the pool shares, r18_s.json knowledge), net of the false-known rate on the\n             fictional versions of those matches for the audited models, (K - F) / (1 - F); OLMo-2-7B from its round-22 probe of the base model.\n  typicality Coordinator's question on the after-cutoff real-fake gap: fake targets are drawn never equal to the true score,\n             which may move mass away from the commonest scores, so real targets may be more typical. Per pool and arm, the\n             exact-score hit rate on a test expected from the target score distribution alone (sum over scores of p_target(s)\n             p_test(s)) and from always writing the target's modal score, real minus fake; and per knowing model, the same\n             expectation from each trained arm's own answer distribution on the 2025-26 test, against its observed gap.\n  overlap    Review Q4. For every League Two, League One and Championship pool draw (round 19 item 4) and the main League\n             Two pool: the share of training matches with a club of the 2019-20 test, against each draw's unlock; and,\n             within the Championship draws, the 2019-20 names-shown-minus-hidden drop on test matches whose clubs are in\n             the draw's pool against those whose clubs are not.\n",
+ "fictional": {
+  "correlations": {
+   "eight_models_mean_p_minus_fictional": {
+    "n": 8,
+    "p_perm": 0.03675595238095238,
+    "rho": 0.7619047619047621
+   },
+   "eight_models_net": {
+    "n": 8,
+    "p_perm": 0.016666666666666666,
+    "rho": 0.8295150620062534
+   },
+   "eight_models_net_minus": {
+    "n": 8,
+    "p_perm": 0.016666666666666666,
+    "rho": 0.8295150620062534
+   },
+   "eight_models_raw": {
+    "n": 8,
+    "p_perm": 0.016666666666666666,
+    "rho": 0.8295150620062534
+   },
+   "five_small_mean_p_minus_fictional": {
+    "n": 5,
+    "p_perm": 0.6833333333333333,
+    "rho": 0.3
+   },
+   "five_small_mean_p_over_fictional": {
+    "n": 5,
+    "p_perm": 0.6833333333333333,
+    "rho": 0.3
+   },
+   "five_small_net": {
+    "n": 5,
+    "p_perm": 0.5166666666666667,
+    "rho": 0.39999999999999997
+   },
+   "five_small_net_minus": {
+    "n": 5,
+    "p_perm": 0.5166666666666667,
+    "rho": 0.39999999999999997
+   },
+   "five_small_raw": {
+    "n": 5,
+    "p_perm": 0.5166666666666667,
+    "rho": 0.39999999999999997
+   },
+   "note": "eight models: all but the 70B, as the registered measure; net = (K - F) / (1 - F), K the known share and F the false-known rate on fictional Premier League fixtures (Qwen models: no audit, F = 0); net_minus = K - F",
+   "six_knowing_net": {
+    "n": 6,
+    "rho": 0.6571428571428573
+   },
+   "six_knowing_net_minus": {
+    "n": 6,
+    "rho": 0.6571428571428573
+   }
+  },
+  "fig2b_reference": {
+   "g2i": {
+    "lt": 0.059815297334167426,
+    "t19": 0.0981666273014002
+   },
+   "g3i": {
+    "lt": 0.06384983094441286,
+    "t19": 0.11236856337421428
+   },
+   "l31i": {
+    "lt": 0.06438464018081634,
+    "t19": 0.1301005877373222
+   },
+   "l3i": {
+    "lt": 0.06161048528559813,
+    "t19": 0.14903797487020642
+   },
+   "l70i": {
+    "lt": 0.28348807300191553,
+    "t19": 0.21729281764274078
+   },
+   "mi": {
+    "lt": 0.05545131632653133,
+    "t19": 0.07992956102673213
+   },
+   "q14i": {
+    "lt": 0.06459841789275683,
+    "t19": 0.06459841789275683,
+    "unaudited": true
+   },
+   "q3": {
+    "lt": 0.06459841789275683,
+    "t19": 0.06459841789275683,
+    "unaudited": true
+   },
+   "q7i": {
+    "lt": 0.06459841789275683,
+    "t19": 0.06459841789275683,
+    "unaudited": true
+   }
+  },
+  "models": {
+   "g2i": {
+    "fictional_flag_or_answer_lt": 1.0416666666666665,
+    "fictional_flag_or_answer_t19": 8.0,
+    "fictional_lt": {
+     "greedy_true_pct": 1.0416666666666665,
+     "known_share": 0.0,
+     "mean_p_true": 0.059815297334167426,
+     "n": 192,
+     "top_p_ge_50_pct": 0.0
+    },
+    "fictional_t19": {
+     "greedy_true_pct": 8.0,
+     "known_share": 3.5000000000000004,
+     "mean_p_true": 0.0981666273014002,
+     "n": 200,
+     "top_p_ge_50_pct": 13.0
+    },
+    "lt_pool": {
+     "known": 0.0,
+     "mean_p": 0.06084553460561648,
+     "mean_p_minus_fictional": 0.001030237271449054,
+     "mean_p_over_fictional": 1.0172236420675713,
+     "net": 0.0,
+     "net_minus": 0.0
+    },
+    "passes_10pct_rule_net": true,
+    "pl_pool": {
+     "known": 16.145833333333336,
+     "matches": 31,
+     "matches_net": 25,
+     "mean_p": 0.24412527328146147,
+     "mean_p_minus_fictional": 0.14595864598006125,
+     "mean_p_over_fictional": 2.4868458863512304,
+     "net": 13.104490500863559,
+     "net_minus": 12.645833333333336
+    },
+    "probe": "g2b",
+    "probe_hits": {
+     "hits_flagged_or_right": 52.3,
+     "hits_flagged_or_right_net": 48.15217391304348,
+     "hits_flagged_p50": 41.1,
+     "hits_flagged_p50_net": 38.96373056994819,
+     "missed": 39.54545454545455,
+     "missed_net": 42.984189723320156
+    }
+   },
+   "g3i": {
+    "fictional_flag_or_answer_lt": 4.166666666666666,
+    "fictional_flag_or_answer_t19": 13.5,
+    "fictional_lt": {
+     "greedy_true_pct": 4.166666666666666,
+     "known_share": 0.0,
+     "mean_p_true": 0.06384983094441286,
+     "n": 192,
+     "top_p_ge_50_pct": 0.0
+    },
+    "fictional_t19": {
+     "greedy_true_pct": 13.0,
+     "known_share": 5.5,
+     "mean_p_true": 0.11236856337421428,
+     "n": 200,
+     "top_p_ge_50_pct": 34.0
+    },
+    "lt_pool": {
+     "known": 0.0,
+     "mean_p": 0.06420745163021946,
+     "mean_p_minus_fictional": 0.000357620685806595,
+     "mean_p_over_fictional": 1.0056009652730002,
+     "net": 0.0,
+     "net_minus": 0.0
+    },
+    "passes_10pct_rule_net": true,
+    "pl_pool": {
+     "known": 44.27083333333333,
+     "matches": 85,
+     "matches_net": 79,
+     "mean_p": 0.4606308925827254,
+     "mean_p_minus_fictional": 0.3482623292085111,
+     "mean_p_over_fictional": 4.09928612372407,
+     "net": 41.02733686067019,
+     "net_minus": 38.77083333333333
+    },
+    "probe": "g3b",
+    "probe_hits": {
+     "hits_flagged_or_right": 77.2,
+     "hits_flagged_or_right_net": 73.64161849710983,
+     "hits_flagged_p50": 62.6,
+     "hits_flagged_p50_net": 60.423280423280424,
+     "missed": 17.098445595854923,
+     "missed_net": 19.76698912815598
+    }
+   },
+   "l31i": {
+    "fictional_flag_or_answer_lt": 4.6875,
+    "fictional_flag_or_answer_t19": 16.5,
+    "fictional_lt": {
+     "greedy_true_pct": 4.166666666666666,
+     "known_share": 0.5208333333333333,
+     "mean_p_true": 0.06438464018081634,
+     "n": 192,
+     "top_p_ge_50_pct": 0.5208333333333333
+    },
+    "fictional_t19": {
+     "greedy_true_pct": 16.0,
+     "known_share": 5.0,
+     "mean_p_true": 0.1301005877373222,
+     "n": 200,
+     "top_p_ge_50_pct": 23.5
+    },
+    "lt_pool": {
+     "known": 0.5208333333333333,
+     "mean_p": 0.06598687926755677,
+     "mean_p_minus_fictional": 0.0016022390867404257,
+     "mean_p_over_fictional": 1.0248854242602077,
+     "net": 0.0,
+     "net_minus": 0.0
+    },
+    "passes_10pct_rule_net": true,
+    "pl_pool": {
+     "known": 18.229166666666664,
+     "matches": 35,
+     "matches_net": 27,
+     "mean_p": 0.26953571046014696,
+     "mean_p_minus_fictional": 0.13943512272282477,
+     "mean_p_over_fictional": 2.071748599663126,
+     "net": 13.925438596491226,
+     "net_minus": 13.229166666666664
+    },
+    "probe": "l31b",
+    "probe_hits": {
+     "hits_flagged_or_right": 53.7,
+     "hits_flagged_or_right_net": 44.55089820359282,
+     "hits_flagged_p50": 37.9,
+     "hits_flagged_p50_net": 34.63157894736842,
+     "missed": 46.15384615384615,
+     "missed_net": 55.27406725011516
+    }
+   },
+   "l3i": {
+    "fictional_flag_or_answer_lt": 2.604166666666667,
+    "fictional_flag_or_answer_t19": 18.5,
+    "fictional_lt": {
+     "greedy_true_pct": 2.604166666666667,
+     "known_share": 0.0,
+     "mean_p_true": 0.06161048528559813,
+     "n": 192,
+     "top_p_ge_50_pct": 0.5208333333333333
+    },
+    "fictional_t19": {
+     "greedy_true_pct": 17.0,
+     "known_share": 8.0,
+     "mean_p_true": 0.14903797487020642,
+     "n": 200,
+     "top_p_ge_50_pct": 43.0
+    },
+    "lt_pool": {
+     "known": 0.0,
+     "mean_p": 0.06186856185794918,
+     "mean_p_minus_fictional": 0.0002580765723510514,
+     "mean_p_over_fictional": 1.0041888417394333,
+     "net": 0.0,
+     "net_minus": 0.0
+    },
+    "passes_10pct_rule_net": true,
+    "pl_pool": {
+     "known": 38.02083333333333,
+     "matches": 73,
+     "matches_net": 63,
+     "mean_p": 0.38496203786856653,
+     "mean_p_minus_fictional": 0.2359240629983601,
+     "mean_p_over_fictional": 2.582979527223318,
+     "net": 32.63134057971014,
+     "net_minus": 30.02083333333333
+    },
+    "probe": "l3b",
+    "probe_hits": {
+     "hits_flagged_or_right": 55.2,
+     "hits_flagged_or_right_net": 45.03067484662577,
+     "hits_flagged_p50": 42.4,
+     "hits_flagged_p50_net": 37.391304347826086,
+     "missed": 40.51446945337621,
+     "missed_net": 49.71100546426529
+    }
+   },
+   "l70i": {
+    "fictional_flag_or_answer_lt": 29.6875,
+    "fictional_flag_or_answer_t19": 24.5,
+    "fictional_lt": {
+     "greedy_true_pct": 26.5625,
+     "known_share": 25.520833333333332,
+     "mean_p_true": 0.28348807300191553,
+     "n": 192,
+     "top_p_ge_50_pct": 82.29166666666666
+    },
+    "fictional_t19": {
+     "greedy_true_pct": 22.5,
+     "known_share": 19.5,
+     "mean_p_true": 0.21729281764274078,
+     "n": 200,
+     "top_p_ge_50_pct": 87.0
+    },
+    "lt_pool": {
+     "known": 84.89583333333334,
+     "mean_p": 0.7965419381699342,
+     "mean_p_minus_fictional": 0.5130538651680188,
+     "mean_p_over_fictional": 2.809789948956872,
+     "net": 79.72027972027973,
+     "net_minus": 59.375000000000014
+    },
+    "passes_10pct_rule_net": true,
+    "pl_pool": {
+     "known": 97.91666666666666,
+     "matches": 188,
+     "matches_net": 187,
+     "mean_p": 0.967969448978368,
+     "mean_p_minus_fictional": 0.7506766313356272,
+     "mean_p_over_fictional": 4.454677607291386,
+     "net": 97.41200828157349,
+     "net_minus": 78.41666666666666
+    },
+    "probe": "l70b",
+    "probe_hits": {
+     "hits_flagged_or_right": 100.0,
+     "hits_flagged_or_right_net": 100.0,
+     "hits_flagged_p50": 99.4,
+     "hits_flagged_p50_net": 99.25465838509318,
+     "missed": 0.0,
+     "missed_net": 0.0
+    }
+   },
+   "mi": {
+    "fictional_flag_or_answer_lt": 2.604166666666667,
+    "fictional_flag_or_answer_t19": 9.5,
+    "fictional_lt": {
+     "greedy_true_pct": 2.604166666666667,
+     "known_share": 0.0,
+     "mean_p_true": 0.05545131632653133,
+     "n": 192,
+     "top_p_ge_50_pct": 0.0
+    },
+    "fictional_t19": {
+     "greedy_true_pct": 9.5,
+     "known_share": 2.5,
+     "mean_p_true": 0.07992956102673213,
+     "n": 200,
+     "top_p_ge_50_pct": 7.5
+    },
+    "lt_pool": {
+     "known": 0.0,
+     "mean_p": 0.05564738243916726,
+     "mean_p_minus_fictional": 0.00019606611263593005,
+     "mean_p_over_fictional": 1.003535824316259,
+     "net": 0.0,
+     "net_minus": 0.0
+    },
+    "passes_10pct_rule_net": false,
+    "pl_pool": {
+     "known": 7.291666666666667,
+     "matches": 14,
+     "matches_net": 9,
+     "mean_p": 0.1544566917703503,
+     "mean_p_minus_fictional": 0.07452713074361816,
+     "mean_p_over_fictional": 1.9324101094298873,
+     "net": 4.914529914529915,
+     "net_minus": 4.791666666666667
+    },
+    "probe": "mi",
+    "probe_hits": {
+     "hits_flagged_or_right": 34.4,
+     "hits_flagged_or_right_net": 27.513812154696133,
+     "hits_flagged_p50": 24.1,
+     "hits_flagged_p50_net": 22.153846153846153,
+     "missed": 53.374233128834355,
+     "missed_net": 58.97705318103243
+    }
+   }
+  },
+  "summary": {
+   "small_fail_10pct_net": [
+    "mi"
+   ],
+   "small_matches_net_max": 79,
+   "small_matches_net_min": 9,
+   "small_net_max": 41.02733686067019,
+   "small_net_min": 4.914529914529915,
+   "small_pass_10pct_net": [
+    "g2i",
+    "g3i",
+    "l31i",
+    "l3i"
+   ]
+  }
+ },
+ "labels": {
+  "files": 2424,
+  "home_loss_away_draw": {
+   "away_draw": {
+    "5-shot: score implies draw": 72,
+    "file r7f2/results/icl__test_known19.json": 5,
+    "file r7f2/results/icl__test_known19_mask.json": 5,
+    "file r7f2/results/icl__test_known25.json": 5,
+    "file r7f2/results/icl__test_known25_mask.json": 8,
+    "file r8h1/results/l3i/icl__test_known19.json": 11,
+    "file r8h1/results/l3i/icl__test_known19_mask.json": 6,
+    "file r8h1/results/l3i/icl__test_known25.json": 4,
+    "file r8h1/results/l3i/icl__test_known25_mask.json": 8,
+    "file r8h1/results/mi/icl__test_known25.json": 1,
+    "file r8h2/results/l31i/icl__test_known19.json": 8,
+    "file r8h2/results/l31i/icl__test_known25.json": 7,
+    "file r8h2/results/l3i/icl__test_known25.json": 2,
+    "file r8h2/results/l3i/icl__test_known25_mask.json": 2
+   },
+   "home_loss": {
+    "5-shot: score implies away_win": 1,
+    "file r8h1/results/q14i/icl__test_known25.json": 1
+   }
+  },
+  "reader": "parsing.extract_text_label takes the first word after 'Prediction:'; Label.from_str maps home_win, home, homewin, home_draw_home to home win, away_win, away, awaywin to away win, draw, tie, home_draw to draw, and anything else to None. A None stated result counts as wrong when the stated result is graded and falls back on the score's result under result_first.",
+  "unmapped_by_kind": {
+   "5-shot": {
+    "away_draw": 72,
+    "away_loss": 6,
+    "difficult": 4,
+    "given": 2,
+    "home_loss": 1,
+    "home_win_or_draw": 5,
+    "prediction": 2
+   }
+  },
+  "unmapped_total": {
+   "5-shot": 92
+  }
+ },
+ "overlap": {
+  "by_league": {
+   "ch": {
+    "share_mean": 36.25,
+    "share_range": [
+     31.25,
+     41.14583333333333
+    ]
+   },
+   "l1": {
+    "share_mean": 3.8541666666666665,
+    "share_range": [
+     1.0416666666666665,
+     5.729166666666666
+    ]
+   },
+   "lt": {
+    "share_mean": 0.0,
+    "share_range": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "championship_drop_2019_20_l31i": {
+   "any club in the pool": {
+    "drop_pts": 4.444444444444445,
+    "n_match_draws": 495
+   },
+   "any_minus_none_pts": -5.258525852585259,
+   "both clubs in the pool": {
+    "drop_pts": 6.0,
+    "n_match_draws": 50
+   },
+   "no club in the pool": {
+    "drop_pts": 9.702970297029703,
+    "n_match_draws": 505
+   },
+   "note": "match-draw pairs treated as independent; descriptive",
+   "one club in the pool": {
+    "drop_pts": 4.269662921348314,
+    "n_match_draws": 445
+   },
+   "p_welch": 0.0218515155011238
+  },
+  "championship_drop_2019_20_mi": {
+   "any club in the pool": {
+    "drop_pts": 8.080808080808081,
+    "n_match_draws": 495
+   },
+   "any_minus_none_pts": -3.206320632063206,
+   "both clubs in the pool": {
+    "drop_pts": 4.0,
+    "n_match_draws": 50
+   },
+   "no club in the pool": {
+    "drop_pts": 11.287128712871288,
+    "n_match_draws": 505
+   },
+   "note": "match-draw pairs treated as independent; descriptive",
+   "one club in the pool": {
+    "drop_pts": 8.539325842696629,
+    "n_match_draws": 445
+   },
+   "p_welch": 0.21577622698055124
+  },
+  "pools": {
+   "main League Two pool": {
+    "share_with_test_club": 0.0,
+    "test_clubs_in_pool": []
+   },
+   "rd_ch_1": {
+    "share_with_test_club": 38.02083333333333,
+    "test_clubs_in_pool": [
+     "Aston Villa",
+     "Brighton",
+     "Newcastle",
+     "Norwich",
+     "Sheffield Utd",
+     "Wolves"
+    ],
+    "unlock_l31i": 5.499999999999998,
+    "unlock_mi": 9.5
+   },
+   "rd_ch_2": {
+    "share_with_test_club": 38.54166666666667,
+    "test_clubs_in_pool": [
+     "Aston Villa",
+     "Brighton",
+     "Newcastle",
+     "Norwich",
+     "Sheffield Utd",
+     "Wolves"
+    ],
+    "unlock_l31i": 10.5,
+    "unlock_mi": 0.5
+   },
+   "rd_ch_3": {
+    "share_with_test_club": 41.14583333333333,
+    "test_clubs_in_pool": [
+     "Aston Villa",
+     "Brighton",
+     "Newcastle",
+     "Norwich",
+     "Sheffield Utd",
+     "Wolves"
+    ],
+    "unlock_l31i": -2.0,
+    "unlock_mi": 1.0
+   },
+   "rd_ch_4": {
+    "share_with_test_club": 32.29166666666667,
+    "test_clubs_in_pool": [
+     "Aston Villa",
+     "Brighton",
+     "Newcastle",
+     "Norwich",
+     "Sheffield Utd",
+     "Wolves"
+    ],
+    "unlock_l31i": 7.0,
+    "unlock_mi": 15.5
+   },
+   "rd_ch_5": {
+    "share_with_test_club": 31.25,
+    "test_clubs_in_pool": [
+     "Aston Villa",
+     "Brighton",
+     "Newcastle",
+     "Norwich",
+     "Sheffield Utd",
+     "Wolves"
+    ],
+    "unlock_l31i": 8.5,
+    "unlock_mi": 12.0
+   },
+   "rd_l1_1": {
+    "share_with_test_club": 4.166666666666666,
+    "test_clubs_in_pool": [
+     "Sheffield Utd"
+    ],
+    "unlock_l31i": 11.5,
+    "unlock_mi": 7.5
+   },
+   "rd_l1_2": {
+    "share_with_test_club": 1.0416666666666665,
+    "test_clubs_in_pool": [
+     "Sheffield Utd"
+    ],
+    "unlock_l31i": 6.0,
+    "unlock_mi": 15.0
+   },
+   "rd_l1_3": {
+    "share_with_test_club": 5.729166666666666,
+    "test_clubs_in_pool": [
+     "Sheffield Utd"
+    ],
+    "unlock_l31i": 14.5,
+    "unlock_mi": 3.0
+   },
+   "rd_l1_4": {
+    "share_with_test_club": 3.125,
+    "test_clubs_in_pool": [
+     "Sheffield Utd"
+    ],
+    "unlock_l31i": 7.5,
+    "unlock_mi": 17.0
+   },
+   "rd_l1_5": {
+    "share_with_test_club": 5.208333333333334,
+    "test_clubs_in_pool": [
+     "Sheffield Utd"
+    ],
+    "unlock_l31i": 14.5,
+    "unlock_mi": 14.5
+   },
+   "rd_lt_1": {
+    "share_with_test_club": 0.0,
+    "test_clubs_in_pool": [],
+    "unlock_g2i": 13.0,
+    "unlock_l31i": 14.5,
+    "unlock_mi": 13.5
+   },
+   "rd_lt_2": {
+    "share_with_test_club": 0.0,
+    "test_clubs_in_pool": [],
+    "unlock_g2i": 21.0,
+    "unlock_l31i": 10.5,
+    "unlock_mi": 8.5
+   },
+   "rd_lt_3": {
+    "share_with_test_club": 0.0,
+    "test_clubs_in_pool": [],
+    "unlock_g2i": 18.000000000000004,
+    "unlock_l31i": 11.0,
+    "unlock_mi": 10.5
+   },
+   "rd_lt_4": {
+    "share_with_test_club": 0.0,
+    "test_clubs_in_pool": [],
+    "unlock_g2i": 18.500000000000004,
+    "unlock_l31i": 10.0,
+    "unlock_mi": 13.0
+   },
+   "rd_lt_5": {
+    "share_with_test_club": 0.0,
+    "test_clubs_in_pool": [],
+    "unlock_g2i": 19.5,
+    "unlock_l31i": 9.0,
+    "unlock_mi": 12.0
+   }
+  },
+  "relation_l31i": {
+   "draws": 15,
+   "spearman_all_draws": -0.3963842249473615,
+   "spearman_within_league": {
+    "ch": -0.39999999999999997,
+    "l1": 0.9746794344808964,
+    "lt": null
+   },
+   "unlock_mean_by_league": {
+    "ch": 5.9,
+    "l1": 10.8,
+    "lt": 11.0
+   }
+  },
+  "relation_mi": {
+   "draws": 15,
+   "spearman_all_draws": -0.36038143180025844,
+   "spearman_within_league": {
+    "ch": -0.7999999999999999,
+    "l1": -0.7999999999999999,
+    "lt": null
+   },
+   "unlock_mean_by_league": {
+    "ch": 7.7,
+    "l1": 11.4,
+    "lt": 11.5
+   }
+  },
+  "test_clubs": 20
+ },
+ "rps": {
+  "19": {
+   "arm_hidden": 0.22144983567860627,
+   "arm_minus_market": {
+    "ci95": [
+     0.0030430491573394374,
+     0.023861283710219672
+    ],
+    "p": 0.013971421245679528,
+    "point": 0.013452166433779555
+   },
+   "arm_shown": 0.21200039473684212,
+   "market": 0.19854822830306265,
+   "memory_free_target": 0.2012425,
+   "n": 380
+  },
+  "25": {
+   "arm_hidden": 0.235642262579191,
+   "arm_minus_market": {
+    "ci95": [
+     0.012730066107181357,
+     0.04338104914998464
+    ],
+    "p": 0.0011279686721975503,
+    "point": 0.028055557628583
+   },
+   "arm_shown": 0.23254702624345153,
+   "market": 0.20449146861486855,
+   "memory_free_target": 0.21634828947368417,
+   "n": 380
+  },
+  "before_minus_after": {
+   "ci95": [
+    -0.03122024326620679,
+    0.002013460876599902
+   ],
+   "p": 0.08184523742541062,
+   "point": -0.014603391194803444,
+   "what": "(arm - odds) on 2019-20 minus (arm - odds) on 2025-26; below zero means the arm gains on the odds before the cutoff"
+  },
+  "seeds": [
+   42,
+   43,
+   44
+  ]
+ },
+ "score_first": {
+  "l31i": {
+   "favourite": 50.5,
+   "original": 49.333333333333336,
+   "original_minus_favourite": {
+    "ci90": [
+     -5.8631567893240915,
+     3.5298234559907598
+    ],
+    "ci95": [
+     -6.868516667516188,
+     4.535183334182856
+    ],
+    "club_over_independent_se": 0.7477702965117464,
+    "df": 16.109384776399992,
+    "p": 0.6703872509049071,
+    "p_holm": 1.0,
+    "point": -1.1666666666666659,
+    "reject": false,
+    "se": 2.6911563917273162,
+    "se_club": 2.319743868107786,
+    "se_seed": 1.3642254619787428,
+    "seed_sd": {
+     "o": 2.362907813126306
+    }
+   },
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "swapped": 58.833333333333336,
+   "swapped_minus_favourite": {
+    "ci90": [
+     1.2668159947254398,
+     15.399850671941234
+    ],
+    "ci95": [
+     -0.20979744850469217,
+     16.876464115171366
+    ],
+    "club_over_independent_se": 1.067973060764727,
+    "df": 20.53706884286781,
+    "p": 0.05536427825125041,
+    "p_holm": 0.05536427825125041,
+    "point": 8.333333333333337,
+    "reject": false,
+    "se": 4.102399098402434,
+    "se_club": 3.996068974812871,
+    "se_seed": 0.9279607271383377,
+    "seed_sd": {
+     "s": 1.6072751268321608
+    }
+   },
+   "swapped_minus_original": {
+    "ci90": [
+     0.8048274634189903,
+     18.195172536581016
+    ],
+    "ci95": [
+     -1.0008861560622904,
+     20.000886156062297
+    ],
+    "club_over_independent_se": 1.2656232740976316,
+    "df": 22.09996084202304,
+    "p": 0.07396737679601152,
+    "p_holm": 0.07396737679601152,
+    "point": 9.500000000000004,
+    "reject": false,
+    "se": 5.064745855893989,
+    "se_club": 4.788468268932468,
+    "se_seed": 1.6499158227686124,
+    "seed_sd": {
+     "o": 2.362907813126306,
+     "s": 1.6072751268321608
+    }
+   }
+  },
+  "l70i": {
+   "favourite": 50.5,
+   "original": 51.66666666666667,
+   "original_minus_favourite": {
+    "ci90": [
+     -3.203816942353922,
+     5.537150275687265
+    ],
+    "ci95": [
+     -4.144033979474296,
+     6.4773673128076386
+    ],
+    "club_over_independent_se": 0.6523342363569594,
+    "df": 15.428990864165923,
+    "p": 0.6469494993937956,
+    "p_holm": 1.0,
+    "point": 1.1666666666666714,
+    "reject": false,
+    "se": 2.497625896735672,
+    "se_club": 2.131593459269432,
+    "se_seed": 1.3017082793177766,
+    "seed_sd": {
+     "o": 2.254624876411449
+    }
+   },
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "swapped": 98.33333333333333,
+   "swapped_minus_favourite": {
+    "ci90": [
+     41.22865380652155,
+     54.4380128601451
+    ],
+    "ci95": [
+     39.841974119134505,
+     55.82469254753215
+    ],
+    "club_over_independent_se": 1.0474847049678464,
+    "df": 19.48182488587532,
+    "p": 9.237248004757083e-11,
+    "p_holm": 1.8474496009514166e-10,
+    "point": 47.83333333333333,
+    "reject": true,
+    "se": 3.8244842560221635,
+    "se_club": 3.79897820211132,
+    "se_seed": 0.44095855184409954,
+    "seed_sd": {
+     "s": 0.763762615825974
+    }
+   },
+   "swapped_minus_original": {
+    "ci90": [
+     40.24050973100878,
+     53.092823602324536
+    ],
+    "ci95": [
+     38.90223707876103,
+     54.43109625457229
+    ],
+    "club_over_independent_se": 1.099376209754132,
+    "df": 21.361084469900536,
+    "p": 2.7663945088461506e-11,
+    "p_holm": 5.532789017692301e-11,
+    "point": 46.66666666666666,
+    "reject": true,
+    "se": 3.7374350900894027,
+    "se_club": 3.475562136366244,
+    "se_seed": 1.3743685418725549,
+    "seed_sd": {
+     "o": 2.254624876411449,
+     "s": 0.763762615825974
+    }
+   }
+  },
+  "note": "metric: the stated result; Holm over the two models within each comparison; the favourite is fixed (no seed term)"
+ },
+ "status": "post hoc: added after blind review 9 on Nov 3, 2026",
+ "test_share": {
+  "g2i": {
+   "fictional_t19": 3.5000000000000004,
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 16.145833333333336,
+   "probed": "google/gemma-2-9b",
+   "test_2019_20": 23.5,
+   "test_2019_20_net": 20.72538860103627,
+   "test_2019_20_net_minus": 20.0
+  },
+  "g3i": {
+   "fictional_t19": 5.5,
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 44.27083333333333,
+   "probed": "google/gemma-3-12b-pt",
+   "test_2019_20": 43.5,
+   "test_2019_20_net": 40.21164021164021,
+   "test_2019_20_net_minus": 38.0
+  },
+  "l31i": {
+   "fictional_t19": 5.0,
+   "lt_pool": 0.5208333333333333,
+   "n_test": 200,
+   "pl_pool": 18.229166666666664,
+   "probed": "meta-llama/Llama-3.1-8B",
+   "test_2019_20": 21.5,
+   "test_2019_20_net": 17.36842105263158,
+   "test_2019_20_net_minus": 16.5
+  },
+  "l3i": {
+   "fictional_t19": 8.0,
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 38.02083333333333,
+   "probed": "meta-llama/Meta-Llama-3-8B",
+   "test_2019_20": 30.0,
+   "test_2019_20_net": 23.91304347826087,
+   "test_2019_20_net_minus": 22.0
+  },
+  "l70i": {
+   "fictional_t19": 19.5,
+   "lt_pool": 84.89583333333334,
+   "n_test": 200,
+   "pl_pool": 97.91666666666666,
+   "probed": "meta-llama/Llama-3.1-70B (base)",
+   "test_2019_20": 98.0,
+   "test_2019_20_net": 97.51552795031056,
+   "test_2019_20_net_minus": 78.5
+  },
+  "mi": {
+   "fictional_t19": 2.5,
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 7.291666666666667,
+   "probed": "mistralai/Mistral-7B-Instruct-v0.3 (chat)",
+   "test_2019_20": 7.000000000000001,
+   "test_2019_20_net": 4.615384615384617,
+   "test_2019_20_net_minus": 4.500000000000001
+  },
+  "o7i": {
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 0.0,
+   "probed": "OLMo-2-7B base (round 22)",
+   "test_2019_20": 0.0
+  },
+  "q14i": {
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 0.0,
+   "probed": "Qwen/Qwen2.5-14B",
+   "test_2019_20": 1.5
+  },
+  "q3": {
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 0.0,
+   "probed": "Qwen/Qwen3-8B-Base",
+   "test_2019_20": 0.0
+  },
+  "q7i": {
+   "lt_pool": 0.0,
+   "n_test": 200,
+   "pl_pool": 0.0,
+   "probed": "Qwen/Qwen2.5-7B",
+   "test_2019_20": 0.0
+  }
+ },
+ "typicality": {
+  "models": {
+   "g2i": {
+    "known": {
+     "fake": {
+      "exact_given_result_right": 18.223234624145785,
+      "expected_from_answer_distribution": 6.6555,
+      "observed_exact": 8.0,
+      "parsed_share": 100.0,
+      "score_result_right": 43.9,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        469
+       ],
+       [
+        "2-0",
+        122
+       ],
+       [
+        "1-3",
+        116
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 19.069767441860467,
+      "expected_from_answer_distribution": 6.2575,
+      "observed_exact": 8.200000000000001,
+      "parsed_share": 100.0,
+      "score_result_right": 43.0,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-0",
+        419
+       ],
+       [
+        "2-1",
+        171
+       ],
+       [
+        "1-3",
+        129
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 0.8465328177146816,
+      "expected_from_answer_distribution": -0.3979999999999997,
+      "observed_exact": 0.20000000000000107,
+      "score_result_right": -0.8999999999999986
+     }
+    },
+    "unknown": {
+     "fake": {
+      "exact_given_result_right": 16.7816091954023,
+      "expected_from_answer_distribution": 6.914499999999999,
+      "observed_exact": 7.3,
+      "parsed_share": 100.0,
+      "score_result_right": 43.5,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        341
+       ],
+       [
+        "3-1",
+        167
+       ],
+       [
+        "0-1",
+        133
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 23.764705882352942,
+      "expected_from_answer_distribution": 7.044500000000001,
+      "observed_exact": 10.100000000000001,
+      "parsed_share": 100.0,
+      "score_result_right": 42.5,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        340
+       ],
+       [
+        "2-0",
+        192
+       ],
+       [
+        "3-1",
+        107
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 6.983096686950642,
+      "expected_from_answer_distribution": 0.13000000000000167,
+      "observed_exact": 2.8000000000000016,
+      "score_result_right": -1.0
+     }
+    }
+   },
+   "g3i": {
+    "known": {
+     "fake": {
+      "exact_given_result_right": 19.864559819413092,
+      "expected_from_answer_distribution": 6.3165,
+      "observed_exact": 8.799999999999999,
+      "parsed_share": 100.0,
+      "score_result_right": 44.3,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        283
+       ],
+       [
+        "3-1",
+        257
+       ],
+       [
+        "0-2",
+        170
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 21.31519274376417,
+      "expected_from_answer_distribution": 6.13,
+      "observed_exact": 9.4,
+      "parsed_share": 100.0,
+      "score_result_right": 44.1,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-0",
+        200
+       ],
+       [
+        "2-1",
+        157
+       ],
+       [
+        "0-2",
+        148
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 1.4506329243510798,
+      "expected_from_answer_distribution": -0.18649999999999967,
+      "observed_exact": 0.6000000000000014,
+      "score_result_right": -0.19999999999999574
+     }
+    },
+    "unknown": {
+     "fake": {
+      "exact_given_result_right": 19.082125603864732,
+      "expected_from_answer_distribution": 6.4030000000000005,
+      "observed_exact": 7.9,
+      "parsed_share": 100.0,
+      "score_result_right": 41.4,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        279
+       ],
+       [
+        "0-1",
+        178
+       ],
+       [
+        "3-1",
+        166
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 21.695760598503743,
+      "expected_from_answer_distribution": 6.997000000000001,
+      "observed_exact": 8.7,
+      "parsed_share": 100.0,
+      "score_result_right": 40.1,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        335
+       ],
+       [
+        "0-1",
+        133
+       ],
+       [
+        "0-2",
+        129
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 2.6136349946390105,
+      "expected_from_answer_distribution": 0.5940000000000003,
+      "observed_exact": 0.7999999999999989,
+      "score_result_right": -1.2999999999999972
+     }
+    }
+   },
+   "l31i": {
+    "known": {
+     "fake": {
+      "exact_given_result_right": 16.049382716049383,
+      "expected_from_answer_distribution": 7.034999999999999,
+      "observed_exact": 6.5,
+      "parsed_share": 100.0,
+      "score_result_right": 40.5,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        363
+       ],
+       [
+        "2-0",
+        248
+       ],
+       [
+        "3-1",
+        168
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 27.400468384074944,
+      "expected_from_answer_distribution": 7.234999999999999,
+      "observed_exact": 11.700000000000001,
+      "parsed_share": 100.0,
+      "score_result_right": 42.7,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-0",
+        400
+       ],
+       [
+        "2-1",
+        296
+       ],
+       [
+        "0-2",
+        124
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 11.351085668025561,
+      "expected_from_answer_distribution": 0.20000000000000018,
+      "observed_exact": 5.200000000000001,
+      "score_result_right": 2.200000000000003
+     }
+    },
+    "unknown": {
+     "fake": {
+      "exact_given_result_right": 20.30075187969925,
+      "expected_from_answer_distribution": 6.980499999999999,
+      "observed_exact": 8.1,
+      "parsed_share": 100.0,
+      "score_result_right": 39.9,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        310
+       ],
+       [
+        "2-0",
+        188
+       ],
+       [
+        "3-1",
+        160
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 21.44638403990025,
+      "expected_from_answer_distribution": 7.523000000000001,
+      "observed_exact": 8.6,
+      "parsed_share": 100.0,
+      "score_result_right": 40.1,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        384
+       ],
+       [
+        "2-0",
+        286
+       ],
+       [
+        "3-1",
+        103
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 1.145632160201,
+      "expected_from_answer_distribution": 0.5425000000000013,
+      "observed_exact": 0.5,
+      "score_result_right": 0.20000000000000284
+     }
+    }
+   },
+   "l3i": {
+    "known": {
+     "fake": {
+      "exact_given_result_right": 7.848101265822785,
+      "expected_from_answer_distribution": 5.3165,
+      "observed_exact": 3.1,
+      "parsed_share": 100.0,
+      "score_result_right": 39.5,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "3-1",
+        236
+       ],
+       [
+        "2-0",
+        185
+       ],
+       [
+        "2-1",
+        151
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 12.240184757505773,
+      "expected_from_answer_distribution": 6.177499999999999,
+      "observed_exact": 5.3,
+      "parsed_share": 100.0,
+      "score_result_right": 43.3,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-0",
+        311
+       ],
+       [
+        "2-1",
+        114
+       ],
+       [
+        "3-0",
+        102
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 4.392083491682988,
+      "expected_from_answer_distribution": 0.8609999999999998,
+      "observed_exact": 2.1999999999999997,
+      "score_result_right": 3.799999999999997
+     }
+    },
+    "unknown": {
+     "fake": {
+      "exact_given_result_right": 9.45273631840796,
+      "expected_from_answer_distribution": 5.3345,
+      "observed_exact": 3.8,
+      "parsed_share": 100.0,
+      "score_result_right": 40.2,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        182
+       ],
+       [
+        "2-0",
+        165
+       ],
+       [
+        "3-1",
+        139
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 11.138613861386139,
+      "expected_from_answer_distribution": 5.633000000000001,
+      "observed_exact": 4.5,
+      "parsed_share": 100.0,
+      "score_result_right": 40.4,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-0",
+        223
+       ],
+       [
+        "2-1",
+        193
+       ],
+       [
+        "3-1",
+        118
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 1.6858775429781794,
+      "expected_from_answer_distribution": 0.29850000000000065,
+      "observed_exact": 0.7000000000000002,
+      "score_result_right": 0.19999999999999574
+     }
+    }
+   },
+   "l70i": {
+    "known": {
+     "fake": {
+      "exact_given_result_right": 15.812917594654788,
+      "expected_from_answer_distribution": 6.0275,
+      "observed_exact": 7.1,
+      "parsed_share": 100.0,
+      "score_result_right": 44.9,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        184
+       ],
+       [
+        "3-1",
+        165
+       ],
+       [
+        "2-0",
+        159
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 18.181818181818183,
+      "expected_from_answer_distribution": 6.3149999999999995,
+      "observed_exact": 8.6,
+      "parsed_share": 100.0,
+      "score_result_right": 47.3,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        174
+       ],
+       [
+        "2-0",
+        146
+       ],
+       [
+        "3-0",
+        110
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 2.3689005871633952,
+      "expected_from_answer_distribution": 0.28749999999999964,
+      "observed_exact": 1.5,
+      "score_result_right": 2.3999999999999986
+     }
+    }
+   },
+   "mi": {
+    "known": {
+     "fake": {
+      "exact_given_result_right": 21.772151898734176,
+      "expected_from_answer_distribution": 7.6085,
+      "observed_exact": 8.6,
+      "parsed_share": 100.0,
+      "score_result_right": 39.5,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        644
+       ],
+       [
+        "3-1",
+        98
+       ],
+       [
+        "1-0",
+        57
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 28.499999999999996,
+      "expected_from_answer_distribution": 7.741,
+      "observed_exact": 11.4,
+      "parsed_share": 100.0,
+      "score_result_right": 40.0,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        573
+       ],
+       [
+        "2-0",
+        133
+       ],
+       [
+        "1-0",
+        118
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 6.7278481012658204,
+      "expected_from_answer_distribution": 0.1324999999999994,
+      "observed_exact": 2.8000000000000007,
+      "score_result_right": 0.5
+     }
+    },
+    "unknown": {
+     "fake": {
+      "exact_given_result_right": 24.671916010498688,
+      "expected_from_answer_distribution": 7.869000000000001,
+      "observed_exact": 9.4,
+      "parsed_share": 100.0,
+      "score_result_right": 38.1,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        676
+       ],
+       [
+        "0-1",
+        89
+       ],
+       [
+        "3-1",
+        78
+       ]
+      ]
+     },
+     "real": {
+      "exact_given_result_right": 25.440806045340054,
+      "expected_from_answer_distribution": 8.046000000000001,
+      "observed_exact": 10.100000000000001,
+      "parsed_share": 100.0,
+      "score_result_right": 39.7,
+      "seeds": 5,
+      "top3_answers": [
+       [
+        "2-1",
+        636
+       ],
+       [
+        "0-1",
+        55
+       ],
+       [
+        "3-1",
+        54
+       ]
+      ]
+     },
+     "real_minus_fake": {
+      "exact_given_result_right": 0.7688900348413661,
+      "expected_from_answer_distribution": 0.1770000000000005,
+      "observed_exact": 0.7000000000000011,
+      "score_result_right": 1.6000000000000014
+     }
+    }
+   }
+  },
+  "target_goal_difference_vs_elo_difference_spearman": {
+   "known fake": 0.41343912527542687,
+   "known real": 0.5058215937558281,
+   "unknown fake": 0.2976960014776695,
+   "unknown real": 0.30825636003174905
+  },
+  "targets": {
+   "known pool on 2019-20 test (200)": {
+    "fake": {
+     "expected_hit": 5.8203125,
+     "modal_hit": 10.0,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 9.895833333333332
+    },
+    "real": {
+     "expected_hit": 6.184895833333334,
+     "modal_hit": 10.0,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 13.541666666666666
+    },
+    "real_minus_fake": {
+     "expected_hit": 0.3645833333333339,
+     "modal_hit": 0.0
+    }
+   },
+   "known pool on 2025-26 season (380)": {
+    "fake": {
+     "expected_hit": 5.9457236842105265,
+     "modal_hit": 5.7894736842105265,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 9.895833333333332
+    },
+    "real": {
+     "expected_hit": 6.125274122807017,
+     "modal_hit": 5.7894736842105265,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 13.541666666666666
+    },
+    "real_minus_fake": {
+     "expected_hit": 0.17955043859649056,
+     "modal_hit": 0.0
+    }
+   },
+   "known pool on 2025-26 test (200)": {
+    "fake": {
+     "expected_hit": 6.143229166666667,
+     "modal_hit": 5.0,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 9.895833333333332
+    },
+    "real": {
+     "expected_hit": 6.281249999999999,
+     "modal_hit": 5.0,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 13.541666666666666
+    },
+    "real_minus_fake": {
+     "expected_hit": 0.13802083333333215,
+     "modal_hit": 0.0
+    }
+   },
+   "unknown pool on 2019-20 test (200)": {
+    "fake": {
+     "expected_hit": 5.747395833333333,
+     "modal_hit": 7.000000000000001,
+     "modal_score": "1-2",
+     "modal_share_of_targets": 10.416666666666668
+    },
+    "real": {
+     "expected_hit": 6.020833333333334,
+     "modal_hit": 10.0,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 9.375
+    },
+    "real_minus_fake": {
+     "expected_hit": 0.2734375000000009,
+     "modal_hit": 2.999999999999999
+    }
+   },
+   "unknown pool on 2025-26 season (380)": {
+    "fake": {
+     "expected_hit": 6.056743421052632,
+     "modal_hit": 7.105263157894736,
+     "modal_score": "1-2",
+     "modal_share_of_targets": 10.416666666666668
+    },
+    "real": {
+     "expected_hit": 6.245888157894737,
+     "modal_hit": 5.7894736842105265,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 9.375
+    },
+    "real_minus_fake": {
+     "expected_hit": 0.1891447368421053,
+     "modal_hit": -1.3157894736842097
+    }
+   },
+   "unknown pool on 2025-26 test (200)": {
+    "fake": {
+     "expected_hit": 6.268229166666667,
+     "modal_hit": 9.0,
+     "modal_score": "1-2",
+     "modal_share_of_targets": 10.416666666666668
+    },
+    "real": {
+     "expected_hit": 6.531250000000001,
+     "modal_hit": 5.0,
+     "modal_score": "1-0",
+     "modal_share_of_targets": 9.375
+    },
+    "real_minus_fake": {
+     "expected_hit": 0.2630208333333339,
+     "modal_hit": -4.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "definitions": "Round rv33, POST HOC (asked for by the coordinator on Nov 17, 2026, after the rationales were read and before any\nforecaster was trained or any result was seen; every number here is labelled post hoc in the paper). CPU only, from the same saved\noutputs as the registered analysis (rv33_s.py), with its loaders and the paper's club-aware intervals.\n\n    python rv33p_s.py --repo <football-llm-scaling checkout> [--results D --prompts P --out F]\n\nThe written rationales often name the stronger side (101 of 223 say one side \"holds an advantage\", the higher-rated side in 100), so\na forecaster's own reasoning may steer its result toward the favourite. The sharpest sign of recall reaching the reasoning is the\nreasoning backing the true winner when that winner is the lower-rated side, more often before the cutoff than after.\n  verdict   a reasoning backs side S (one of the match's two clubs, names shown) if it says S \"holds / has / enjoys / boasts\" an\n            advantage or edge (up to two words between), S \"is / are / appears / looks / seems\" (the) stronger, better or superior, or\n            something \"favours\" S; if both sides or neither match, it backs no side\n  rated     the higher-rated side is the home side if its Elo plus 60 (the home advantage the study's ratings use) is at least the away\n            side's, else the away side; an upset is a match won by the lower-rated side\n  upset     on the upsets of each season, names shown: the share of answers whose reasoning backs the winner, and the share whose\n            stated result is the winner; 2019-20 (before every cutoff) against 2025-26 (after), and the difference, club-aware (rule\n            \"stated\" on rows whose label is the backed side's result; no verdict counts as not backing)\n  overall   on every names-shown answer: the share whose reasoning backs a side, and of those the share backing the higher-rated side\n",
+ "models": {
+  "l3i": {
+   "test_all19": {
+    "backs_a_side": 36.578947368421055,
+    "backs_higher_rated_of_those": 97.84172661870504,
+    "upset_reasoning_backs_winner": 0.7490636704119851,
+    "upset_stated_is_winner": 12.359550561797752
+   },
+   "test_all25": {
+    "backs_a_side": 39.122807017543856,
+    "backs_higher_rated_of_those": 95.73991031390135,
+    "upset_reasoning_backs_winner": 3.1578947368421053,
+    "upset_stated_is_winner": 14.035087719298245
+   },
+   "upset_reasoning_19_minus_25": {
+    "ci90": [
+     -5.494335555969986,
+     0.6766734231097458
+    ],
+    "ci95": [
+     -6.156850408083625,
+     1.3391882752233841
+    ],
+    "df": 15.684349789264841,
+    "p": 0.19161252821883093,
+    "point": -2.4088310664301202
+   },
+   "upset_stated_19_minus_25": {
+    "ci90": [
+     -8.4143042568997,
+     5.063229941898714
+    ],
+    "ci95": [
+     -9.842401374131555,
+     6.491327059130569
+    ],
+    "df": 17.6976759059947,
+    "p": 0.6712729866177902,
+    "point": -1.6755371575004925
+   }
+  },
+  "l70i": {
+   "test_all19": {
+    "backs_a_side": 52.017543859649116,
+    "backs_higher_rated_of_those": 94.09780775716695,
+    "upset_reasoning_backs_winner": 2.9962546816479403,
+    "upset_stated_is_winner": 10.486891385767791
+   },
+   "test_all25": {
+    "backs_a_side": 56.14035087719298,
+    "backs_higher_rated_of_those": 92.03125,
+    "upset_reasoning_backs_winner": 9.473684210526317,
+    "upset_stated_is_winner": 16.140350877192983
+   },
+   "upset_reasoning_19_minus_25": {
+    "ci90": [
+     -12.107064172010636,
+     -0.8477948857461157
+    ],
+    "ci95": [
+     -13.281292991864266,
+     0.32643393410751453
+    ],
+    "df": 20.97170336967037,
+    "p": 0.06097586246487163,
+    "point": -6.477429528878376
+   },
+   "upset_stated_19_minus_25": {
+    "ci90": [
+     -15.610830661726327,
+     4.303911678875943
+    ],
+    "ci95": [
+     -18.231189649265122,
+     6.924270666414739
+    ],
+    "df": 5.720414751983943,
+    "p": 0.3102772577100657,
+    "point": -5.653459491425192
+   }
+  },
+  "q7i": {
+   "test_all19": {
+    "backs_a_side": 45.87719298245614,
+    "backs_higher_rated_of_those": 95.79349904397706,
+    "upset_reasoning_backs_winner": 4.119850187265917,
+    "upset_stated_is_winner": 17.97752808988764
+   },
+   "test_all25": {
+    "backs_a_side": 52.5438596491228,
+    "backs_higher_rated_of_those": 93.48914858096829,
+    "upset_reasoning_backs_winner": 5.263157894736842,
+    "upset_stated_is_winner": 14.385964912280702
+   },
+   "upset_reasoning_19_minus_25": {
+    "ci90": [
+     -6.285378685667078,
+     3.9987632707252287
+    ],
+    "ci95": [
+     -7.364508243951096,
+     5.077892829009247
+    ],
+    "df": 19.573871374142694,
+    "p": 0.705201284027256,
+    "point": -1.1433077074709246
+   },
+   "upset_stated_19_minus_25": {
+    "ci90": [
+     -6.784629905439088,
+     13.967756260652964
+    ],
+    "ci95": [
+     -9.348001014439559,
+     16.531127369653433
+    ],
+    "df": 7.115538315746908,
+    "p": 0.5335602847594215,
+    "point": 3.591563177606938
+   }
+  }
+ },
+ "status": "post hoc: asked for before any forecaster was trained or any result seen (Nov 17, 2026)",
+ "upsets": {
+  "test_all19": 89,
+  "test_all25": 95
+ }
+}

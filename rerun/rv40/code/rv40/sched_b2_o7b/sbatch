@@ -1,0 +1,27 @@
+#!/bin/bash
+# Round rv40, OLMo-2-7B's one registered batch-2 retry: a scheduling shim (notes/run_rv40_batch2.md, section "OLMo-2-7B's registered
+# retry"). It is not part of the round's code. submit_rv40.sh runs unchanged with this folder first on PATH. Its one sbatch call carries
+# --exclude=<the registered four nodes>; this shim appends twelve more nodes to that one list and changes nothing else:
+#   fitz-26, -28, -29, -33, -34: their A5000 cards report 23,028 MiB, where OLMo-2-7B ran out of memory in its greedy step (coordinator);
+#   fitz-25, -27, -30: the same server type as those five, cards never seen; linux41, -42, -43, -45: cards and driver never seen.
+# Card model, time limit, code, settings and values are the same as without it. It refuses unless the call has exactly one --exclude=
+# argument equal to the registered list. Before calling the real sbatch it takes its own folder off PATH, so the job's exported
+# environment (--export=ALL) is the same as without it. Every call is logged.
+set -euo pipefail
+D=$(cd "$(dirname "$0")" && pwd)
+REG=compsci-cluster-fitz-01,compsci-cluster-fitz-20,compsci-cluster-fitz-31,compsci-cluster-fitz-32
+ADD=compsci-cluster-fitz-26,compsci-cluster-fitz-28,compsci-cluster-fitz-29,compsci-cluster-fitz-33,compsci-cluster-fitz-34,compsci-cluster-fitz-25,compsci-cluster-fitz-27,compsci-cluster-fitz-30,linux41,linux42,linux43,linux45
+P=":$PATH:"; P=${P//":$D:"/:}; P=${P#:}; P=${P%:}; export PATH="$P"
+LOG=/usr/project/xtmp/zf93/parser-rescue-dec7/logs/rv40/sbatch_exclude_calls.log
+ARGS=(); n=0
+for a in "$@"; do
+    case $a in
+        --exclude=*) n=$((n + 1)); [ "${a#--exclude=}" = "$REG" ] || { echo "SHIM REFUSED: --exclude is not the registered list: $a" >&2; exit 1; }
+                     ARGS+=("--exclude=$REG,$ADD") ;;
+        -x|-x*|--exclude) echo "SHIM REFUSED: unexpected exclude form: $a" >&2; exit 1 ;;
+        *) ARGS+=("$a") ;;
+    esac
+done
+[ $n = 1 ] || { echo "SHIM REFUSED: expected exactly one --exclude= argument, found $n" >&2; exit 1; }
+printf '%s\t%s\t%s\n' "$(TZ=America/New_York date '+%F %T')" "${ARGS[*]}" "PATH=$PATH" >> "$LOG"
+exec /bin/sbatch "${ARGS[@]}"

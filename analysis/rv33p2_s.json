@@ -1,0 +1,222 @@
+{
+ "definitions": "Round rv33, POST HOC (after the registered analysis was read, Nov 17, 2026; labelled post hoc wherever used): the forecaster's\nlikeliest result from its own opening probabilities (the result it would state at temperature 0.1 with no repetition penalty, given\nits own reasoning) in place of the generated Prediction line, which the decoding's repetition penalty distorts (run log, 8:2x AM).\nSame club-aware intervals and favourite as rv33_s.py: accuracy minus the favourite's on each season, names shown, and the drop.\nAlso the artifact itself, names shown, 2019-20, seeds pooled: the share of stated results that are \"draw\" (and of true results); the\nshare of answers whose stated result is the likeliest result of their own probabilities; and the share of \"draw\" among answers whose\nreasoning mentions both \"home\" and \"away\" (whole words, any case) and among those mentioning neither.\n\n    python rv33p2_s.py --repo <checkout> [--results D --prompts P --out F]\n",
+ "models": {
+  "l3i": {
+   "advantage_19_holm": {
+    "ci90": [
+     -5.133858182263803,
+     1.8005248489304813
+    ],
+    "ci95": [
+     -5.856965181732838,
+     2.5236318483995173
+    ],
+    "df": 20.99863088568403,
+    "p": 0.41744885607153964,
+    "p_holm": 0.6365822884051541,
+    "point": -1.6666666666666607,
+    "significant": false
+   },
+   "artifact_t19_shown": {
+    "both_words_draw": 91.62011173184358,
+    "both_words_n": 537,
+    "n": 1140,
+    "neither_draw": 0.3058103975535168,
+    "neither_n": 327,
+    "stated_draw": 53.333333333333336,
+    "stated_is_likeliest": 37.98245614035088,
+    "true_draw": 24.210526315789473
+   },
+   "drop": {
+    "ci90": [
+     -5.90462997322916,
+     4.325682604808125
+    ],
+    "ci95": [
+     -6.979070828109912,
+     5.400123459688877
+    ],
+    "df": 19.385691119498237,
+    "p": 0.7925901027012944,
+    "point": -0.7894736842105177
+   },
+   "test_all19": {
+    "acc": 51.491228070175445,
+    "acc_minus_favourite": {
+     "ci90": [
+      -5.133858182263803,
+      1.8005248489304813
+     ],
+     "ci95": [
+      -5.856965181732838,
+      2.5236318483995173
+     ],
+     "df": 20.99863088568403,
+     "p": 0.41744885607153964,
+     "point": -1.6666666666666607
+    }
+   },
+   "test_all25": {
+    "acc": 48.59649122807018,
+    "acc_minus_favourite": {
+     "ci90": [
+      -4.818413471975498,
+      3.0640275070632232
+     ],
+     "ci95": [
+      -5.642395881885368,
+      3.8880099169730924
+     ],
+     "df": 20.415974354097262,
+     "p": 0.7053211431101268,
+     "point": -0.8771929824561375
+    }
+   }
+  },
+  "l70i": {
+   "advantage_19_holm": {
+    "ci90": [
+     -4.947161710122662,
+     1.262951183806883
+    ],
+    "ci95": [
+     -5.598262662993384,
+     1.9140521366776047
+    ],
+    "df": 19.75010778006401,
+    "p": 0.31829114420257704,
+    "p_holm": 0.6365822884051541,
+    "point": -1.8421052631578894,
+    "significant": false
+   },
+   "artifact_t19_shown": {
+    "both_words_draw": 95.3343701399689,
+    "both_words_n": 643,
+    "n": 1140,
+    "neither_draw": 0.3937007874015748,
+    "neither_n": 254,
+    "stated_draw": 65.70175438596492,
+    "stated_is_likeliest": 28.333333333333332,
+    "true_draw": 24.210526315789473
+   },
+   "drop": {
+    "ci90": [
+     -5.907639208355371,
+     5.556762015372924
+    ],
+    "ci95": [
+     -7.105481524655125,
+     6.754604331672678
+    ],
+    "df": 20.52796634547111,
+    "p": 0.9584642052539374,
+    "point": -0.17543859649122306
+   },
+   "test_all19": {
+    "acc": 51.31578947368421,
+    "acc_minus_favourite": {
+     "ci90": [
+      -4.947161710122662,
+      1.262951183806883
+     ],
+     "ci95": [
+      -5.598262662993384,
+      1.9140521366776047
+     ],
+     "df": 19.75010778006401,
+     "p": 0.31829114420257704,
+     "point": -1.8421052631578894
+    }
+   },
+   "test_all25": {
+    "acc": 47.80701754385965,
+    "acc_minus_favourite": {
+     "ci90": [
+      -6.575024367979633,
+      3.2416910346463004
+     ],
+     "ci95": [
+      -7.598695706687986,
+      4.265362373354653
+     ],
+     "df": 20.99885382462244,
+     "p": 0.565249166719549,
+     "point": -1.6666666666666663
+    }
+   }
+  },
+  "q7i": {
+   "advantage_19_holm": {
+    "ci90": [
+     -6.9289934940796245,
+     0.6132040203954164
+    ],
+    "ci95": [
+     -7.717584825820846,
+     1.401795352136638
+    ],
+    "df": 20.364460882732725,
+    "p": 0.16422268007363222,
+    "p_holm": 0.49266804022089666,
+    "point": -3.157894736842104,
+    "significant": false
+   },
+   "artifact_t19_shown": {
+    "both_words_draw": 96.7032967032967,
+    "both_words_n": 455,
+    "n": 1140,
+    "neither_draw": 2.588235294117647,
+    "neither_n": 425,
+    "stated_draw": 51.31578947368421,
+    "stated_is_likeliest": 43.50877192982456,
+    "true_draw": 24.210526315789473
+   },
+   "drop": {
+    "ci90": [
+     -7.566743629853259,
+     3.7070945070462304
+    ],
+    "ci95": [
+     -8.750155734317673,
+     4.890506611510643
+    ],
+    "df": 19.496481679796634,
+    "p": 0.5611751560587155,
+    "point": -1.9298245614035148
+   },
+   "test_all19": {
+    "acc": 50.0,
+    "acc_minus_favourite": {
+     "ci90": [
+      -6.9289934940796245,
+      0.6132040203954164
+     ],
+     "ci95": [
+      -7.717584825820846,
+      1.401795352136638
+     ],
+     "df": 20.364460882732725,
+     "p": 0.16422268007363222,
+     "point": -3.157894736842104
+    }
+   },
+   "test_all25": {
+    "acc": 48.24561403508772,
+    "acc_minus_favourite": {
+     "ci90": [
+      -5.61168423305096,
+      3.155543882173771
+     ],
+     "ci95": [
+      -6.525980925948977,
+      4.069840575071786
+     ],
+     "df": 20.981660886268077,
+     "p": 0.6347357106531363,
+     "point": -1.2280701754385948
+    }
+   }
+  }
+ },
+ "status": "post hoc, after the registered analysis was read (Nov 17, 2026)"
+}

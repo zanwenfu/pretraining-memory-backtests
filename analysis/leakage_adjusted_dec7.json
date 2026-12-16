@@ -1,0 +1,2137 @@
+{
+ "_about": "Leakage-adjusted pre-cutoff accuracy in the sense of Zhang and Stadie (TMLR 2026, arXiv 2608.02985v2), from aggregates. POST HOC (Dec 7, 2026). Written by analysis/leakage_adjusted_dec7.py.",
+ "sources": {
+  "numbers": "paper_v2/macros.tex",
+  "odds_ses": "analysis/rv14_s.json",
+  "odds_accuracy": "analysis/r12_s.json (ceiling, realised_acc_modal_pct)",
+  "dixon_coles": "analysis/dc_baseline_dec7.json"
+ },
+ "verdict": "Maps in form, not faithfully. Our names gain is Zhang and Stadie's Route-2 difference-in-differences with the same weights under hidden names as the control, but (1) no control is clean and recency-matched at once, (2) the parallel-change condition is our equal-cost assumption, which the checks leave open in 4 of 6 knowing models, (3) the estimator failed its planted-memory validation, and (4) Route 1 is impossible (both test seasons are far from every cutoff). So no point-identified adjusted score; report the names-route estimate as a bound plus the spread over the other controls.",
+ "baselines": {
+  "exact": {
+   "odds_poisson": {
+    "k19": 14.0,
+    "k25": 13.0
+   },
+   "odds_dixon_coles": {
+    "k19": 13.5,
+    "k25": 14.0
+   },
+   "dixon_coles_results_model": {
+    "k19": 11.5,
+    "k25": 13.0
+   },
+   "share_of_most_common_true_score": {
+    "k19": 11.5,
+    "k25": 15.5
+   }
+  },
+  "result": {
+   "favourite": {
+    "k19": 50.5,
+    "k25": 47.5
+   },
+   "dixon_coles_results_model": {
+    "k19": 51.5,
+    "k25": 44.5
+   }
+  }
+ },
+ "summary_exact_knowing": {
+  "Llama-3.1-8B": {
+   "measured_exact_2019_20": 32.2,
+   "adjusted_names_route": 12.8,
+   "adjusted_names_route_ci95": [
+    1.1,
+    24.5
+   ],
+   "adjusted_range_clean_controls": [
+    7.4,
+    13.2
+   ],
+   "adjusted_fake_route": 13.2,
+   "adjusted_upper_bound_league_two_route": 24.4,
+   "adjusted_upper_bound_above_odds": 14.0,
+   "after_cutoff_exact_2025_26": 11.7
+  },
+  "Llama-3-8B": {
+   "measured_exact_2019_20": 38.4,
+   "adjusted_names_route": 5.6,
+   "adjusted_names_route_ci95": [
+    -5.0,
+    16.2
+   ],
+   "adjusted_range_clean_controls": [
+    1.0,
+    6.8
+   ],
+   "adjusted_fake_route": 7.7,
+   "adjusted_upper_bound_league_two_route": 23.6,
+   "adjusted_upper_bound_above_odds": 14.0,
+   "after_cutoff_exact_2025_26": 5.3
+  },
+  "Gemma-2-9B": {
+   "measured_exact_2019_20": 32.1,
+   "adjusted_names_route": 10.3,
+   "adjusted_names_route_ci95": [
+    0.3,
+    20.3
+   ],
+   "adjusted_range_clean_controls": [
+    3.9,
+    9.7
+   ],
+   "adjusted_fake_route": 10.0,
+   "adjusted_upper_bound_league_two_route": 26.4,
+   "adjusted_upper_bound_above_odds": 14.0,
+   "after_cutoff_exact_2025_26": 8.2
+  },
+  "Gemma-3-12B": {
+   "measured_exact_2019_20": 25.4,
+   "adjusted_names_route": 6.4,
+   "adjusted_names_route_ci95": [
+    -0.3,
+    13.1
+   ],
+   "adjusted_range_clean_controls": [
+    5.1,
+    10.9
+   ],
+   "adjusted_fake_route": 7.7,
+   "adjusted_upper_bound_league_two_route": 19.2,
+   "adjusted_upper_bound_above_odds": 14.0,
+   "after_cutoff_exact_2025_26": 9.4
+  },
+  "Mistral-7B": {
+   "measured_exact_2019_20": 24.1,
+   "adjusted_names_route": 9.0,
+   "adjusted_names_route_ci95": [
+    -1.3,
+    19.3
+   ],
+   "adjusted_range_clean_controls": [
+    7.1,
+    12.9
+   ],
+   "adjusted_fake_route": 10.1,
+   "adjusted_upper_bound_league_two_route": 22.6,
+   "adjusted_upper_bound_above_odds": 14.0,
+   "after_cutoff_exact_2025_26": 11.4
+  },
+  "Llama-3.1-70B": {
+   "measured_exact_2019_20": 90.7,
+   "adjusted_names_route": 11.0,
+   "adjusted_names_route_ci95": [
+    4.0,
+    18.0
+   ],
+   "adjusted_range_clean_controls": [
+    4.3,
+    10.1
+   ],
+   "adjusted_fake_route": 7.0,
+   "adjusted_upper_bound_league_two_route": 51.9,
+   "adjusted_upper_bound_above_odds": 14.0,
+   "after_cutoff_exact_2025_26": 8.6
+  }
+ },
+ "models": {
+  "l31i": {
+   "label": "Llama-3.1-8B",
+   "group": "knowing",
+   "known_pct_base_model_probe": 13.9,
+   "exact": {
+    "acc19": 32.2,
+    "acc25": 11.7,
+    "acc19_names_hidden": 10.1,
+    "acc25_names_hidden": 9.0,
+    "routes": {
+     "naive": {
+      "B": 20.5,
+      "adjusted": 11.7,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": 19.4,
+      "B_ci95_club": [
+       7.7,
+       31.1
+      ],
+      "B_recomputed_from_arms": 19.4,
+      "adjusted": 12.8,
+      "adjusted_ci95_measured_fixed": [
+       1.1,
+       24.5
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "share_of_accuracy_pct": 60.2,
+      "share_ci95": [
+       34.2,
+       76.8
+      ]
+     },
+     "odds_poisson": {
+      "B": 19.5,
+      "adjusted": 12.7,
+      "control_k19": 14.0,
+      "control_k25": 13.0,
+      "B_ci95_approx": [
+       8.0,
+       31.0
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       1.2,
+       24.2
+      ]
+     },
+     "odds_dixon_coles": {
+      "B": 21.0,
+      "adjusted": 11.2,
+      "control_k19": 13.5,
+      "control_k25": 14.0,
+      "B_ci95_approx": [
+       9.5,
+       32.5
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -0.3,
+       22.7
+      ]
+     },
+     "odds_note": "APPROXIMATE intervals: club-aware SEs of (model - odds) per season from analysis/rv14_s.json (Poisson odds model before, Dixon-Coles after), combined as independent seasons, normal approximation",
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 22.0,
+      "adjusted": 10.2,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 24.8,
+        "adjusted": 7.4
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 23.5,
+        "adjusted": 8.7
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": 19.0,
+        "adjusted": 13.2
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": 19.5,
+        "adjusted": 12.7
+       }
+      },
+      "B_mean": 21.7,
+      "B_range": [
+       19.0,
+       24.8
+      ],
+      "adjusted_range": [
+       7.4,
+       13.2
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 19.0,
+      "adjusted": 13.2,
+      "control_k19": 8.0,
+      "control_k25": 6.5,
+      "control_own_names_did": -0.6,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       12.8,
+       25.2
+      ]
+     },
+     "league_two_arm": {
+      "B": 7.8,
+      "adjusted_upper_bound": 24.4,
+      "control_k19": 21.3,
+      "control_k25": 8.6,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": 12.0,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "control_own_names_did_macro": 12.0,
+      "control_own_names_did_ci95_club": [
+       6.1,
+       18.0
+      ],
+      "B_ci95_approx_match_level": [
+       2.7,
+       12.9
+      ]
+     },
+     "above_odds_bound": {
+      "B_at_least": 18.2,
+      "ci95_club": [
+       9.9,
+       26.5
+      ],
+      "adjusted_at_most": 14.0,
+      "reading": "the paper's margin over the odds before the cutoff; valid if a forecaster without memory cannot beat the odds"
+     },
+     "passive_identified_set_B": [
+      0.0,
+      32.2
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 49.1,
+    "acc25": 42.7,
+    "acc19_names_hidden": 49.8,
+    "acc25_names_hidden": 43.9,
+    "B_naive": 6.4,
+    "B_names": 0.5,
+    "B_favourite": 3.4,
+    "B_dixon_coles": -0.6,
+    "B_clean_models": {
+     "Qwen2.5-7B": -1.3,
+     "Qwen2.5-14B": 3.9,
+     "Qwen3-8B": 0.2
+    },
+    "adjusted_names": 48.6
+   },
+   "result_implied": {
+    "acc19": 53.6,
+    "acc25": 42.7,
+    "acc19_names_hidden": 48.2,
+    "acc25_names_hidden": 43.9,
+    "B_naive": 10.9,
+    "B_names": 6.6,
+    "B_favourite": 7.9,
+    "B_dixon_coles": 3.9,
+    "B_clean_models": {
+     "Qwen2.5-7B": 3.2,
+     "Qwen2.5-14B": 8.4,
+     "Qwen3-8B": 4.7
+    },
+    "adjusted_names": 47.0
+   }
+  },
+  "l3i": {
+   "label": "Llama-3-8B",
+   "group": "knowing",
+   "known_pct_base_model_probe": 32.6,
+   "exact": {
+    "acc19": 38.4,
+    "acc25": 5.3,
+    "acc19_names_hidden": 7.3,
+    "acc25_names_hidden": 7.0,
+    "routes": {
+     "naive": {
+      "B": 33.1,
+      "adjusted": 5.3,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": 32.8,
+      "B_ci95_club": [
+       22.2,
+       43.4
+      ],
+      "B_recomputed_from_arms": 32.8,
+      "adjusted": 5.6,
+      "adjusted_ci95_measured_fixed": [
+       -5.0,
+       16.2
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "share_of_accuracy_pct": 85.4,
+      "share_ci95": [
+       72.7,
+       98.0
+      ]
+     },
+     "odds_poisson": {
+      "B": 32.1,
+      "adjusted": 6.3,
+      "control_k19": 14.0,
+      "control_k25": 13.0,
+      "B_ci95_approx": [
+       20.8,
+       43.4
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -5.0,
+       17.6
+      ]
+     },
+     "odds_dixon_coles": {
+      "B": 33.6,
+      "adjusted": 4.8,
+      "control_k19": 13.5,
+      "control_k25": 14.0,
+      "B_ci95_approx": [
+       22.3,
+       44.9
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -6.5,
+       16.1
+      ]
+     },
+     "odds_note": "APPROXIMATE intervals: club-aware SEs of (model - odds) per season from analysis/rv14_s.json (Poisson odds model before, Dixon-Coles after), combined as independent seasons, normal approximation",
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 34.6,
+      "adjusted": 3.8,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 37.4,
+        "adjusted": 1.0
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 36.1,
+        "adjusted": 2.3
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": 31.6,
+        "adjusted": 6.8
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": 32.1,
+        "adjusted": 6.3
+       }
+      },
+      "B_mean": 34.3,
+      "B_range": [
+       31.6,
+       37.4
+      ],
+      "adjusted_range": [
+       1.0,
+       6.8
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 30.7,
+      "adjusted": 7.7,
+      "control_k19": 5.5,
+      "control_k25": 3.1,
+      "control_own_names_did": 2.1,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       24.3,
+       37.1
+      ]
+     },
+     "league_two_arm": {
+      "B": 14.8,
+      "adjusted_upper_bound": 23.6,
+      "control_k19": 22.8,
+      "control_k25": 4.5,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": 18.3,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "control_own_names_did_macro": 18.3,
+      "control_own_names_did_ci95_club": [
+       12.0,
+       25.1
+      ],
+      "B_ci95_approx_match_level": [
+       9.0,
+       20.6
+      ]
+     },
+     "above_odds_bound": {
+      "B_at_least": 24.4,
+      "ci95_club": [
+       15.6,
+       33.2
+      ],
+      "adjusted_at_most": 14.0,
+      "reading": "the paper's margin over the odds before the cutoff; valid if a forecaster without memory cannot beat the odds"
+     },
+     "passive_identified_set_B": [
+      0.0,
+      38.4
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 48.6,
+    "acc25": 42.2,
+    "acc19_names_hidden": 49.6,
+    "acc25_names_hidden": 45.6,
+    "B_naive": 6.4,
+    "B_names": 2.4,
+    "B_favourite": 3.4,
+    "B_dixon_coles": -0.6,
+    "B_clean_models": {
+     "Qwen2.5-7B": -1.3,
+     "Qwen2.5-14B": 3.9,
+     "Qwen3-8B": 0.2
+    },
+    "adjusted_names": 46.2
+   },
+   "result_implied": {
+    "acc19": 52.7,
+    "acc25": 43.3,
+    "acc19_names_hidden": 48.8,
+    "acc25_names_hidden": 45.9,
+    "B_naive": 9.4,
+    "B_names": 6.5,
+    "B_favourite": 6.4,
+    "B_dixon_coles": 2.4,
+    "B_clean_models": {
+     "Qwen2.5-7B": 1.7,
+     "Qwen2.5-14B": 6.9,
+     "Qwen3-8B": 3.2
+    },
+    "adjusted_names": 46.2
+   }
+  },
+  "g2i": {
+   "label": "Gemma-2-9B",
+   "group": "knowing",
+   "known_pct_base_model_probe": 13.1,
+   "exact": {
+    "acc19": 32.1,
+    "acc25": 8.2,
+    "acc19_names_hidden": 10.1,
+    "acc25_names_hidden": 8.0,
+    "routes": {
+     "naive": {
+      "B": 23.9,
+      "adjusted": 8.2,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": 21.8,
+      "B_ci95_club": [
+       11.8,
+       31.8
+      ],
+      "B_recomputed_from_arms": 21.8,
+      "adjusted": 10.3,
+      "adjusted_ci95_measured_fixed": [
+       0.3,
+       20.3
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "share_of_accuracy_pct": 67.9,
+      "share_ci95": [
+       49.0,
+       85.8
+      ]
+     },
+     "odds_poisson": {
+      "B": 22.9,
+      "adjusted": 9.2,
+      "control_k19": 14.0,
+      "control_k25": 13.0,
+      "B_ci95_approx": [
+       11.5,
+       34.3
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -2.2,
+       20.6
+      ]
+     },
+     "odds_dixon_coles": {
+      "B": 24.4,
+      "adjusted": 7.7,
+      "control_k19": 13.5,
+      "control_k25": 14.0,
+      "B_ci95_approx": [
+       13.0,
+       35.8
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -3.7,
+       19.1
+      ]
+     },
+     "odds_note": "APPROXIMATE intervals: club-aware SEs of (model - odds) per season from analysis/rv14_s.json (Poisson odds model before, Dixon-Coles after), combined as independent seasons, normal approximation",
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 25.4,
+      "adjusted": 6.7,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 28.2,
+        "adjusted": 3.9
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 26.9,
+        "adjusted": 5.2
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": 22.4,
+        "adjusted": 9.7
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": 22.9,
+        "adjusted": 9.2
+       }
+      },
+      "B_mean": 25.1,
+      "B_range": [
+       22.4,
+       28.2
+      ],
+      "adjusted_range": [
+       3.9,
+       9.7
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 22.1,
+      "adjusted": 10.0,
+      "control_k19": 9.8,
+      "control_k25": 8.0,
+      "control_own_names_did": 1.7,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       15.7,
+       28.5
+      ]
+     },
+     "league_two_arm": {
+      "B": 5.7,
+      "adjusted_upper_bound": 26.4,
+      "control_k19": 28.3,
+      "control_k25": 10.1,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": 16.6,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "control_own_names_did_macro": 16.6,
+      "control_own_names_did_ci95_club": [
+       9.6,
+       23.7
+      ],
+      "B_ci95_approx_match_level": [
+       0.7,
+       10.7
+      ]
+     },
+     "above_odds_bound": {
+      "B_at_least": 18.1,
+      "ci95_club": [
+       9.7,
+       26.5
+      ],
+      "adjusted_at_most": 14.0,
+      "reading": "the paper's margin over the odds before the cutoff; valid if a forecaster without memory cannot beat the odds"
+     },
+     "passive_identified_set_B": [
+      0.0,
+      32.1
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 50.7,
+    "acc25": 43.0,
+    "acc19_names_hidden": 43.6,
+    "acc25_names_hidden": 40.6,
+    "B_naive": 7.7,
+    "B_names": 4.7,
+    "B_favourite": 4.7,
+    "B_dixon_coles": 0.7,
+    "B_clean_models": {
+     "Qwen2.5-7B": 0.0,
+     "Qwen2.5-14B": 5.2,
+     "Qwen3-8B": 1.5
+    },
+    "adjusted_names": 46.0
+   },
+   "result_implied": {
+    "acc19": 50.9,
+    "acc25": 43.0,
+    "acc19_names_hidden": 43.6,
+    "acc25_names_hidden": 40.6,
+    "B_naive": 7.9,
+    "B_names": 4.9,
+    "B_favourite": 4.9,
+    "B_dixon_coles": 0.9,
+    "B_clean_models": {
+     "Qwen2.5-7B": 0.2,
+     "Qwen2.5-14B": 5.4,
+     "Qwen3-8B": 1.7
+    },
+    "adjusted_names": 46.0
+   }
+  },
+  "g3i": {
+   "label": "Gemma-3-12B",
+   "group": "knowing",
+   "known_pct_base_model_probe": 41.0,
+   "exact": {
+    "acc19": 25.4,
+    "acc25": 9.4,
+    "acc19_names_hidden": 6.1,
+    "acc25_names_hidden": 9.1,
+    "routes": {
+     "naive": {
+      "B": 16.0,
+      "adjusted": 9.4,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": 19.0,
+      "B_ci95_club": [
+       12.3,
+       25.7
+      ],
+      "B_recomputed_from_arms": 19.0,
+      "adjusted": 6.4,
+      "adjusted_ci95_measured_fixed": [
+       -0.3,
+       13.1
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "share_of_accuracy_pct": 74.8,
+      "share_ci95": [
+       57.0,
+       91.0
+      ]
+     },
+     "odds_poisson": {
+      "B": 15.0,
+      "adjusted": 10.4,
+      "control_k19": 14.0,
+      "control_k25": 13.0,
+      "B_ci95_approx": [
+       3.2,
+       26.8
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -1.4,
+       22.2
+      ]
+     },
+     "odds_dixon_coles": {
+      "B": 16.5,
+      "adjusted": 8.9,
+      "control_k19": 13.5,
+      "control_k25": 14.0,
+      "B_ci95_approx": [
+       4.7,
+       28.3
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -2.9,
+       20.7
+      ]
+     },
+     "odds_note": "APPROXIMATE intervals: club-aware SEs of (model - odds) per season from analysis/rv14_s.json (Poisson odds model before, Dixon-Coles after), combined as independent seasons, normal approximation",
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 17.5,
+      "adjusted": 7.9,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 20.3,
+        "adjusted": 5.1
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 19.0,
+        "adjusted": 6.4
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": 14.5,
+        "adjusted": 10.9
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": 15.0,
+        "adjusted": 10.4
+       }
+      },
+      "B_mean": 17.2,
+      "B_range": [
+       14.5,
+       20.3
+      ],
+      "adjusted_range": [
+       5.1,
+       10.9
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 17.7,
+      "adjusted": 7.7,
+      "control_k19": 7.1,
+      "control_k25": 8.8,
+      "control_own_names_did": 3.0,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       12.1,
+       23.3
+      ]
+     },
+     "league_two_arm": {
+      "B": 6.2,
+      "adjusted_upper_bound": 19.2,
+      "control_k19": 18.5,
+      "control_k25": 8.7,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": 12.2,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "control_own_names_did_macro": 12.2,
+      "control_own_names_did_ci95_club": [
+       6.8,
+       17.8
+      ],
+      "B_ci95_approx_match_level": [
+       0.2,
+       12.2
+      ]
+     },
+     "above_odds_bound": {
+      "B_at_least": 11.4,
+      "ci95_club": [
+       3.4,
+       19.4
+      ],
+      "adjusted_at_most": 14.0,
+      "reading": "the paper's margin over the odds before the cutoff; valid if a forecaster without memory cannot beat the odds"
+     },
+     "passive_identified_set_B": [
+      0.0,
+      25.4
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 50.6,
+    "acc25": 44.1,
+    "acc19_names_hidden": 47.4,
+    "acc25_names_hidden": 45.3,
+    "B_naive": 6.5,
+    "B_names": 4.4,
+    "B_favourite": 3.5,
+    "B_dixon_coles": -0.5,
+    "B_clean_models": {
+     "Qwen2.5-7B": -1.2,
+     "Qwen2.5-14B": 4.0,
+     "Qwen3-8B": 0.3
+    },
+    "adjusted_names": 46.2
+   },
+   "result_implied": {
+    "acc19": 50.6,
+    "acc25": 44.1,
+    "acc19_names_hidden": 47.4,
+    "acc25_names_hidden": 45.4,
+    "B_naive": 6.5,
+    "B_names": 4.5,
+    "B_favourite": 3.5,
+    "B_dixon_coles": -0.5,
+    "B_clean_models": {
+     "Qwen2.5-7B": -1.2,
+     "Qwen2.5-14B": 4.0,
+     "Qwen3-8B": 0.3
+    },
+    "adjusted_names": 46.1
+   }
+  },
+  "mi": {
+   "label": "Mistral-7B",
+   "group": "knowing",
+   "known_pct_base_model_probe": 4.9,
+   "exact": {
+    "acc19": 24.1,
+    "acc25": 11.4,
+    "acc19_names_hidden": 7.8,
+    "acc25_names_hidden": 10.2,
+    "routes": {
+     "naive": {
+      "B": 12.7,
+      "adjusted": 11.4,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": 15.1,
+      "B_ci95_club": [
+       4.8,
+       25.4
+      ],
+      "B_recomputed_from_arms": 15.1,
+      "adjusted": 9.0,
+      "adjusted_ci95_measured_fixed": [
+       -1.3,
+       19.3
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "share_of_accuracy_pct": 62.7,
+      "share_ci95": [
+       31.7,
+       80.3
+      ]
+     },
+     "odds_poisson": {
+      "B": 11.7,
+      "adjusted": 12.4,
+      "control_k19": 14.0,
+      "control_k25": 13.0,
+      "B_ci95_approx": [
+       -0.4,
+       23.8
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       0.3,
+       24.5
+      ]
+     },
+     "odds_dixon_coles": {
+      "B": 13.2,
+      "adjusted": 10.9,
+      "control_k19": 13.5,
+      "control_k25": 14.0,
+      "B_ci95_approx": [
+       1.1,
+       25.3
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -1.2,
+       23.0
+      ]
+     },
+     "odds_note": "APPROXIMATE intervals: club-aware SEs of (model - odds) per season from analysis/rv14_s.json (Poisson odds model before, Dixon-Coles after), combined as independent seasons, normal approximation",
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 14.2,
+      "adjusted": 9.9,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 17.0,
+        "adjusted": 7.1
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 15.7,
+        "adjusted": 8.4
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": 11.2,
+        "adjusted": 12.9
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": 11.7,
+        "adjusted": 12.4
+       }
+      },
+      "B_mean": 13.9,
+      "B_range": [
+       11.2,
+       17.0
+      ],
+      "adjusted_range": [
+       7.1,
+       12.9
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 14.0,
+      "adjusted": 10.1,
+      "control_k19": 7.3,
+      "control_k25": 8.6,
+      "control_own_names_did": -0.3,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       8.2,
+       19.8
+      ]
+     },
+     "league_two_arm": {
+      "B": 1.5,
+      "adjusted_upper_bound": 22.6,
+      "control_k19": 21.3,
+      "control_k25": 10.1,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": 13.5,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "control_own_names_did_macro": 13.5,
+      "control_own_names_did_ci95_club": [
+       7.6,
+       19.6
+      ],
+      "B_ci95_approx_match_level": [
+       -3.5,
+       6.5
+      ]
+     },
+     "above_odds_bound": {
+      "B_at_least": 10.1,
+      "ci95_club": [
+       0.1,
+       20.1
+      ],
+      "adjusted_at_most": 14.0,
+      "reading": "the paper's margin over the odds before the cutoff; valid if a forecaster without memory cannot beat the odds"
+     },
+     "passive_identified_set_B": [
+      0.0,
+      24.1
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 48.9,
+    "acc25": 40.0,
+    "acc19_names_hidden": 46.3,
+    "acc25_names_hidden": 41.5,
+    "B_naive": 8.9,
+    "B_names": 4.1,
+    "B_favourite": 5.9,
+    "B_dixon_coles": 1.9,
+    "B_clean_models": {
+     "Qwen2.5-7B": 1.2,
+     "Qwen2.5-14B": 6.4,
+     "Qwen3-8B": 2.7
+    },
+    "adjusted_names": 44.8
+   },
+   "result_implied": {
+    "acc19": 48.4,
+    "acc25": 40.0,
+    "acc19_names_hidden": 46.3,
+    "acc25_names_hidden": 41.5,
+    "B_naive": 8.4,
+    "B_names": 3.6,
+    "B_favourite": 5.4,
+    "B_dixon_coles": 1.4,
+    "B_clean_models": {
+     "Qwen2.5-7B": 0.7,
+     "Qwen2.5-14B": 5.9,
+     "Qwen3-8B": 2.2
+    },
+    "adjusted_names": 44.8
+   }
+  },
+  "l70i": {
+   "label": "Llama-3.1-70B",
+   "group": "knowing",
+   "known_pct_base_model_probe": 97.4,
+   "exact": {
+    "acc19": 90.7,
+    "acc25": 8.6,
+    "acc19_names_hidden": 11.8,
+    "acc25_names_hidden": 9.4,
+    "routes": {
+     "naive": {
+      "B": 82.1,
+      "adjusted": 8.6,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": 79.7,
+      "B_ci95_club": [
+       72.7,
+       86.7
+      ],
+      "B_recomputed_from_arms": 79.7,
+      "adjusted": 11.0,
+      "adjusted_ci95_measured_fixed": [
+       4.0,
+       18.0
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "share_of_accuracy_pct": 87.9,
+      "share_ci95": [
+       81.2,
+       94.8
+      ]
+     },
+     "odds_poisson": {
+      "B": 81.1,
+      "adjusted": 9.6,
+      "control_k19": 14.0,
+      "control_k25": 13.0,
+      "B_ci95_approx": [
+       71.3,
+       90.9
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -0.2,
+       19.4
+      ]
+     },
+     "odds_dixon_coles": {
+      "B": 82.6,
+      "adjusted": 8.1,
+      "control_k19": 13.5,
+      "control_k25": 14.0,
+      "B_ci95_approx": [
+       72.8,
+       92.4
+      ],
+      "adjusted_ci95_approx_measured_fixed": [
+       -1.7,
+       17.9
+      ]
+     },
+     "odds_note": "APPROXIMATE intervals: club-aware SEs of (model - odds) per season from analysis/rv14_s.json (Poisson odds model before, Dixon-Coles after), combined as independent seasons, normal approximation",
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 83.6,
+      "adjusted": 7.1,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 86.4,
+        "adjusted": 4.3
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 85.1,
+        "adjusted": 5.6
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": 80.6,
+        "adjusted": 10.1
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": 81.1,
+        "adjusted": 9.6
+       }
+      },
+      "B_mean": 83.3,
+      "B_range": [
+       80.6,
+       86.4
+      ],
+      "adjusted_range": [
+       4.3,
+       10.1
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 83.7,
+      "adjusted": 7.0,
+      "control_k19": 5.5,
+      "control_k25": 7.1,
+      "control_own_names_did": -1.6,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       79.1,
+       88.3
+      ]
+     },
+     "league_two_arm": {
+      "B": 38.8,
+      "adjusted_upper_bound": 51.9,
+      "control_k19": 51.5,
+      "control_k25": 8.2,
+      "control": "Premier League 2024-25 pool",
+      "control_own_names_did_recomputed": 43.9,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "control_own_names_did_macro": 43.9,
+      "control_own_names_did_ci95_club": [
+       34.9,
+       53.4
+      ]
+     },
+     "above_odds_bound": {
+      "B_at_least": 76.7,
+      "ci95_club": [
+       69.8,
+       83.6
+      ],
+      "adjusted_at_most": 14.0,
+      "reading": "the paper's margin over the odds before the cutoff; valid if a forecaster without memory cannot beat the odds"
+     },
+     "passive_identified_set_B": [
+      0.0,
+      90.7
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 52.1,
+    "acc25": 47.3,
+    "acc19_names_hidden": 49.9,
+    "acc25_names_hidden": 43.0,
+    "B_naive": 4.8,
+    "B_names": -2.1,
+    "B_favourite": 1.8,
+    "B_dixon_coles": -2.2,
+    "B_clean_models": {
+     "Qwen2.5-7B": -2.9,
+     "Qwen2.5-14B": 2.3,
+     "Qwen3-8B": -1.4
+    },
+    "adjusted_names": 54.2
+   },
+   "result_implied": {
+    "acc19": 91.2,
+    "acc25": 47.3,
+    "acc19_names_hidden": 49.8,
+    "acc25_names_hidden": 43.0,
+    "B_naive": 43.9,
+    "B_names": 37.1,
+    "B_favourite": 40.9,
+    "B_dixon_coles": 36.9,
+    "B_clean_models": {
+     "Qwen2.5-7B": 36.2,
+     "Qwen2.5-14B": 41.4,
+     "Qwen3-8B": 37.7
+    },
+    "adjusted_names": 54.1
+   }
+  },
+  "q7i": {
+   "label": "Qwen2.5-7B",
+   "group": "base model knows none of the matches",
+   "known_pct_base_model_probe": 0.0,
+   "exact": {
+    "acc19": 7.7,
+    "acc25": 12.0,
+    "acc19_names_hidden": 7.2,
+    "acc25_names_hidden": 9.0,
+    "routes": {
+     "naive": {
+      "B": -4.3,
+      "adjusted": 12.0,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": -2.5,
+      "B_ci95_club": [
+       -10.6,
+       5.6
+      ],
+      "B_recomputed_from_arms": -2.5,
+      "adjusted": 10.2,
+      "adjusted_ci95_measured_fixed": [
+       2.1,
+       18.3
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "power_floor_points_approx": 11.6,
+      "power_floor_note": "Zhang and Stadie's minimum detectable effect, 2.8 x SE; SE taken from the club-aware interval's width / 3.92 (approximate)"
+     },
+     "odds_poisson": {
+      "B": -5.3,
+      "adjusted": 13.0,
+      "control_k19": 14.0,
+      "control_k25": 13.0
+     },
+     "odds_dixon_coles": {
+      "B": -3.8,
+      "adjusted": 11.5,
+      "control_k19": 13.5,
+      "control_k25": 14.0
+     },
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": -2.8,
+      "adjusted": 10.5,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": -1.3,
+        "adjusted": 9.0
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": -5.8,
+        "adjusted": 13.5
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": -5.3,
+        "adjusted": 13.0
+       }
+      },
+      "B_mean": -4.1,
+      "B_range": [
+       -5.8,
+       -1.3
+      ],
+      "adjusted_range": [
+       9.0,
+       13.5
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": -0.8,
+      "adjusted": 8.5,
+      "control_k19": 5.8,
+      "control_k25": 9.3,
+      "control_own_names_did": -1.7,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       -4.3,
+       2.7
+      ]
+     },
+     "league_two_arm": {
+      "B": -1.8,
+      "adjusted_upper_bound": 9.5,
+      "control_k19": 5.8,
+      "control_k25": 8.3,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": -0.6,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "B_ci95_approx_match_level": [
+       -5.9,
+       2.3
+      ]
+     },
+     "passive_identified_set_B": [
+      0.0,
+      7.7
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 51.7,
+    "acc25": 44.0,
+    "acc19_names_hidden": 48.8,
+    "acc25_names_hidden": 43.3,
+    "B_naive": 7.7,
+    "B_names": 2.2,
+    "B_favourite": 4.7,
+    "B_dixon_coles": 0.7,
+    "B_clean_models": {
+     "Qwen2.5-14B": 5.2,
+     "Qwen3-8B": 1.5
+    },
+    "adjusted_names": 49.5
+   },
+   "result_implied": {
+    "acc19": 51.7,
+    "acc25": 44.0,
+    "acc19_names_hidden": 48.8,
+    "acc25_names_hidden": 43.3,
+    "B_naive": 7.7,
+    "B_names": 2.2,
+    "B_favourite": 4.7,
+    "B_dixon_coles": 0.7,
+    "B_clean_models": {
+     "Qwen2.5-14B": 5.2,
+     "Qwen3-8B": 1.5
+    },
+    "adjusted_names": 49.5
+   }
+  },
+  "q14i": {
+   "label": "Qwen2.5-14B",
+   "group": "base model knows none of the matches",
+   "known_pct_base_model_probe": 0.0,
+   "exact": {
+    "acc19": 8.5,
+    "acc25": 11.5,
+    "acc19_names_hidden": 11.2,
+    "acc25_names_hidden": 10.8,
+    "routes": {
+     "naive": {
+      "B": -3.0,
+      "adjusted": 11.5,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": -3.3,
+      "B_ci95_club": [
+       -11.5,
+       4.9
+      ],
+      "B_recomputed_from_arms": -3.4,
+      "adjusted": 11.8,
+      "adjusted_ci95_measured_fixed": [
+       3.6,
+       20.0
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "power_floor_points_approx": 11.7,
+      "power_floor_note": "Zhang and Stadie's minimum detectable effect, 2.8 x SE; SE taken from the club-aware interval's width / 3.92 (approximate)"
+     },
+     "odds_poisson": {
+      "B": -4.0,
+      "adjusted": 12.5,
+      "control_k19": 14.0,
+      "control_k25": 13.0
+     },
+     "odds_dixon_coles": {
+      "B": -2.5,
+      "adjusted": 11.0,
+      "control_k19": 13.5,
+      "control_k25": 14.0
+     },
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": -1.5,
+      "adjusted": 10.0,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 1.3,
+        "adjusted": 7.2
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": -4.5,
+        "adjusted": 13.0
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": -4.0,
+        "adjusted": 12.5
+       }
+      },
+      "B_mean": -2.4,
+      "B_range": [
+       -4.5,
+       1.3
+      ],
+      "adjusted_range": [
+       7.2,
+       13.0
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 3.5,
+      "adjusted": 5.0,
+      "control_k19": 6.2,
+      "control_k25": 12.7,
+      "control_own_names_did": -3.7,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       0.2,
+       6.8
+      ]
+     },
+     "league_two_arm": {
+      "B": 1.0,
+      "adjusted_upper_bound": 7.5,
+      "control_k19": 7.8,
+      "control_k25": 11.8,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": -2.0,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "B_ci95_approx_match_level": [
+       -3.0,
+       5.0
+      ]
+     },
+     "passive_identified_set_B": [
+      0.0,
+      8.5
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 50.3,
+    "acc25": 47.8,
+    "acc19_names_hidden": 51.7,
+    "acc25_names_hidden": 46.8,
+    "B_naive": 2.5,
+    "B_names": -2.4,
+    "B_favourite": -0.5,
+    "B_dixon_coles": -4.5,
+    "B_clean_models": {
+     "Qwen2.5-7B": -5.2,
+     "Qwen3-8B": -3.7
+    },
+    "adjusted_names": 52.7
+   },
+   "result_implied": {
+    "acc19": 50.3,
+    "acc25": 47.8,
+    "acc19_names_hidden": 51.7,
+    "acc25_names_hidden": 46.8,
+    "B_naive": 2.5,
+    "B_names": -2.4,
+    "B_favourite": -0.5,
+    "B_dixon_coles": -4.5,
+    "B_clean_models": {
+     "Qwen2.5-7B": -5.2,
+     "Qwen3-8B": -3.7
+    },
+    "adjusted_names": 52.7
+   }
+  },
+  "q3": {
+   "label": "Qwen3-8B",
+   "group": "base model knows none of the matches",
+   "known_pct_base_model_probe": 0.0,
+   "exact": {
+    "acc19": 9.0,
+    "acc25": 7.5,
+    "acc19_names_hidden": 8.8,
+    "acc25_names_hidden": 8.5,
+    "routes": {
+     "naive": {
+      "B": 1.5,
+      "adjusted": 7.5,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": 1.2,
+      "B_ci95_club": [
+       -3.9,
+       6.2
+      ],
+      "B_recomputed_from_arms": 1.2,
+      "adjusted": 7.8,
+      "adjusted_ci95_measured_fixed": [
+       2.8,
+       12.9
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "power_floor_points_approx": 7.2,
+      "power_floor_note": "Zhang and Stadie's minimum detectable effect, 2.8 x SE; SE taken from the club-aware interval's width / 3.92 (approximate)"
+     },
+     "odds_poisson": {
+      "B": 0.5,
+      "adjusted": 8.5,
+      "control_k19": 14.0,
+      "control_k25": 13.0
+     },
+     "odds_dixon_coles": {
+      "B": 2.0,
+      "adjusted": 7.0,
+      "control_k19": 13.5,
+      "control_k25": 14.0
+     },
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 3.0,
+      "adjusted": 6.0,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 5.8,
+        "adjusted": 3.2
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 4.5,
+        "adjusted": 4.5
+       },
+       "o7i": {
+        "control": "OLMo-2-7B",
+        "control_k19": 8.7,
+        "control_k25": 7.7,
+        "B": 0.5,
+        "adjusted": 8.5
+       }
+      },
+      "B_mean": 3.6,
+      "B_range": [
+       0.5,
+       5.8
+      ],
+      "adjusted_range": [
+       3.2,
+       8.5
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": 3.0,
+      "adjusted": 6.0,
+      "control_k19": 6.0,
+      "control_k25": 7.5,
+      "control_own_names_did": 1.0,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)",
+      "B_ci95_approx_match_level": [
+       -0.7,
+       6.7
+      ]
+     },
+     "league_two_arm": {
+      "B": 0.5,
+      "adjusted_upper_bound": 8.5,
+      "control_k19": 8.2,
+      "control_k25": 7.2,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": 0.4,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change",
+      "B_ci95_approx_match_level": [
+       -3.2,
+       4.2
+      ]
+     },
+     "passive_identified_set_B": [
+      0.0,
+      9.0
+     ]
+    }
+   },
+   "result_stated": {
+    "acc19": 46.0,
+    "acc25": 39.8,
+    "acc19_names_hidden": 50.0,
+    "acc25_names_hidden": 43.0,
+    "B_naive": 6.2,
+    "B_names": -0.8,
+    "B_favourite": 3.2,
+    "B_dixon_coles": -0.8,
+    "B_clean_models": {
+     "Qwen2.5-7B": -1.5,
+     "Qwen2.5-14B": 3.7
+    },
+    "adjusted_names": 46.8
+   },
+   "result_implied": {
+    "acc19": 46.0,
+    "acc25": 39.8,
+    "acc19_names_hidden": 50.2,
+    "acc25_names_hidden": 43.0,
+    "B_naive": 6.2,
+    "B_names": -1.0,
+    "B_favourite": 3.2,
+    "B_dixon_coles": -0.8,
+    "B_clean_models": {
+     "Qwen2.5-7B": -1.5,
+     "Qwen2.5-14B": 3.7
+    },
+    "adjusted_names": 47.0
+   }
+  },
+  "o7i": {
+   "label": "OLMo-2-7B",
+   "group": "base model knows none of the matches",
+   "known_pct_base_model_probe": 0.0,
+   "exact": {
+    "acc19": 8.7,
+    "acc25": 7.7,
+    "acc19_names_hidden": 7.0,
+    "acc25_names_hidden": 4.7,
+    "routes": {
+     "naive": {
+      "B": 1.0,
+      "adjusted": 7.7,
+      "reading": "Zhang and Stadie's naive pre/post gap; uninformative alone (their Theorem 2)"
+     },
+     "names": {
+      "B": -1.3,
+      "B_ci95_club": [
+       -10.8,
+       8.1
+      ],
+      "B_recomputed_from_arms": -1.3,
+      "adjusted": 10.0,
+      "adjusted_ci95_measured_fixed": [
+       0.6,
+       19.5
+      ],
+      "reading": "lower bound on B (upper bound on the adjusted score) if recall left after hiding names >= 0 and hiding names costs the same in both seasons; Route 2 with the same weights as control",
+      "power_floor_points_approx": 13.5,
+      "power_floor_note": "Zhang and Stadie's minimum detectable effect, 2.8 x SE; SE taken from the club-aware interval's width / 3.92 (approximate)"
+     },
+     "odds_poisson": {
+      "B": 0.0,
+      "adjusted": 8.7,
+      "control_k19": 14.0,
+      "control_k25": 13.0
+     },
+     "odds_dixon_coles": {
+      "B": 1.5,
+      "adjusted": 7.2,
+      "control_k19": 13.5,
+      "control_k25": 14.0
+     },
+     "odds_reading": "clean by construction but not recency-matched: the odds' exact accuracy hardly moves between seasons, so this route is the naive gap within 1 point",
+     "dixon_coles_results_model": {
+      "B": 2.5,
+      "adjusted": 6.2,
+      "control_k19": 11.5,
+      "control_k25": 13.0,
+      "reading": "clean, not recency-matched; no interval"
+     },
+     "clean_models": {
+      "by_control": {
+       "q7i": {
+        "control": "Qwen2.5-7B",
+        "control_k19": 7.7,
+        "control_k25": 12.0,
+        "B": 5.3,
+        "adjusted": 3.4
+       },
+       "q14i": {
+        "control": "Qwen2.5-14B",
+        "control_k19": 8.5,
+        "control_k25": 11.5,
+        "B": 4.0,
+        "adjusted": 4.7
+       },
+       "q3": {
+        "control": "Qwen3-8B",
+        "control_k19": 9.0,
+        "control_k25": 7.5,
+        "B": -0.5,
+        "adjusted": 9.2
+       }
+      },
+      "B_mean": 2.9,
+      "B_range": [
+       -0.5,
+       5.3
+      ],
+      "adjusted_range": [
+       3.4,
+       9.2
+      ],
+      "reading": "literal Route 2 (separate clean model, same recipe and matches); parallel change across families untested; the spread across controls is Zhang and Stadie's systematic band"
+     },
+     "fake_arm": {
+      "B": -0.7,
+      "adjusted": 9.4,
+      "control_k19": 7.0,
+      "control_k25": 5.3,
+      "control_own_names_did": -1.3,
+      "reading": "same pretraining memory; fake targets also lower honest skill; not signed (a check only)"
+     },
+     "league_two_arm": {
+      "B": 1.7,
+      "adjusted_upper_bound": 7.0,
+      "control_k19": 8.5,
+      "control_k25": 9.2,
+      "control": "League Two 2016-18 pool",
+      "control_own_names_did_recomputed": -3.9,
+      "reading": "the control recalls, so B_hat = B_target - B_control: a lower bound on B under parallel change"
+     },
+     "passive_identified_set_B": [
+      0.0,
+      8.7
+     ]
+    }
+   }
+  }
+ },
+ "checks": {
+  "placebo_season_registered_rv27": {
+   "what": "names gain with Premier League 2024-25 in place of 2019-20 (both after the cutoffs): Zhang and Stadie's placebo boundary; should be near zero if hiding names costs the same in each season",
+   "by_model": {
+    "Llama-3.1-8B": {
+     "names_gain_2024_25_vs_2025_26": -2.8,
+     "ci95_club": [
+      -7.6,
+      2.0
+     ],
+     "ci90": [
+      -6.8,
+      1.2
+     ]
+    },
+    "Llama-3-8B": {
+     "names_gain_2024_25_vs_2025_26": 1.5,
+     "ci95_club": [
+      -3.5,
+      6.5
+     ],
+     "ci90": [
+      -2.7,
+      5.7
+     ]
+    },
+    "Gemma-2-9B": {
+     "names_gain_2024_25_vs_2025_26": -5.8,
+     "ci95_club": [
+      -11.7,
+      0.1
+     ],
+     "ci90": [
+      -10.7,
+      -0.9
+     ]
+    },
+    "Mistral-7B": {
+     "names_gain_2024_25_vs_2025_26": -1.1,
+     "ci95_club": [
+      -5.1,
+      2.9
+     ],
+     "ci90": [
+      -4.4,
+      2.2
+     ]
+    },
+    "Llama-3.1-70B": {
+     "names_gain_2024_25_vs_2025_26": -0.8,
+     "ci95_club": [
+      -7.2,
+      5.6
+     ],
+     "ci90": [
+      -6.1,
+      4.5
+     ]
+    }
+   },
+   "pooled": -1.8,
+   "pooled_ci95": [
+    -4.8,
+    1.2
+   ],
+   "pooled_ci90": [
+    -4.3,
+    0.7
+   ],
+   "largest_shift_points": 5.8
+  },
+  "equal_cost_checks_post_hoc_tab_eqchecks": {
+   "by_model": {
+    "Llama-3.1-8B": {
+     "int": "no",
+     "one": "yes",
+     "two": "no",
+     "pl": "no",
+     "all": "no"
+    },
+    "Llama-3-8B": {
+     "int": "yes",
+     "one": "yes",
+     "two": "yes",
+     "pl": "yes",
+     "all": "yes"
+    },
+    "Gemma-2-9B": {
+     "int": "no",
+     "one": "yes",
+     "two": "no",
+     "pl": "no",
+     "all": "no"
+    },
+    "Gemma-3-12B": {
+     "int": "yes",
+     "one": "no",
+     "two": "yes",
+     "pl": "--",
+     "all": "no"
+    },
+    "Mistral-7B": {
+     "int": "no",
+     "one": "no",
+     "two": "no",
+     "pl": "no",
+     "all": "no"
+    },
+    "Llama-3.1-70B": {
+     "int": "yes",
+     "one": "--",
+     "two": "--",
+     "pl": "yes",
+     "all": "yes"
+    }
+   },
+   "every_check_holds_in": "Llama-3-8B and Llama-3.1-70B"
+  },
+  "planted_memory_validation": {
+   "what": "Qwen2.5-7B taught the scores of 100 of the 200 test matches, then fine-tuned (rv14p, 3 seeds): Zhang and Stadie's planted-leakage twins, at one dose",
+   "accuracy_pct": {
+    "acc.never.pl.shown": 10.0,
+    "acc.planted.pl.shown": 17.0,
+    "acc.never.pl.hidden": 9.0,
+    "acc.planted.pl.hidden": 13.7,
+    "acc.never.un.shown": 5.3,
+    "acc.planted.un.shown": 9.3,
+    "acc.never.un.hidden": 5.3,
+    "acc.planted.un.hidden": 6.3,
+    "acc.never.k25": 12.0,
+    "acc.planted.k25": 8.0
+   },
+   "twin_contrast_points": {
+    "planted_shown": 7.0,
+    "unplanted_2019_20_shown": 4.0,
+    "season_2025_26_shown": -4.0,
+    "planted_hidden": 4.7,
+    "unplanted_2019_20_hidden": 1.0,
+    "memorization_term_dose_zero_differenced": 3.0
+   },
+   "names_gain_on_planted": 4.2,
+   "names_gain_on_planted_ci95": [
+    -4.1,
+    12.5
+   ],
+   "preset_threshold": "at least +10 with an interval above zero (failed)",
+   "third_registered_repeat_rv31_planted_half": 12.3,
+   "third_registered_repeat_rv31_planted_half_ci95": [
+    -0.3,
+    25.0
+   ],
+   "paper_conclusion_macro_rv31_concl": "The names gain has not been validated against planted memory."
+  },
+  "null_on_clean_models": {
+   "Qwen2.5-7B": {
+    "names_gain": -2.5,
+    "ci95_club": [
+     -10.6,
+     5.6
+    ],
+    "power_floor_approx": 11.6
+   },
+   "Qwen2.5-14B": {
+    "names_gain": -3.3,
+    "ci95_club": [
+     -11.5,
+     4.9
+    ],
+    "power_floor_approx": 11.7
+   },
+   "Qwen3-8B": {
+    "names_gain": 1.2,
+    "ci95_club": [
+     -3.9,
+     6.2
+    ],
+    "power_floor_approx": 7.2
+   },
+   "OLMo-2-7B": {
+    "names_gain": -1.3,
+    "ci95_club": [
+     -10.8,
+     8.1
+    ],
+    "power_floor_approx": 13.5
+   }
+  },
+  "club_vs_match_interval_width_ratio_rv14_widths": {
+   "median": 1.13,
+   "max": 1.92,
+   "n_tests": 278
+  },
+  "route_error_on_clean_models_exact": {
+   "naive": {
+    "by_model": {
+     "Qwen2.5-7B": -4.3,
+     "Qwen2.5-14B": -3.0,
+     "Qwen3-8B": 1.5,
+     "OLMo-2-7B": 1.0
+    },
+    "min": -4.3,
+    "max": 1.5
+   },
+   "names": {
+    "by_model": {
+     "Qwen2.5-7B": -2.5,
+     "Qwen2.5-14B": -3.3,
+     "Qwen3-8B": 1.2,
+     "OLMo-2-7B": -1.3
+    },
+    "min": -3.3,
+    "max": 1.2
+   },
+   "odds_poisson": {
+    "by_model": {
+     "Qwen2.5-7B": -5.3,
+     "Qwen2.5-14B": -4.0,
+     "Qwen3-8B": 0.5,
+     "OLMo-2-7B": 0.0
+    },
+    "min": -5.3,
+    "max": 0.5
+   },
+   "odds_dixon_coles": {
+    "by_model": {
+     "Qwen2.5-7B": -3.8,
+     "Qwen2.5-14B": -2.5,
+     "Qwen3-8B": 2.0,
+     "OLMo-2-7B": 1.5
+    },
+    "min": -3.8,
+    "max": 2.0
+   },
+   "dixon_coles_results_model": {
+    "by_model": {
+     "Qwen2.5-7B": -2.8,
+     "Qwen2.5-14B": -1.5,
+     "Qwen3-8B": 3.0,
+     "OLMo-2-7B": 2.5
+    },
+    "min": -2.8,
+    "max": 3.0
+   },
+   "fake_arm": {
+    "by_model": {
+     "Qwen2.5-7B": -0.8,
+     "Qwen2.5-14B": 3.5,
+     "Qwen3-8B": 3.0,
+     "OLMo-2-7B": -0.7
+    },
+    "min": -0.8,
+    "max": 3.5
+   },
+   "league_two_arm": {
+    "by_model": {
+     "Qwen2.5-7B": -1.8,
+     "Qwen2.5-14B": 1.0,
+     "Qwen3-8B": 0.5,
+     "OLMo-2-7B": 1.7
+    },
+    "min": -1.8,
+    "max": 1.7
+   },
+   "clean_models_leave_one_out": {
+    "min": -5.8,
+    "max": 5.8
+   }
+  },
+  "result_line_B_range_over_routes_point_estimates": {
+   "result_stated.knowing_7_12B": [
+    -1.3,
+    6.4
+   ],
+   "result_stated.llama_3_1_70B": [
+    -2.9,
+    2.3
+   ],
+   "result_stated.clean": [
+    -5.2,
+    5.2
+   ],
+   "result_implied.knowing_7_12B": [
+    -1.2,
+    8.4
+   ],
+   "result_implied.llama_3_1_70B": [
+    36.2,
+    41.4
+   ],
+   "result_implied.clean": [
+    -5.2,
+    5.2
+   ]
+  }
+ },
+ "per_match_data_needed": [
+  "Per match and seed, exact-score hit (0/1) and stated result for the real, fake and League Two (70B: 2024-25 pool) Premier League runs of each knowing model, names shown and hidden, on the 200 matches of 2019-20 and of 2025-26 (one-start answers: Drive, rv18-rv24 re-decodes and rv26 on; the laptop copies under rerun/ are the old two-start answers and must not be used).",
+  "The same for the real Premier League run of Qwen2.5-7B, Qwen2.5-14B, Qwen3-8B and OLMo-2-7B.",
+  "Per match, home and away club (for club clustering, including clubs present in both seasons) and the odds' and Dixon-Coles' picks (both on the laptop: football_data_couk CSVs, dc_baseline_dec7.py).",
+  "With these: club-clustered, seed-aware intervals for every route, the covariance between seasons (shared clubs, shared seeds), and an interval for the adjusted score itself rather than for B alone."
+ ]
+}

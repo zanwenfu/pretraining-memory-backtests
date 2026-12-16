@@ -1,0 +1,12 @@
+{
+ "what": "the stored decode's printed values (repetition penalty 1.1), frozen from paper_v2/macros.tex before rv34's 5-shot swap, for sentences that must keep both sides of a comparison on one decode (rv34 draft 1b)",
+ "source_md5": "5cf136ef34d8279a90cda3be7396b32e",
+ "values": {
+  "h1.l31i.k19.icl": "17.0",
+  "h2.l31i.k19.icl": "18.5",
+  "r13.icl.club": "$p=0.71$",
+  "r19.icl.l31i": "+8.5",
+  "rv11.fav.l70i.icl.su": "+8.5",
+  "rv11.fav.l70i.icl.su.ci": "[+2.5, +14.5]"
+ }
+}

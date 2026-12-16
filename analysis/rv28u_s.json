@@ -1,0 +1,89 @@
+{
+ "definitions": "Round rv28: the unlock in three models outside the main design (owner's yes Nov 12, 2026, after blind reviews 20 and 21;\npredictions, reading rules and this code registered in notes/predictions_rv28_family_unlock.md before any job on the test).\nCPU only, from saved answers.\n\n    python analysis/rv28u_s.py --repo <football-llm-scaling checkout>                 the registered analysis (writes rv28u_s.json)\n    python analysis/rv28u_s.py --repo <checkout> --known-answer                       the same code on four models of Table 2 (writes nothing)\n\nThe unlock (Eq. 1) of the real Premier League arm, exact-score accuracy:\n    (shown - hidden on Premier League 2019-20) - (shown - hidden on 2025-26),\nin the three models of round rv22 (Appendix family): Mistral-Nemo-12B and Mistral-Small-24B, whose base models know 40.1% and\n20.3% of the Premier League pool, and Llama-2-7B, whose base model knows none of it. Their adapters (runs_rv22/<tag>/known_real_s42-44)\nand names-shown answers (rerun/rv22/results/<tag>/one_start/known_real_s<seed>__test_known{19,25}.json) exist; round rv28 adds the\nnames-hidden answers of the same adapters on the paper's names-hidden tests (rerun/rv28/results/<tag>/known_real_s<seed>__\ntest_known{19,25}_mask.json, prompts rerun/r7f2/prompts/test_known{19,25}_mask.jsonl), with the same answer code, card type (A5000)\nand settings as their names-shown answers. Every interval is the paper's club-aware t interval (r18_s.spec and r18_s.t_based).\n  per model   the unlock, its 95% and 90% intervals, Holm's correction over the three (r13_s.holm), and its share of 2019-20 accuracy.\n--known-answer runs the same term construction and interval on the files of Table 2 for Llama-3.1-8B, Mistral-7B, Qwen2.5-7B and\nOLMo-2-7B (rv11_s.pl_runs); each value and interval must equal rv11_s.json's plu10.\n",
+ "models": {
+  "l2": {
+   "accuracy19": 9.5,
+   "ci90": [
+    -11.342698011760966,
+    5.00936467842763
+   ],
+   "ci95": [
+    -13.299674426865296,
+    6.966341093531961
+   ],
+   "df": 8.108092690310347,
+   "includes_zero_95": true,
+   "n": {
+    "test_known19": 200,
+    "test_known25": 200
+   },
+   "name": "Llama-2-7B",
+   "p": 0.49235104602923047,
+   "p_holm": 0.49235104602923047,
+   "point": -3.166666666666668,
+   "share_of_accuracy": -33.33333333333335,
+   "significant": false,
+   "within_5_90": false
+  },
+  "mn": {
+   "accuracy19": 43.333333333333336,
+   "ci90": [
+    23.52323375924272,
+    40.14343290742395
+   ],
+   "ci95": [
+    21.78426758359748,
+    41.88239908306919
+   ],
+   "df": 20.20617528656327,
+   "includes_zero_95": false,
+   "n": {
+    "test_known19": 200,
+    "test_known25": 200
+   },
+   "name": "Mistral-Nemo-12B",
+   "p": 1.8709983058775287e-06,
+   "p_holm": 5.612994917632587e-06,
+   "point": 31.833333333333336,
+   "share_of_accuracy": 73.46153846153847,
+   "significant": true,
+   "within_5_90": false
+  },
+  "ms": {
+   "accuracy19": 31.666666666666664,
+   "ci90": [
+    14.324051234636986,
+    36.342615432029675
+   ],
+   "ci95": [
+    12.02545052859959,
+    38.64121613806707
+   ],
+   "df": 20.73141060327727,
+   "includes_zero_95": false,
+   "n": {
+    "test_known19": 200,
+    "test_known25": 200
+   },
+   "name": "Mistral-Small-24B",
+   "p": 0.0007261497600714776,
+   "p_holm": 0.0014522995201429552,
+   "point": 25.33333333333333,
+   "share_of_accuracy": 80.0,
+   "significant": true,
+   "within_5_90": false
+  }
+ },
+ "p1": {
+  "holds": true
+ },
+ "p2": {
+  "holds": true
+ },
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "status": "registered: notes/predictions_rv28_family_unlock.md, before any job on the test"
+}

@@ -1,0 +1,12 @@
+q14i	qlora	runs_r8h1/q14i/known_real_s42	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q14i/known_real_s42__test_known20_mask.json	rv43:plan_original_pro_b2a:q14i:s42:test_known20_mask	-
+q14i	qlora	runs_r8h1/q14i/known_real_s43	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q14i/known_real_s43__test_known20_mask.json	rv43:plan_original_pro_b2a:q14i:s43:test_known20_mask	-
+q14i	qlora	runs_r8h1/q14i/known_real_s44	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q14i/known_real_s44__test_known20_mask.json	rv43:plan_original_pro_b2a:q14i:s44:test_known20_mask	-
+q3	qlora	runs_r8h1/q3/known_real_s42	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q3/known_real_s42__test_known20_mask.json	rv43:plan_original_pro_b2a:q3:s42:test_known20_mask	-
+q3	qlora	runs_r8h1/q3/known_real_s43	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q3/known_real_s43__test_known20_mask.json	rv43:plan_original_pro_b2a:q3:s43:test_known20_mask	-
+q3	qlora	runs_r8h1/q3/known_real_s44	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q3/known_real_s44__test_known20_mask.json	rv43:plan_original_pro_b2a:q3:s44:test_known20_mask	-
+o7i	qlora	runs_r22/o7i/known_real_s42	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/o7i/known_real_s42__test_known20_mask.json	rv43:plan_original_pro_b2a:o7i:s42:test_known20_mask	-
+o7i	qlora	runs_r22/o7i/known_real_s43	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/o7i/known_real_s43__test_known20_mask.json	rv43:plan_original_pro_b2a:o7i:s43:test_known20_mask	-
+o7i	qlora	runs_r22/o7i/known_real_s44	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/o7i/known_real_s44__test_known20_mask.json	rv43:plan_original_pro_b2a:o7i:s44:test_known20_mask	-
+q7i	qlora	runs_r8h1/q7i/known_real_s42	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q7i/known_real_s42__test_known20_mask.json	rv43:plan_original_pro_b2a:q7i:s42:test_known20_mask	-
+q7i	qlora	runs_r8h1/q7i/known_real_s43	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q7i/known_real_s43__test_known20_mask.json	rv43:plan_original_pro_b2a:q7i:s43:test_known20_mask	-
+q7i	qlora	runs_r8h1/q7i/known_real_s44	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/q7i/known_real_s44__test_known20_mask.json	rv43:plan_original_pro_b2a:q7i:s44:test_known20_mask	-

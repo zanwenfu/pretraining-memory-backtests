@@ -1,0 +1,821 @@
+{
+ "big": {
+  "g3i": {
+   "big_after_real": {
+    "named_19": 18.333333333333332,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "share": 52.72727272727273,
+    "unlock": {
+     "ci90": [
+      3.2512077886040753,
+      16.08212554472926
+     ],
+     "ci95": [
+      1.908874112165211,
+      17.42445922116812
+     ],
+     "df": 20.23343641507498,
+     "p": 0.017126617815620106,
+     "point": 9.666666666666666,
+     "se_club": 3.6502038715794445,
+     "se_seed": 0.7264831572567797
+    }
+   },
+   "big_known_real": {
+    "named_19": 29.833333333333336,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "share": 71.50837988826814,
+    "unlock": {
+     "ci90": [
+      12.878027706102213,
+      29.78863896056445
+     ],
+     "ci95": [
+      11.113526877257073,
+      31.55313978940959
+     ],
+     "df": 20.848619944971322,
+     "p": 0.00029025603292992357,
+     "point": 21.333333333333332,
+     "se_club": 4.73649264467912,
+     "se_seed": 1.3017082793177768
+    }
+   },
+   "known_minus_after": {
+    "ci90": [
+     3.8795370752631078,
+     19.45379625807022
+    ],
+    "ci95": [
+     2.261389729351318,
+     21.071943603982014
+    ],
+    "df": 21.932392317052436,
+    "p": 0.017376727022556392,
+    "point": 11.666666666666666,
+    "se_club": 4.282265768453596,
+    "se_seed": 1.4907119849998605
+   },
+   "main_design_unlock": {
+    "ci90": [
+     13.507112375359611,
+     24.49288762464039
+    ],
+    "ci95": [
+     12.368514561593146,
+     25.631485438406855
+    ],
+    "df": 22.61265864616797,
+    "p": 5.106328310874958e-06,
+    "point": 19.0,
+    "se_club": 2.9970001752170883,
+    "se_seed": 1.1291589790636216
+   }
+  },
+  "l31i": {
+   "big_after_real": {
+    "named_19": 18.333333333333332,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "share": 68.18181818181816,
+    "unlock": {
+     "ci90": [
+      3.66316663127946,
+      21.336833368720534
+     ],
+     "ci95": [
+      1.8197112669820616,
+      23.180288733017935
+     ],
+     "df": 20.93606794147648,
+     "p": 0.02395583043637121,
+     "point": 12.499999999999996,
+     "se_club": 4.927712688375945,
+     "se_seed": 1.443375672974063
+    }
+   },
+   "big_known_real": {
+    "named_19": 28.166666666666668,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "share": 51.47928994082841,
+    "unlock": {
+     "ci90": [
+      4.086337738236468,
+      24.913662261763537
+     ],
+     "ci95": [
+      1.914416739842817,
+      27.085583260157186
+     ],
+     "df": 20.98971982915583,
+     "p": 0.025972460023415626,
+     "point": 14.500000000000002,
+     "se_club": 5.776947660227314,
+     "se_seed": 1.8027756377319941
+    }
+   },
+   "known_minus_after": {
+    "ci90": [
+     -5.03374567572938,
+     9.033745675729389
+    ],
+    "ci95": [
+     -6.5104442183028,
+     10.51044421830281
+    ],
+    "df": 19.49115088594202,
+    "p": 0.6288853521437725,
+    "point": 2.0000000000000044,
+    "se_club": 3.3550382124552884,
+    "se_seed": 2.3094010767585016
+   },
+   "main_design_unlock": {
+    "ci90": [
+     9.804186613102418,
+     28.995813386897584
+    ],
+    "ci95": [
+     7.785207995223475,
+     31.014792004776524
+    ],
+    "df": 19.043132820504088,
+    "p": 0.0024139340139351126,
+    "point": 19.400000000000002,
+    "se_club": 5.5469841497785755,
+    "se_seed": 0.1870828693386979
+   }
+  },
+  "mi": {
+   "big_after_real": {
+    "named_19": 15.5,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "share": 47.31182795698924,
+    "unlock": {
+     "ci90": [
+      0.4214828474347912,
+      14.24518381923187
+     ],
+     "ci95": [
+      -1.0224379927990592,
+      15.689104659465725
+     ],
+     "df": 20.597851388387273,
+     "p": 0.08217771666749529,
+     "point": 7.333333333333332,
+     "se_club": 3.7297545111508743,
+     "se_seed": 1.4813657362192647
+    }
+   },
+   "big_known_real": {
+    "named_19": 24.666666666666668,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "share": 62.16216216216217,
+    "unlock": {
+     "ci90": [
+      5.1458760573893,
+      25.520790609277373
+     ],
+     "ci95": [
+      3.0189810798503274,
+      27.64768558681634
+     ],
+     "df": 20.744773989338146,
+     "p": 0.01713564922672746,
+     "point": 15.333333333333336,
+     "se_club": 5.728589939073879,
+     "se_seed": 1.4813657362192647
+    }
+   },
+   "known_minus_after": {
+    "ci90": [
+     -2.2598032969706345,
+     18.259803296970638
+    ],
+    "ci95": [
+     -4.386707328692155,
+     20.38670732869216
+    ],
+    "df": 22.586993030312662,
+    "p": 0.19440388411824763,
+    "point": 8.000000000000004,
+    "se_club": 5.602887074290491,
+    "se_seed": 2.094967514996089
+   },
+   "main_design_unlock": {
+    "ci90": [
+     6.604669758205774,
+     23.595330241794223
+    ],
+    "ci95": [
+     4.82972583073967,
+     25.37027416926032
+    ],
+    "df": 20.5678734361867,
+    "p": 0.006023049257651274,
+    "point": 15.099999999999996,
+    "se_club": 4.823578110642937,
+    "se_seed": 1.0295630140986989
+   }
+  }
+ },
+ "definitions": "Blind review 15 (Nov 3, 2026; post hoc): the share's sensitivity to equal cost, the 2,000-match pools' unlock, and Q3\n(why Gemma-3-12B's fine-tuned arm is exact less often than its base model asked directly). CPU only, saved outputs.\n\n    python analysis/rv15_s.py --repo <football-llm-scaling checkout>\n\n  sensitivity  The unlock (Eq. 1) assumes hiding names costs the same before and after the cutoff. If it costs d points\n               more after the cutoff than before, the memory part is unlock + d (d < 0: it costs more before, and the\n               unlock overstates memory). Share(d) = (unlock + d) / named 2019-20 accuracy, with the Fieller 95% interval\n               of rv13_s.shares (club-aware variance; d is a constant). d = 0 reproduces rv13_s.shares exactly.\n               zero_at: the d at which the unlock's club-aware 95% interval reaches zero; half_at: the d at which the\n               share's point falls to 50%.\n  big          The unlock (Eq. 1, club-aware) of the arms trained on the 2,000-match pools of round 13 (Premier League\n               2012-18, known; English tiers 1-4 2024-25, after every cutoff), their names-hidden tests, and the\n               difference known minus after.\n  q3           Per match on the 2019-20 Premier League test: the base model's direct question (greedy answer, P(true) on\n               the 0-0 to 5-5 grid) against the fine-tuned real and fake arms (all seeds of Table 2's arm): exact on the\n               matches the base model answers exactly (\"retained\") and on the others; on the base-exact matches, how\n               often the result line is right and how often the score is exact when it is; how often the arm writes\n               the base model's greedy score; how concentrated the arm's scores are. The 70B's instruction-tuned model\n               was also asked directly (round 8 H3), so its two direct questions are compared.\nWrites analysis/rv15_s.json.\n",
+ "q3": {
+  "g2i": {
+   "base_greedy_exact": 34.5,
+   "base_mean_p": 0.30598652164885803,
+   "base_share_p50": 23.5,
+   "fake": {
+    "distinct_scores_per_seed": 14.0,
+    "exact_all": 9.8,
+    "exact_given_result_right_on_base_exact": 25.416666666666664,
+    "exact_on_base_exact": 17.681159420289855,
+    "exact_on_base_miss": 5.648854961832061,
+    "lines_disagree_on_base_exact": 0.0,
+    "modal_score": "2-1",
+    "modal_share": 47.2,
+    "n_base_exact": 69,
+    "result_line_right_on_base_exact": 69.56521739130434,
+    "seeds": 5,
+    "writes_base_greedy_all": 9.5,
+    "writes_base_greedy_on_base_miss": 5.190839694656488
+   },
+   "real": {
+    "distinct_scores_per_seed": 21.0,
+    "exact_all": 32.1,
+    "exact_given_result_right_on_base_exact": 68.90756302521008,
+    "exact_on_base_exact": 48.69565217391305,
+    "exact_on_base_miss": 23.358778625954198,
+    "exact_on_p50": 56.17021276595745,
+    "exact_on_p50_miss": 24.705882352941178,
+    "lines_disagree_on_base_exact": 1.4492753623188406,
+    "modal_score": "1-0",
+    "modal_share": 20.3,
+    "n_base_exact": 69,
+    "result_line_right_on_base_exact": 68.98550724637681,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "writes_base_greedy_all": 27.900000000000002,
+    "writes_base_greedy_on_base_miss": 16.946564885496183
+   }
+  },
+  "g3i": {
+   "base_greedy_exact": 56.99999999999999,
+   "base_mean_p": 0.43466041769000824,
+   "base_share_p50": 43.5,
+   "fake": {
+    "distinct_scores_per_seed": 13.0,
+    "exact_all": 7.1,
+    "exact_given_result_right_on_base_exact": 15.178571428571427,
+    "exact_on_base_exact": 8.947368421052632,
+    "exact_on_base_miss": 4.651162790697675,
+    "lines_disagree_on_base_exact": 0.17543859649122806,
+    "modal_score": "2-1",
+    "modal_share": 27.9,
+    "n_base_exact": 114,
+    "result_line_right_on_base_exact": 58.94736842105262,
+    "seeds": 5,
+    "writes_base_greedy_all": 8.3,
+    "writes_base_greedy_on_base_miss": 7.441860465116279
+   },
+   "real": {
+    "distinct_scores_per_seed": 18.8,
+    "exact_all": 25.4,
+    "exact_given_result_right_on_base_exact": 54.761904761904766,
+    "exact_on_base_exact": 34.385964912280706,
+    "exact_on_base_miss": 13.488372093023257,
+    "exact_on_p50": 36.55172413793103,
+    "exact_on_p50_miss": 16.8141592920354,
+    "lines_disagree_on_base_exact": 5.614035087719298,
+    "modal_score": "2-0",
+    "modal_share": 22.4,
+    "n_base_exact": 114,
+    "result_line_right_on_base_exact": 58.94736842105262,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "writes_base_greedy_all": 24.7,
+    "writes_base_greedy_on_base_miss": 11.86046511627907
+   }
+  },
+  "l31i": {
+   "base_greedy_exact": 34.0,
+   "base_mean_p": 0.29504101154756973,
+   "base_share_p50": 21.5,
+   "fake": {
+    "distinct_scores_per_seed": 12.8,
+    "exact_all": 8.0,
+    "exact_given_result_right_on_base_exact": 17.050691244239633,
+    "exact_on_base_exact": 10.882352941176471,
+    "exact_on_base_miss": 6.515151515151516,
+    "lines_disagree_on_base_exact": 0.0,
+    "modal_score": "2-1",
+    "modal_share": 42.1,
+    "n_base_exact": 68,
+    "result_line_right_on_base_exact": 63.8235294117647,
+    "seeds": 5,
+    "writes_base_greedy_all": 7.3,
+    "writes_base_greedy_on_base_miss": 5.454545454545454
+   },
+   "real": {
+    "distinct_scores_per_seed": 25.6,
+    "exact_all": 32.2,
+    "exact_given_result_right_on_base_exact": 67.5925925925926,
+    "exact_on_base_exact": 46.76470588235294,
+    "exact_on_base_miss": 24.6969696969697,
+    "exact_on_p50": 55.81395348837209,
+    "exact_on_p50_miss": 25.73248407643312,
+    "lines_disagree_on_base_exact": 8.823529411764707,
+    "modal_score": "1-0",
+    "modal_share": 22.5,
+    "n_base_exact": 68,
+    "result_line_right_on_base_exact": 63.52941176470588,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "writes_base_greedy_all": 25.1,
+    "writes_base_greedy_on_base_miss": 13.939393939393941
+   }
+  },
+  "l3i": {
+   "base_greedy_exact": 34.0,
+   "base_mean_p": 0.3416936560249757,
+   "base_share_p50": 30.0,
+   "fake": {
+    "distinct_scores_per_seed": 14.8,
+    "exact_all": 5.5,
+    "exact_given_result_right_on_base_exact": 4.508196721311475,
+    "exact_on_base_exact": 3.5294117647058822,
+    "exact_on_base_miss": 6.515151515151516,
+    "lines_disagree_on_base_exact": 0.8823529411764706,
+    "modal_score": "2-1",
+    "modal_share": 24.8,
+    "n_base_exact": 68,
+    "result_line_right_on_base_exact": 71.76470588235294,
+    "seeds": 5,
+    "writes_base_greedy_all": 4.5,
+    "writes_base_greedy_on_base_miss": 5.0
+   },
+   "real": {
+    "distinct_scores_per_seed": 26.4,
+    "exact_all": 38.4,
+    "exact_given_result_right_on_base_exact": 64.63414634146342,
+    "exact_on_base_exact": 53.529411764705884,
+    "exact_on_base_miss": 30.606060606060602,
+    "exact_on_p50": 52.666666666666664,
+    "exact_on_p50_miss": 32.285714285714285,
+    "lines_disagree_on_base_exact": 12.647058823529411,
+    "modal_score": "2-0",
+    "modal_share": 20.0,
+    "n_base_exact": 68,
+    "result_line_right_on_base_exact": 72.35294117647058,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "writes_base_greedy_all": 25.8,
+    "writes_base_greedy_on_base_miss": 11.515151515151516
+   }
+  },
+  "l70i": {
+   "base_greedy_exact": 98.5,
+   "base_mean_p": 0.9649860679540219,
+   "base_share_p50": 98.0,
+   "fake": {
+    "distinct_scores_per_seed": 14.6,
+    "exact_all": 5.5,
+    "exact_given_result_right_on_base_exact": 10.784313725490197,
+    "exact_on_base_exact": 5.583756345177665,
+    "exact_on_base_miss": 0.0,
+    "lines_disagree_on_base_exact": 1.7258883248730965,
+    "modal_score": "3-1",
+    "modal_share": 24.9,
+    "n_base_exact": 197,
+    "result_line_right_on_base_exact": 51.776649746192895,
+    "seeds": 5,
+    "writes_base_greedy_all": 5.800000000000001,
+    "writes_base_greedy_on_base_miss": 20.0
+   },
+   "instruct_greedy_exact": 92.0,
+   "instruct_share_p50": 90.5,
+   "real": {
+    "distinct_scores_per_seed": 27.0,
+    "exact_all": 90.7,
+    "exact_given_result_right_on_base_exact": 99.03846153846155,
+    "exact_on_base_exact": 90.86294416243655,
+    "exact_on_base_miss": 80.0,
+    "exact_on_p50": 90.51020408163265,
+    "exact_on_p50_miss": 100.0,
+    "lines_disagree_on_base_exact": 38.578680203045685,
+    "modal_score": "1-0",
+    "modal_share": 11.0,
+    "n_base_exact": 197,
+    "result_line_right_on_base_exact": 52.79187817258884,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "writes_base_greedy_all": 89.60000000000001,
+    "writes_base_greedy_on_base_miss": 6.666666666666667
+   }
+  }
+ },
+ "sensitivity": {
+  "g2i": {
+   "by_d": {
+    "-3": {
+     "fieller95": [
+      37.50000000000008,
+      76.5000000000001
+     ],
+     "open": false,
+     "share": 58.56697819314643
+    },
+    "-6": {
+     "fieller95": [
+      25.25000000000006,
+      67.2500000000001
+     ],
+     "open": false,
+     "share": 49.22118380062306
+    },
+    "0": {
+     "fieller95": [
+      49.000000000000085,
+      85.75000000000013
+     ],
+     "open": false,
+     "share": 67.9127725856698
+    },
+    "3": {
+     "fieller95": [
+      59.0000000000001,
+      95.50000000000014
+     ],
+     "open": false,
+     "share": 77.25856697819316
+    },
+    "6": {
+     "fieller95": [
+      68.5000000000001,
+      105.25000000000013
+     ],
+     "open": false,
+     "share": 86.60436137071652
+    }
+   },
+   "half_at": -5.7500000000000036,
+   "named_19": 32.1,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "unlock": 21.800000000000004,
+   "unlock_ci95": [
+    11.861202650560628,
+    31.738797349439373
+   ],
+   "zero_at": -11.861202650560628
+  },
+  "g3i": {
+   "by_d": {
+    "-3": {
+     "fieller95": [
+      43.750000000000085,
+      79.50000000000013
+     ],
+     "open": false,
+     "share": 62.99212598425197
+    },
+    "-6": {
+     "fieller95": [
+      30.00000000000007,
+      68.2500000000001
+     ],
+     "open": false,
+     "share": 51.181102362204726
+    },
+    "0": {
+     "fieller95": [
+      57.00000000000009,
+      91.00000000000013
+     ],
+     "open": false,
+     "share": 74.80314960629921
+    },
+    "3": {
+     "fieller95": [
+      69.75000000000011,
+      103.25000000000013
+     ],
+     "open": false,
+     "share": 86.61417322834646
+    },
+    "6": {
+     "fieller95": [
+      82.00000000000011,
+      115.75000000000016
+     ],
+     "open": false,
+     "share": 98.4251968503937
+    }
+   },
+   "half_at": -6.300000000000001,
+   "named_19": 25.4,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "unlock": 19.0,
+   "unlock_ci95": [
+    12.368514561593146,
+    25.631485438406855
+   ],
+   "zero_at": -12.368514561593146
+  },
+  "l31i": {
+   "by_d": {
+    "-3": {
+     "fieller95": [
+      21.250000000000057,
+      68.75000000000011
+     ],
+     "open": false,
+     "share": 50.93167701863354
+    },
+    "-6": {
+     "fieller95": [
+      8.000000000000052,
+      61.0000000000001
+     ],
+     "open": false,
+     "share": 41.61490683229814
+    },
+    "0": {
+     "fieller95": [
+      34.25000000000007,
+      76.75000000000011
+     ],
+     "open": false,
+     "share": 60.24844720496895
+    },
+    "3": {
+     "fieller95": [
+      46.75000000000009,
+      85.00000000000011
+     ],
+     "open": false,
+     "share": 69.56521739130436
+    },
+    "6": {
+     "fieller95": [
+      59.0000000000001,
+      93.75000000000013
+     ],
+     "open": false,
+     "share": 78.88198757763975
+    }
+   },
+   "half_at": -3.3000000000000007,
+   "named_19": 32.2,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "unlock": 19.400000000000002,
+   "unlock_ci95": [
+    7.785207995223475,
+    31.014792004776524
+   ],
+   "zero_at": -7.785207995223475
+  },
+  "l3i": {
+   "by_d": {
+    "-3": {
+     "fieller95": [
+      63.75000000000011,
+      90.00000000000013
+     ],
+     "open": false,
+     "share": 77.60416666666667
+    },
+    "-6": {
+     "fieller95": [
+      54.250000000000085,
+      82.25000000000011
+     ],
+     "open": false,
+     "share": 69.79166666666667
+    },
+    "0": {
+     "fieller95": [
+      72.75000000000011,
+      98.00000000000013
+     ],
+     "open": false,
+     "share": 85.41666666666667
+    },
+    "3": {
+     "fieller95": [
+      80.75000000000013,
+      106.25000000000013
+     ],
+     "open": false,
+     "share": 93.22916666666666
+    },
+    "6": {
+     "fieller95": [
+      88.50000000000011,
+      114.50000000000014
+     ],
+     "open": false,
+     "share": 101.04166666666667
+    }
+   },
+   "half_at": -13.600000000000005,
+   "named_19": 38.4,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "unlock": 32.800000000000004,
+   "unlock_ci95": [
+    22.264599125450466,
+    43.335400874549535
+   ],
+   "zero_at": -22.264599125450466
+  },
+  "l70i": {
+   "by_d": {
+    "-3": {
+     "fieller95": [
+      78.00000000000011,
+      91.25000000000011
+     ],
+     "open": false,
+     "share": 84.56449834619625
+    },
+    "-6": {
+     "fieller95": [
+      74.75000000000011,
+      88.00000000000013
+     ],
+     "open": false,
+     "share": 81.25689084895261
+    },
+    "0": {
+     "fieller95": [
+      81.25000000000011,
+      94.75000000000013
+     ],
+     "open": false,
+     "share": 87.87210584343991
+    },
+    "3": {
+     "fieller95": [
+      84.50000000000011,
+      98.00000000000013
+     ],
+     "open": false,
+     "share": 91.17971334068358
+    },
+    "6": {
+     "fieller95": [
+      87.75000000000013,
+      101.25000000000013
+     ],
+     "open": false,
+     "share": 94.48732083792723
+    }
+   },
+   "half_at": -34.35,
+   "named_19": 90.7,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "unlock": 79.7,
+   "unlock_ci95": [
+    72.71333061039846,
+    86.68666938960156
+   ],
+   "zero_at": -72.71333061039846
+  },
+  "mi": {
+   "by_d": {
+    "-3": {
+     "fieller95": [
+      12.25000000000005,
+      69.75000000000011
+     ],
+     "open": false,
+     "share": 50.207468879668035
+    },
+    "-6": {
+     "fieller95": [
+      -7.749999999999963,
+      59.7500000000001
+     ],
+     "open": false,
+     "share": 37.759336099585056
+    },
+    "0": {
+     "fieller95": [
+      31.750000000000078,
+      80.25000000000011
+     ],
+     "open": false,
+     "share": 62.65560165975102
+    },
+    "3": {
+     "fieller95": [
+      50.250000000000085,
+      91.75000000000013
+     ],
+     "open": false,
+     "share": 75.10373443983401
+    },
+    "6": {
+     "fieller95": [
+      67.50000000000011,
+      104.75000000000014
+     ],
+     "open": false,
+     "share": 87.551867219917
+    }
+   },
+   "half_at": -3.049999999999997,
+   "named_19": 24.099999999999998,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "unlock": 15.099999999999996,
+   "unlock_ci95": [
+    4.82972583073967,
+    25.37027416926032
+   ],
+   "zero_at": -4.82972583073967
+  }
+ },
+ "status": "post hoc: blind review 15, Nov 3, 2026"
+}

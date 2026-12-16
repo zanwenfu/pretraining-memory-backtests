@@ -1,0 +1,306 @@
+{
+ "g2i": {
+  "RB1": "inconclusive",
+  "change": {
+   "ci90": [
+    -8.123843793479264,
+    4.123843793479258
+   ],
+   "ci95": [
+    -9.412589871517065,
+    5.412589871517063
+   ],
+   "n_matches": {
+    "test_known19": 200
+   },
+   "point": -2.0000000000000018
+  },
+  "exact_1.0": {
+   "known_fake": 9.5,
+   "known_real": 29.5,
+   "unknown_fake": 30.5,
+   "unknown_real": 31.0
+  },
+  "exact_1.1": {
+   "known_fake": 9.5,
+   "known_real": 32.0,
+   "unknown_fake": 29.5,
+   "unknown_real": 30.5
+  },
+  "files_1.0": {
+   "known_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/g2i/known_fake_s42__test_known19.json",
+   "known_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv34/r8h1/results/g2i/known_real_s42__test_known19.json",
+   "unknown_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/g2i/unknown_fake_s42__test_known19.json",
+   "unknown_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/g2i/unknown_real_s42__test_known19.json"
+  },
+  "pool_contrast_1.0": {
+   "ci90": [
+    9.41625927721631,
+    29.583740722783684
+   ],
+   "ci95": [
+    7.2941637851211,
+    31.705836214878897
+   ],
+   "point": 19.499999999999996
+  },
+  "pool_contrast_1.1": {
+   "ci90": [
+    14.688811824076996,
+    28.311188175923004
+   ],
+   "ci95": [
+    13.255416011818522,
+    29.74458398818148
+   ],
+   "point": 21.5
+  }
+ },
+ "g3i": {
+  "RB1": "inconclusive",
+  "change": {
+   "ci90": [
+    -1.9932548560536376,
+    6.993254856053636
+   ],
+   "ci95": [
+    -2.938847978387916,
+    7.938847978387914
+   ],
+   "n_matches": {
+    "test_known19": 200
+   },
+   "point": 2.4999999999999996
+  },
+  "exact_1.0": {
+   "known_fake": 2.5,
+   "known_real": 22.0,
+   "unknown_fake": 20.5,
+   "unknown_real": 18.0
+  },
+  "exact_1.1": {
+   "known_fake": 4.0,
+   "known_real": 23.0,
+   "unknown_fake": 18.0,
+   "unknown_real": 17.5
+  },
+  "files_1.0": {
+   "known_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/g3i/known_fake_s42__test_known19.json",
+   "known_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv34/r8h1/results/g3i/known_real_s42__test_known19.json",
+   "unknown_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/g3i/unknown_fake_s42__test_known19.json",
+   "unknown_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/g3i/unknown_real_s42__test_known19.json"
+  },
+  "pool_contrast_1.0": {
+   "ci90": [
+    14.731810416659203,
+    29.2681895833408
+   ],
+   "ci95": [
+    13.202239915540348,
+    30.797760084459654
+   ],
+   "point": 22.0
+  },
+  "pool_contrast_1.1": {
+   "ci90": [
+    12.70869370986427,
+    26.29130629013573
+   ],
+   "ci95": [
+    11.279481985769447,
+    27.720518014230557
+   ],
+   "point": 19.5
+  }
+ },
+ "l31i": {
+  "RB1": "inconclusive",
+  "change": {
+   "ci90": [
+    -8.709230586880954,
+    4.709230586880957
+   ],
+   "ci95": [
+    -10.121169705037591,
+    6.121169705037594
+   ],
+   "n_matches": {
+    "test_known19": 200
+   },
+   "point": -1.9999999999999991
+  },
+  "exact_1.0": {
+   "known_fake": 10.0,
+   "known_real": 32.5,
+   "unknown_fake": 19.5,
+   "unknown_real": 23.0
+  },
+  "exact_1.1": {
+   "known_fake": 11.0,
+   "known_real": 31.5,
+   "unknown_fake": 21.0,
+   "unknown_real": 20.5
+  },
+  "files_1.0": {
+   "known_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r7f2/results/known_fake_s42__test_known19.json",
+   "known_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv34/r7f2/results/known_real_s42__test_known19.json",
+   "unknown_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r7f2/results/unknown_fake_s42__test_known19.json",
+   "unknown_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r7f2/results/unknown_real_s42__test_known19.json"
+  },
+  "pool_contrast_1.0": {
+   "ci90": [
+    11.708076647180809,
+    26.29192335281919
+   ],
+   "ci95": [
+    10.173511439573046,
+    27.826488560426952
+   ],
+   "point": 19.0
+  },
+  "pool_contrast_1.1": {
+   "ci90": [
+    11.670092715757725,
+    30.32990728424228
+   ],
+   "ci95": [
+    9.706639396810116,
+    32.29336060318989
+   ],
+   "point": 21.000000000000004
+  }
+ },
+ "l3i": {
+  "RB1": "material",
+  "change": {
+   "ci90": [
+    -2.9135532885546462,
+    9.913553288554647
+   ],
+   "ci95": [
+    -4.263267932764285,
+    11.263267932764286
+   ],
+   "n_matches": {
+    "test_known19": 200
+   },
+   "point": 3.5000000000000004
+  },
+  "exact_1.0": {
+   "known_fake": 7.5,
+   "known_real": 42.0,
+   "unknown_fake": 25.5,
+   "unknown_real": 29.5
+  },
+  "exact_1.1": {
+   "known_fake": 5.5,
+   "known_real": 39.0,
+   "unknown_fake": 21.0,
+   "unknown_real": 27.5
+  },
+  "files_1.0": {
+   "known_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/l3i/known_fake_s42__test_known19.json",
+   "known_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv34/r8h1/results/l3i/known_real_s42__test_known19.json",
+   "unknown_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/l3i/unknown_fake_s42__test_known19.json",
+   "unknown_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/l3i/unknown_real_s42__test_known19.json"
+  },
+  "pool_contrast_1.0": {
+   "ci90": [
+    20.868835217042836,
+    40.131164782957164
+   ],
+   "ci95": [
+    18.841983086329044,
+    42.158016913670956
+   ],
+   "point": 30.5
+  },
+  "pool_contrast_1.1": {
+   "ci90": [
+    19.246668573355066,
+    34.75333142664494
+   ],
+   "ci95": [
+    17.615001306065263,
+    36.38499869393474
+   ],
+   "point": 27.0
+  }
+ },
+ "mi": {
+  "RB1": "inconclusive",
+  "change": {
+   "ci90": [
+    -6.909640691648852,
+    3.909640691648844
+   ],
+   "ci95": [
+    -8.048084691866439,
+    5.048084691866431
+   ],
+   "n_matches": {
+    "test_known19": 200
+   },
+   "point": -1.500000000000004
+  },
+  "exact_1.0": {
+   "known_fake": 7.0,
+   "known_real": 23.5,
+   "unknown_fake": 22.5,
+   "unknown_real": 22.0
+  },
+  "exact_1.1": {
+   "known_fake": 8.0,
+   "known_real": 26.0,
+   "unknown_fake": 22.0,
+   "unknown_real": 21.5
+  },
+  "files_1.0": {
+   "known_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/mi/known_fake_s42__test_known19.json",
+   "known_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv34/r8h1/results/mi/known_real_s42__test_known19.json",
+   "unknown_fake": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/mi/unknown_fake_s42__test_known19.json",
+   "unknown_real": "/usr/project/xtmp/zf93/parser-rescue/results_rv35/r8h1/results/mi/unknown_real_s42__test_known19.json"
+  },
+  "pool_contrast_1.0": {
+   "ci90": [
+    8.859138941943442,
+    25.14086105805655
+   ],
+   "ci95": [
+    7.14591712991869,
+    26.854082870081307
+   ],
+   "point": 17.0
+  },
+  "pool_contrast_1.1": {
+   "ci90": [
+    10.83759329741101,
+    26.162406702588992
+   ],
+   "ci95": [
+    9.225060888141027,
+    27.774939111858977
+   ],
+   "point": 18.5
+  }
+ },
+ "readings": {
+  "P3_all_under_3": false,
+  "RB1": {
+   "g2i": "inconclusive",
+   "g3i": "inconclusive",
+   "l31i": "inconclusive",
+   "l3i": "material",
+   "mi": "inconclusive"
+  },
+  "change_points": {
+   "g2i": -2.0000000000000018,
+   "g3i": 2.4999999999999996,
+   "l31i": -1.9999999999999991,
+   "l3i": 3.5000000000000004,
+   "mi": -1.500000000000004
+  },
+  "max_abs_change": 3.5000000000000004
+ },
+ "status": "registered: notes/rv35_b1_pool_contrast.md, before any GPU job"
+}

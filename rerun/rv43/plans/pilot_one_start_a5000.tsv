@@ -1,0 +1,7 @@
+mn	qlora	runs_rv42_in/mn/known_real_s42	data/prompts_r7f2/test_known19.jsonl	results_rv43_pilot/mn/known_real_s42__test_known19.json	rv43:pilot_one_start_a5000:mn:s42:test_known19	-
+mn	qlora	runs_rv42_in/mn/known_real_s43	data/prompts_r7f2/test_known19.jsonl	results_rv43_pilot/mn/known_real_s43__test_known19.json	rv43:pilot_one_start_a5000:mn:s43:test_known19	-
+mn	qlora	runs_rv42_in/mn/known_real_s44	data/prompts_r7f2/test_known19.jsonl	results_rv43_pilot/mn/known_real_s44__test_known19.json	rv43:pilot_one_start_a5000:mn:s44:test_known19	-
+l3i	qlora	runs_r10s/l3i/known_real_s45	data/prompts_r7f2/test_known19_mask.jsonl	results_rv43_pilot/l3i/known_real_s45__test_known19_mask.json	rv43:pilot_one_start_a5000:l3i:s45:test_known19_mask	-
+l3i	qlora	runs_r10s/l3i/known_real_s46	data/prompts_r7f2/test_known19_mask.jsonl	results_rv43_pilot/l3i/known_real_s46__test_known19_mask.json	rv43:pilot_one_start_a5000:l3i:s46:test_known19_mask	-
+mn	qlora	runs_rv42_in/mn/known_real_s42	data/prompts_rv30/test_rest19.jsonl	results_rv43_pilot/mn/known_real_s42__test_rest19.json	rv43:pilot_one_start_a5000:mn:s42:test_rest19	-
+mn	qlora	runs_rv42_in/mn/known_real_s42	data/prompts_rv30/test_rest25.jsonl	results_rv43_pilot/mn/known_real_s42__test_rest25.json	rv43:pilot_one_start_a5000:mn:s42:test_rest25	-

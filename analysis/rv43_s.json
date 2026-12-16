@@ -1,0 +1,472 @@
+{
+ "status": "registered (notes/predictions_rv43_names_hidden_repeat.md)",
+ "l": {
+  "l_200": {
+   "point": -2.3666666666666663,
+   "ci95": [
+    -6.789107686097015,
+    2.055774352763683
+   ],
+   "ci90": [
+    -6.032350415477404,
+    1.299017082144071
+   ],
+   "p": 0.2802318455578568,
+   "df": 23.833746248774418,
+   "se": 2.141969879923423,
+   "se_club": 1.998727086547626,
+   "se_seed": 0.7701460900374683,
+   "n": {
+    "test_known20": 200,
+    "test_known23": 200
+   },
+   "upper95_one_sided": 1.299017082144071,
+   "equivalence_90_inside_5": 0.0,
+   "over_corrects": 0.0,
+   "per_seed": {
+    "42": -2.666666666666668,
+    "43": -1.1666666666666679,
+    "44": -1.666666666666667,
+    "45": -2.1666666666666674,
+    "46": -4.166666666666668
+   },
+   "above_shuffle_point": -1.6742083333333324,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "ref_seeds": {
+    "q7i": [
+     42,
+     43,
+     44
+    ],
+    "q14i": [
+     42,
+     43,
+     44
+    ],
+    "q3": [
+     42,
+     43,
+     44
+    ],
+    "o7i": [
+     42,
+     43,
+     44
+    ]
+   },
+   "label": "counted"
+  },
+  "l_200_shuffle": {
+   "point": -1.708758333333334,
+   "ci95": [
+    -6.050934238375303,
+    2.633417571708636
+   ],
+   "ci90": [
+    -5.30926132466723,
+    1.8917446580005621
+   ],
+   "p": 0.42502481250451934,
+   "df": 24.548239740462886,
+   "se": 2.1063573955412354,
+   "se_club": 1.93670852953568,
+   "se_seed": 0.8281917346695752,
+   "seed_sd": {
+    "l3i": 1.2151035243961725,
+    "q7i": 0.16037345738411118,
+    "q14i": 0.2226736097033802,
+    "q3": 0.5613011437351019,
+    "o7i": 0.8840003093183848
+   },
+   "club_over_independent_se": 0.8271844205055544,
+   "n": {
+    "test_known20": 200,
+    "test_known23": 200
+   },
+   "upper95_one_sided": 1.8917446580005621,
+   "label": "registered rule (review M2): hits above each run's own shuffled answers",
+   "reading": "held"
+  },
+  "answer_shares": {
+   "l3i": {
+    "test_known20_mask": {
+     "n": 1000,
+     "draw_by_score": 0.013,
+     "home_by_score": 0.593,
+     "one_one": 0.007
+    },
+    "test_known23_mask": {
+     "n": 1000,
+     "draw_by_score": 0.019,
+     "home_by_score": 0.564,
+     "one_one": 0.007
+    }
+   },
+   "q7i": {
+    "test_known20_mask": {
+     "n": 600,
+     "draw_by_score": 0.0033333333333333335,
+     "home_by_score": 0.585,
+     "one_one": 0.0033333333333333335
+    },
+    "test_known23_mask": {
+     "n": 600,
+     "draw_by_score": 0.016666666666666666,
+     "home_by_score": 0.52,
+     "one_one": 0.015
+    }
+   },
+   "q14i": {
+    "test_known20_mask": {
+     "n": 600,
+     "draw_by_score": 0.035,
+     "home_by_score": 0.5216666666666666,
+     "one_one": 0.03166666666666667
+    },
+    "test_known23_mask": {
+     "n": 600,
+     "draw_by_score": 0.028333333333333332,
+     "home_by_score": 0.5133333333333333,
+     "one_one": 0.02666666666666667
+    }
+   },
+   "q3": {
+    "test_known20_mask": {
+     "n": 600,
+     "draw_by_score": 0.005,
+     "home_by_score": 0.8216666666666667,
+     "one_one": 0.0
+    },
+    "test_known23_mask": {
+     "n": 600,
+     "draw_by_score": 0.013333333333333334,
+     "home_by_score": 0.765,
+     "one_one": 0.0033333333333333335
+    }
+   },
+   "o7i": {
+    "test_known20_mask": {
+     "n": 600,
+     "draw_by_score": 0.0,
+     "home_by_score": 0.42833333333333334,
+     "one_one": 0.0
+    },
+    "test_known23_mask": {
+     "n": 600,
+     "draw_by_score": 0.0,
+     "home_by_score": 0.4066666666666667,
+     "one_one": 0.0
+    }
+   },
+   "truth": {
+    "test_known20": {
+     "n": 200,
+     "draw": 0.195,
+     "home": 0.385,
+     "one_one": 0.105
+    },
+    "test_known23": {
+     "n": 200,
+     "draw": 0.22,
+     "home": 0.48,
+     "one_one": 0.08
+    }
+   }
+  },
+  "floor_always_1_1": {
+   "test_known20": 10.5,
+   "test_known23": 8.0,
+   "label": "exact-score accuracy of always writing 1-1 (review m9)"
+  },
+  "true_pair_named": {
+   "l3i": {
+    "test_known20_mask": {
+     "both_true_clubs": 2,
+     "n": 1000
+    },
+    "test_known23_mask": {
+     "both_true_clubs": 0,
+     "n": 1000
+    }
+   },
+   "q7i": {
+    "test_known20_mask": {
+     "both_true_clubs": 1,
+     "n": 600
+    },
+    "test_known23_mask": {
+     "both_true_clubs": 0,
+     "n": 600
+    }
+   },
+   "q14i": {
+    "test_known20_mask": {
+     "both_true_clubs": 0,
+     "n": 600
+    },
+    "test_known23_mask": {
+     "both_true_clubs": 0,
+     "n": 600
+    }
+   },
+   "q3": {
+    "test_known20_mask": {
+     "both_true_clubs": 0,
+     "n": 600
+    },
+    "test_known23_mask": {
+     "both_true_clubs": 0,
+     "n": 600
+    }
+   },
+   "o7i": {
+    "test_known20_mask": {
+     "both_true_clubs": 0,
+     "n": 600
+    },
+    "test_known23_mask": {
+     "both_true_clubs": 0,
+     "n": 600
+    }
+   }
+  },
+  "parse": {
+   "test_known20_mask": 100.0,
+   "test_known23_mask": 100.0
+  },
+  "ref_parse": {
+   "q7i": {
+    "test_known20_mask": 100.0,
+    "test_known23_mask": 100.0
+   },
+   "q14i": {
+    "test_known20_mask": 100.0,
+    "test_known23_mask": 100.0
+   },
+   "q3": {
+    "test_known20_mask": 100.0,
+    "test_known23_mask": 100.0
+   },
+   "o7i": {
+    "test_known20_mask": 100.0,
+    "test_known23_mask": 100.0
+   }
+  },
+  "named_minus_ref_hidden": {
+   "point": 22.166666666666668,
+   "ci95": [
+    13.843796178518359,
+    30.48953715481498
+   ],
+   "ci90": [
+    15.30462730569891,
+    29.028706027634428
+   ],
+   "p": 3.0946109036990196e-05,
+   "df": 16.94452077974223,
+   "se": 3.9438492969492103,
+   "se_club": 3.3711587274905455,
+   "se_seed": 2.0467623484691884,
+   "n": {
+    "test_known20": 200,
+    "test_known23": 200
+   },
+   "upper95_one_sided": 29.028706027634428,
+   "equivalence_90_inside_5": 0.0,
+   "over_corrects": 0.0,
+   "label": "reported: Llama-3-8B named, minus the memory-free forecasters' names-hidden change (no named reference answers)",
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "names_gain": {
+   "point": 24.0,
+   "ci95": [
+    15.339539301464677,
+    32.66046069853532
+   ],
+   "ci90": [
+    16.88093867113569,
+    31.119061328864305
+   ],
+   "p": 3.120260768224782e-05,
+   "df": 14.627147434434296,
+   "se": 4.05415944702317,
+   "se_club": 3.4185097369887973,
+   "se_seed": 2.179449471770337,
+   "n": {
+    "test_known20": 200,
+    "test_known23": 200
+   },
+   "label": "reported: the paper's Eq. 1 on the new seasons, seeds 42-44"
+  },
+  "named_parse": {
+   "test_known20": 100.0,
+   "test_known23": 100.0
+  },
+  "after_cutoff_check": {
+   "point": -1.0000000000000009,
+   "ci95": [
+    -5.428931589801858,
+    3.428931589801856
+   ],
+   "ci90": [
+    -4.633635769794355,
+    2.6336357697943535
+   ],
+   "p": 0.6347055744314849,
+   "df": 13.45383194604373,
+   "se": 2.057113056248122,
+   "se_club": 1.7024631546242504,
+   "se_seed": 1.1547005383792512,
+   "n": {
+    "test_known23": 200
+   },
+   "upper95_one_sided": 2.6336357697943535,
+   "equivalence_90_inside_5": 1.0,
+   "over_corrects": 0.0,
+   "ok": 1.0,
+   "label": "review M1b: Llama-3-8B named minus hidden on 2023-24 alone (seeds 42-44); ok if the one-sided 95% bound is below +5"
+  },
+  "remedy_evidence": 1.0,
+  "part_a_200_cited": {
+   "point": 0.008333333333332242,
+   "ci95": [
+    -4.838068511955802,
+    4.854735178622467
+   ],
+   "upper95_one_sided": 4.03379546112161
+  },
+  "reading_counted": "held",
+  "reading": "held"
+ },
+ "n": {
+  "n_180": {
+   "point": 39.675925925925924,
+   "ci95": [
+    31.363338704187782,
+    47.98851314766407
+   ],
+   "ci90": [
+    32.798289287481374,
+    46.55356256437047
+   ],
+   "p": 2.3009388490377166e-09,
+   "df": 20.901492610462704,
+   "se": 3.996031195658108,
+   "se_club": 3.8836919271115184,
+   "se_seed": 0.9408519181898867,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "upper95_one_sided": 46.55356256437047,
+   "equivalence_90_inside_5": 0.0,
+   "over_corrects": 0.0,
+   "per_seed": {
+    "42": 38.19444444444445,
+    "43": 39.861111111111114,
+    "44": 40.97222222222222
+   },
+   "above_shuffle_point": 41.431584362139915,
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "label": "counted"
+  },
+  "parse": {
+   "test_rest19": 100.0,
+   "test_rest25": 100.0
+  },
+  "removed": {
+   "point": 39.58333333333333,
+   "ci95": [
+    28.499973488922127,
+    50.666693177744534
+   ],
+   "ci90": [
+    30.418360693002743,
+    48.74830597366392
+   ],
+   "p": 3.312844664248665e-07,
+   "df": 20.14362434373096,
+   "se": 5.315733619288106,
+   "se_club": 5.234266113207972,
+   "se_seed": 0.927082610856517,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "upper95_one_sided": 48.74830597366392,
+   "equivalence_90_inside_5": 0.0,
+   "over_corrects": 0.0,
+   "label": "reported: L_N minus rv42's L_B on the same 180 + 180 (rv42's names-hidden answers, same adapters)"
+  },
+  "rv42_lb_cited": {
+   "point": 0.09259259259259238,
+   "ci95": [
+    -4.853952725821283,
+    5.039137911006467
+   ],
+   "upper95_one_sided": 4.185312735338961
+  },
+  "share_left_upper": {
+   "value": 10.548746217423751,
+   "label": "rv42's one-sided bound over L_N's point, x 100; a ratio of a bound and a point, no interval (review m10)"
+  },
+  "names_gain_eq1": {
+   "point": 39.44444444444445,
+   "ci95": [
+    29.464017600168646,
+    49.424871288720254
+   ],
+   "ci90": [
+    31.19477349575344,
+    47.694115393135455
+   ],
+   "p": 8.209745542888253e-08,
+   "df": 19.640853702286122,
+   "se": 4.778956289666205,
+   "se_club": 4.735704866732651,
+   "se_seed": 0.6415002990995831,
+   "n": {
+    "test_rest19": 180,
+    "test_rest25": 180
+   },
+   "label": "reported: the paper's Eq. 1 on the 180 + 180 (no reference)"
+  },
+  "reading": "held"
+ },
+ "tests": {
+  "L": {
+   "verdict": "held",
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "kind": "remedy test"
+  },
+  "N": {
+   "verdict": "held",
+   "seeds": [
+    42,
+    43,
+    44
+   ],
+   "kind": "registered check that rv42's test had inflation to remove (not a remedy test)"
+  }
+ }
+}

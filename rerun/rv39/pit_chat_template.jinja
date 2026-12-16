@@ -1,0 +1,13 @@
+{#- Round rv39 (notes/predictions_rv39_pit_remedy.md, training change 4): the PIT-4B-FT card's format. User turns only after the system text is merged into the first user turn (MERGE_SYSTEM=1). Prompt: '<|user|>\n' + S + '\n\n' + U + '\n<|assistant|>\n'; training text: that prompt + A + '\n<|end|><|endoftext|>'. -#}
+{%- for message in messages -%}
+{%- if message['role'] == 'user' -%}
+{{- '<|user|>\n' + message['content'] + '\n' -}}
+{%- elif message['role'] == 'assistant' -%}
+{{- '<|assistant|>\n' + message['content'] + '\n<|end|><|endoftext|>' -}}
+{%- else -%}
+{{- raise_exception('PIT template: only user and assistant turns; merge the system text first (MERGE_SYSTEM=1)') -}}
+{%- endif -%}
+{%- endfor -%}
+{%- if add_generation_prompt -%}
+{{- '<|assistant|>\n' -}}
+{%- endif -%}

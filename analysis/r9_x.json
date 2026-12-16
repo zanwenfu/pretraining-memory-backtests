@@ -1,0 +1,150 @@
+{
+ "l31b": {
+  "cpi_famous": {
+   "cand_percentile": 0.933,
+   "cand_top1": 33,
+   "constant": 4,
+   "exact": 20,
+   "n": 48,
+   "unparsed": 0
+  },
+  "cpi_floor": {
+   "cand_percentile": 0.857,
+   "cand_top1": 5,
+   "constant": 5,
+   "exact": 3,
+   "n": 32,
+   "unparsed": 0
+  },
+  "cpi_ordinary": {
+   "cand_percentile": 0.925,
+   "cand_top1": 60,
+   "constant": 8,
+   "exact": 29,
+   "n": 100,
+   "unparsed": 0
+  },
+  "nfl_famous": {
+   "cand_percentile": 0.991,
+   "cand_top1": 91,
+   "constant": 2,
+   "exact": 47,
+   "n": 100,
+   "unparsed": 0
+  },
+  "nfl_floor": {
+   "cand_percentile": 0.624,
+   "cand_top1": 3,
+   "constant": 2,
+   "exact": 0,
+   "n": 50,
+   "unparsed": 0
+  },
+  "nfl_obscure": {
+   "cand_percentile": 0.937,
+   "cand_top1": 73,
+   "constant": 3,
+   "exact": 23,
+   "n": 100,
+   "unparsed": 0
+  },
+  "tennis_famous": {
+   "cand_percentile": 0.845,
+   "cand_top1": 40,
+   "constant": 3,
+   "exact": 10,
+   "n": 100,
+   "unparsed": 0
+  },
+  "tennis_floor": {
+   "cand_percentile": 0.616,
+   "cand_top1": 4,
+   "constant": 4,
+   "exact": 0,
+   "n": 50,
+   "unparsed": 0
+  },
+  "tennis_obscure": {
+   "cand_percentile": 0.711,
+   "cand_top1": 14,
+   "constant": 7,
+   "exact": 0,
+   "n": 100,
+   "unparsed": 0
+  }
+ },
+ "l3b": {
+  "cpi_famous": {
+   "cand_percentile": 0.959,
+   "cand_top1": 35,
+   "constant": 4,
+   "exact": 26,
+   "n": 48,
+   "unparsed": 0
+  },
+  "cpi_floor": {
+   "cand_percentile": 0.844,
+   "cand_top1": 5,
+   "constant": 5,
+   "exact": 3,
+   "n": 32,
+   "unparsed": 0
+  },
+  "cpi_ordinary": {
+   "cand_percentile": 0.932,
+   "cand_top1": 56,
+   "constant": 8,
+   "exact": 24,
+   "n": 100,
+   "unparsed": 0
+  },
+  "nfl_famous": {
+   "cand_percentile": 0.996,
+   "cand_top1": 94,
+   "constant": 2,
+   "exact": 51,
+   "n": 100,
+   "unparsed": 0
+  },
+  "nfl_floor": {
+   "cand_percentile": 0.613,
+   "cand_top1": 5,
+   "constant": 2,
+   "exact": 0,
+   "n": 50,
+   "unparsed": 0
+  },
+  "nfl_obscure": {
+   "cand_percentile": 0.976,
+   "cand_top1": 87,
+   "constant": 3,
+   "exact": 26,
+   "n": 100,
+   "unparsed": 0
+  },
+  "tennis_famous": {
+   "cand_percentile": 0.873,
+   "cand_top1": 47,
+   "constant": 3,
+   "exact": 8,
+   "n": 100,
+   "unparsed": 0
+  },
+  "tennis_floor": {
+   "cand_percentile": 0.628,
+   "cand_top1": 7,
+   "constant": 4,
+   "exact": 0,
+   "n": 50,
+   "unparsed": 0
+  },
+  "tennis_obscure": {
+   "cand_percentile": 0.714,
+   "cand_top1": 11,
+   "constant": 7,
+   "exact": 0,
+   "n": 100,
+   "unparsed": 0
+  }
+ }
+}

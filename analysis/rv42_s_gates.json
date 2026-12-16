@@ -1,0 +1,6 @@
+{
+ "b_adapters_ok": [42, 43, 44],
+ "c_gates_ok": {"l31b": true, "l3b": true, "mn": true, "ms": true, "mi": true, "q7b": true, "o7b": true},
+ "c_wording": {"l31b": "fb", "l3b": "fb", "mn": "fb", "ms": "fb", "mi": "main", "q7b": "fb", "o7b": "fb"},
+ "_source": "Written Thu Dec 10, 2026, 12:09 am ET from the job logs as read in the run logs, before analysis/rv42_s.py --json was run. b_adapters_ok: P1's reproduction anchor read 8 of 8 for seeds 42, 43 and 44 (notes/run_rv42_pilot.md, pass 1), and each seed's two counted files are complete (notes/run_rv42_batches.md, batch 1). c_gates_ok: every terminal gate passed in all seven Part C models (notes/run_rv42_pilot.md, pass 2, main pilots; and the fallback pilots of the six switched models). c_wording: the cluster's logs/rv42/wording_rv42.txt (md5 f722385e049e92c34c71f0a8d09c4e9b) names l31b, l3b, mn, ms, q7b and o7b for the fallback wording; mi kept the main wording. No Part C batch was run (results_rv42/c does not exist on the cluster, read 12:06:52 am ET Dec 10), so rv42_s.py finds no Part C batch file and marks every model 'measured: false'."
+}

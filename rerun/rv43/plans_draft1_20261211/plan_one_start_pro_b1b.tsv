@@ -1,0 +1,8 @@
+l3i	qlora	runs_r10s/l3i/known_real_s46	data/prompts_rv43/test_known20_mask.jsonl	results_rv43/l3i/known_real_s46__test_known20_mask.json	rv43:plan_one_start_pro_b1b:l3i:s46:test_known20_mask	-
+l3i	qlora	runs_r10s/l3i/known_real_s46	data/prompts_rv43/test_known23_mask.jsonl	results_rv43/l3i/known_real_s46__test_known23_mask.json	rv43:plan_one_start_pro_b1b:l3i:s46:test_known23_mask	-
+l3i	qlora	runs_r8h1/l3i/known_real_s42	data/prompts_rv43/test_known20.jsonl	results_rv43/l3i/known_real_s42__test_known20.json	rv43:plan_one_start_pro_b1b:l3i:s42:test_known20	-
+l3i	qlora	runs_r8h1/l3i/known_real_s42	data/prompts_rv43/test_known23.jsonl	results_rv43/l3i/known_real_s42__test_known23.json	rv43:plan_one_start_pro_b1b:l3i:s42:test_known23	-
+l3i	qlora	runs_r8h1/l3i/known_real_s43	data/prompts_rv43/test_known20.jsonl	results_rv43/l3i/known_real_s43__test_known20.json	rv43:plan_one_start_pro_b1b:l3i:s43:test_known20	-
+l3i	qlora	runs_r8h1/l3i/known_real_s43	data/prompts_rv43/test_known23.jsonl	results_rv43/l3i/known_real_s43__test_known23.json	rv43:plan_one_start_pro_b1b:l3i:s43:test_known23	-
+l3i	qlora	runs_r8h1/l3i/known_real_s44	data/prompts_rv43/test_known20.jsonl	results_rv43/l3i/known_real_s44__test_known20.json	rv43:plan_one_start_pro_b1b:l3i:s44:test_known20	-
+l3i	qlora	runs_r8h1/l3i/known_real_s44	data/prompts_rv43/test_known23.jsonl	results_rv43/l3i/known_real_s44__test_known23.json	rv43:plan_one_start_pro_b1b:l3i:s44:test_known23	-

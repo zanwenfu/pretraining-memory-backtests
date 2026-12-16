@@ -1,0 +1,50 @@
+{
+ "l31b": {
+  "measured": true,
+  "wording": "main",
+  "positive_control": 35,
+  "pilot_mass": [
+   0.749,
+   0.763,
+   0.765,
+   0.781
+  ],
+  "gates_ok": true
+ },
+ "l3b": {
+  "measured": true,
+  "wording": "main",
+  "positive_control": 36,
+  "pilot_mass": [
+   0.731,
+   0.72,
+   0.735,
+   0.737
+  ],
+  "gates_ok": true
+ },
+ "mn": {
+  "measured": true,
+  "wording": "main",
+  "positive_control": 32,
+  "pilot_mass": [
+   0.686,
+   0.68,
+   0.677,
+   0.672
+  ],
+  "gates_ok": true
+ },
+ "q7b": {
+  "measured": true,
+  "wording": "main",
+  "positive_control": 34,
+  "pilot_mass": [
+   0.82,
+   0.822,
+   0.759,
+   0.766
+  ],
+  "gates_ok": true
+ }
+}

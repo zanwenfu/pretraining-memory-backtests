@@ -1,0 +1,598 @@
+{
+ "status": "rv18, predictions fixed before any job, Nov 6, 2026",
+ "definitions": "Round rv18 (owner's yes about 4:07 pm ET, Nov 6, 2026; notes/predictions_rv18_one_start.md): the main design's real Premier League arm with\nanswers re-decoded with one start token, the form of training and of the score grids. CPU only, saved outputs.\n\n    python analysis/rv18o_s.py --repo <football-llm-scaling checkout>\n    python analysis/rv18o_s.py --repo <checkout> --dry    (stored answers in the place of the new ones; every contrast with them must be zero)\n\nFiles: rerun/rv18/results/<tag>/<kind>/known_real_s<seed>__<test>.json, kinds one_start and two_start_pro. Exact-score accuracy, club-aware\n(rv11_s.club_t), seeds 42-44 pooled:\n  unlock_one, unlock_stored   (s19 - h19) - (s25 - h25) of the new answers and of the stored ones, same seeds; Holm over the two models (P-o1)\n  one_minus_stored            the difference, one label, so its seed term is the spread of the same adapters' differences (P-o3)\n  minus_q7i                   each model's one-start unlock minus Qwen2.5-7B's stored one, which has no extra token; Holm over the two (P-o2)\n  share                       unlock_one / unlock_stored (P-o4)\n  levels, per_seed, answers   the four accuracies; each seed's unlock; how many answers change, against the stored answers\n  one_minus_two_pro           with the unchanged code on the Pro for all three seeds: the token alone, on one card; two_pro_minus_stored, the card alone\n  card                        Llama-3.1-8B: one start token on an A5000 (rv17's test, first 100) against the RTX Pro 6000; both models, seed 42: the\n                              unchanged code on the Pro against the stored answers, and one start on the Pro against it\nWrites analysis/rv18o_s.json (rv18o_s_dry.json with --dry).\n",
+ "seeds": [
+  42,
+  43,
+  44
+ ],
+ "q7i": {
+  "unlock": {
+   "point": -2.500000000000001,
+   "ci95": [
+    -10.583984451180948,
+    5.583984451180947
+   ],
+   "ci90": [
+    -8.933121433421572,
+    3.9331214334215714
+   ],
+   "p": 0.4803169456400844,
+   "df": 6.204283078562746,
+   "se": 3.3301492329945996,
+   "se_club": 2.2375344870372795,
+   "se_seed": 2.466441431158125,
+   "seed_sd": {
+    "q": 4.272001872658768
+   },
+   "club_over_independent_se": 0.9299626049977207
+  }
+ },
+ "models": {
+  "l31i": {
+   "levels": {
+    "test_known19": {
+     "one": 32.33333333333333,
+     "stored": 35.0
+    },
+    "test_known19_mask": {
+     "one": 9.833333333333332,
+     "stored": 9.166666666666666
+    },
+    "test_known25": {
+     "one": 12.666666666666668,
+     "stored": 12.333333333333334
+    },
+    "test_known25_mask": {
+     "one": 9.333333333333334,
+     "stored": 11.0
+    }
+   },
+   "unlock_one": {
+    "point": 19.166666666666664,
+    "ci95": [
+     6.769875354274693,
+     31.56345797905864
+    ],
+    "ci90": [
+     8.924903776964713,
+     29.40842955636862
+    ],
+    "p": 0.0043449010711706015,
+    "df": 19.03000508094631,
+    "se": 5.923541224915621,
+    "se_club": 5.921196067138554,
+    "se_seed": 0.16666666666666616,
+    "seed_sd": {
+     "o": 0.28867513459481076
+    },
+    "club_over_independent_se": 1.813475192341016,
+    "p_holm": 0.0043449010711706015
+   },
+   "unlock_stored": {
+    "point": 24.499999999999993,
+    "ci95": [
+     14.268945275258726,
+     34.73105472474126
+    ],
+    "ci90": [
+     16.034480917112703,
+     32.96551908288728
+    ],
+    "p": 6.28406963463887e-05,
+    "df": 20.999667818370686,
+    "se": 4.91968491954539,
+    "se_club": 4.676533585281837,
+    "se_seed": 1.5275252316519476,
+    "seed_sd": {
+     "o": 2.6457513110645934
+    },
+    "club_over_independent_se": 1.4272748632248258
+   },
+   "one_minus_stored": {
+    "point": -5.333333333333333,
+    "ci95": [
+     -12.190093417707946,
+     1.5234267510412804
+    ],
+    "ci90": [
+     -10.9864045298832,
+     0.3197378632165355
+    ],
+    "p": 0.11911436430879234,
+    "df": 16.914203589961115,
+    "se": 3.248677643711135,
+    "se_club": 2.83304229671404,
+    "se_seed": 1.5898986690282415,
+    "seed_sd": {
+     "o": 2.7537852736430493
+    },
+    "club_over_independent_se": 1.1197801451020082
+   },
+   "minus_q7i": {
+    "point": 21.666666666666664,
+    "ci95": [
+     8.244685194353835,
+     35.088648138979494
+    ],
+    "ci90": [
+     10.56568432432109,
+     32.76764900901224
+    ],
+    "p": 0.0030306207596372792,
+    "df": 20.401934274177155,
+    "se": 6.4425549760854235,
+    "se_club": 5.9494036263117955,
+    "se_seed": 2.472066162365222,
+    "seed_sd": {
+     "o": 0.28867513459481076,
+     "q": 4.272001872658768
+    },
+    "club_over_independent_se": 1.607153665225292,
+    "p_holm": 0.0030306207596372792
+   },
+   "share": 0.7823129251700681,
+   "per_seed": {
+    "42": {
+     "one": 19.5,
+     "stored": 23.5
+    },
+    "43": {
+     "one": 19.0,
+     "stored": 27.5
+    },
+    "44": {
+     "one": 19.0,
+     "stored": 22.5
+    }
+   },
+   "answers": {
+    "test_known19": {
+     "other_line": 32.333333333333336,
+     "other_result": 14.166666666666666,
+     "labels_one": {
+      "away_win": 128,
+      "home_win": 455,
+      "draw": 17
+     },
+     "labels_stored": {
+      "away_win": 184,
+      "home_win": 398,
+      "draw": 18
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    },
+    "test_known19_mask": {
+     "other_line": 38.166666666666664,
+     "other_result": 13.0,
+     "labels_one": {
+      "away_win": 197,
+      "home_win": 401,
+      "draw": 2
+     },
+     "labels_stored": {
+      "away_win": 268,
+      "home_win": 332
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    },
+    "test_known25": {
+     "other_line": 29.333333333333332,
+     "other_result": 15.333333333333334,
+     "labels_one": {
+      "home_win": 473,
+      "away_win": 111,
+      "draw": 16
+     },
+     "labels_stored": {
+      "home_win": 424,
+      "away_win": 164,
+      "draw": 12
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    },
+    "test_known25_mask": {
+     "other_line": 26.833333333333332,
+     "other_result": 12.0,
+     "labels_one": {
+      "home_win": 416,
+      "away_win": 179,
+      "draw": 5
+     },
+     "labels_stored": {
+      "home_win": 362,
+      "away_win": 235,
+      "draw": 3
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    }
+   },
+   "predictions": {
+    "P-o1": true,
+    "P-o2": true,
+    "P-o3": true,
+    "P-o4": true
+   }
+  },
+  "g2i": {
+   "levels": {
+    "test_known19": {
+     "one": 33.0,
+     "stored": 31.0
+    },
+    "test_known19_mask": {
+     "one": 9.333333333333334,
+     "stored": 9.0
+    },
+    "test_known25": {
+     "one": 8.833333333333334,
+     "stored": 8.666666666666668
+    },
+    "test_known25_mask": {
+     "one": 6.833333333333333,
+     "stored": 7.333333333333333
+    }
+   },
+   "unlock_one": {
+    "point": 21.66666666666667,
+    "ci95": [
+     11.076466873391398,
+     32.25686645994194
+    ],
+    "ci90": [
+     12.917358027966424,
+     30.415975305366917
+    ],
+    "p": 0.00040126250755086407,
+    "df": 19.041072580754086,
+    "se": 5.060498900583521,
+    "se_club": 5.057753586823822,
+    "se_seed": 0.16666666666666616,
+    "seed_sd": {
+     "o": 0.28867513459481553
+    },
+    "club_over_independent_se": 1.3724511320603805,
+    "p_holm": 0.0008025250151017281
+   },
+   "unlock_stored": {
+    "point": 20.666666666666668,
+    "ci95": [
+     8.689841957821178,
+     32.643491375512156
+    ],
+    "ci90": [
+     10.806433066429367,
+     30.526900266903965
+    ],
+    "p": 0.0021529047959215684,
+    "df": 15.721911225635093,
+    "se": 5.641577067883191,
+    "se_club": 4.8355917288808685,
+    "se_seed": 2.9059326290271152,
+    "seed_sd": {
+     "o": 5.033222956847165
+    },
+    "club_over_independent_se": 1.3427387127047181
+   },
+   "one_minus_stored": {
+    "point": 1.0000000000000036,
+    "ci95": [
+     -8.730905957912988,
+     10.730905957912995
+    ],
+    "ci90": [
+     -6.464481691327687,
+     8.464481691327693
+    ],
+    "p": 0.7889570051023485,
+    "df": 3.964200302561316,
+    "se": 3.4923342709377776,
+    "se_club": 1.9008064937371096,
+    "se_seed": 2.9297326385411573,
+    "seed_sd": {
+     "o": 5.074445782546109
+    },
+    "club_over_independent_se": 0.869570433103145
+   },
+   "minus_q7i": {
+    "point": 24.16666666666667,
+    "ci95": [
+     11.679623094356325,
+     36.65371023897702
+    ],
+    "ci90": [
+     13.844191776204573,
+     34.489141557128775
+    ],
+    "p": 0.0006541531659769948,
+    "df": 19.74576907291807,
+    "se": 5.981282818262884,
+    "se_club": 5.446524859112981,
+    "se_seed": 2.472066162365222,
+    "seed_sd": {
+     "o": 0.28867513459481553,
+     "q": 4.272001872658768
+    },
+    "club_over_independent_se": 1.3486396667973937,
+    "p_holm": 0.0013083063319539897
+   },
+   "share": 1.0483870967741937,
+   "per_seed": {
+    "42": {
+     "one": 21.5,
+     "stored": 15.999999999999996
+    },
+    "43": {
+     "one": 22.0,
+     "stored": 20.0
+    },
+    "44": {
+     "one": 21.5,
+     "stored": 26.0
+    }
+   },
+   "answers": {
+    "test_known19": {
+     "other_line": 12.666666666666666,
+     "other_result": 5.833333333333333,
+     "labels_one": {
+      "away_win": 148,
+      "home_win": 450,
+      "draw": 2
+     },
+     "labels_stored": {
+      "away_win": 167,
+      "home_win": 427,
+      "draw": 6
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    },
+    "test_known19_mask": {
+     "other_line": 31.166666666666668,
+     "other_result": 14.5,
+     "labels_one": {
+      "away_win": 199,
+      "draw": 95,
+      "home_win": 306
+     },
+     "labels_stored": {
+      "away_win": 219,
+      "draw": 105,
+      "home_win": 276
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    },
+    "test_known25": {
+     "other_line": 26.333333333333332,
+     "other_result": 8.333333333333334,
+     "labels_one": {
+      "home_win": 434,
+      "away_win": 161,
+      "draw": 5
+     },
+     "labels_stored": {
+      "home_win": 411,
+      "away_win": 183,
+      "draw": 6
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    },
+    "test_known25_mask": {
+     "other_line": 28.333333333333332,
+     "other_result": 11.5,
+     "labels_one": {
+      "home_win": 283,
+      "away_win": 238,
+      "draw": 79
+     },
+     "labels_stored": {
+      "home_win": 245,
+      "away_win": 246,
+      "draw": 109
+     },
+     "unparsed_one": 0,
+     "unparsed_stored": 0
+    }
+   },
+   "predictions": {
+    "P-o1": true,
+    "P-o2": true,
+    "P-o3": false,
+    "P-o4": true
+   }
+  }
+ },
+ "card": {
+  "llama_one_start_pro_vs_a5000": {
+   "s42 test_known19": {
+    "n": 100,
+    "other_line": 9,
+    "other_result": 4,
+    "hits_a": 31,
+    "hits_b": 29,
+    "identical_text": 60
+   },
+   "s42 test_known19_mask": {
+    "n": 100,
+    "other_line": 30,
+    "other_result": 6,
+    "hits_a": 8,
+    "hits_b": 7,
+    "identical_text": 46
+   },
+   "s43 test_known19": {
+    "n": 100,
+    "other_line": 4,
+    "other_result": 0,
+    "hits_a": 34,
+    "hits_b": 34,
+    "identical_text": 80
+   },
+   "s43 test_known19_mask": {
+    "n": 100,
+    "other_line": 20,
+    "other_result": 4,
+    "hits_a": 10,
+    "hits_b": 14,
+    "identical_text": 41
+   }
+  },
+  "l31i": {
+   "card_only": {
+    "test_known19": {
+     "n": 200,
+     "other_line": 33,
+     "other_result": 21,
+     "hits_a": 68,
+     "hits_b": 69,
+     "identical_text": 108
+    },
+    "test_known19_mask": {
+     "n": 200,
+     "other_line": 59,
+     "other_result": 13,
+     "hits_a": 12,
+     "hits_b": 16,
+     "identical_text": 55
+    },
+    "test_known25": {
+     "n": 200,
+     "other_line": 53,
+     "other_result": 17,
+     "hits_a": 25,
+     "hits_b": 26,
+     "identical_text": 94
+    },
+    "test_known25_mask": {
+     "n": 200,
+     "other_line": 29,
+     "other_result": 10,
+     "hits_a": 18,
+     "hits_b": 20,
+     "identical_text": 102
+    }
+   },
+   "token_only": {
+    "test_known19": {
+     "n": 200,
+     "other_line": 79,
+     "other_result": 36,
+     "hits_a": 63,
+     "hits_b": 68,
+     "identical_text": 34
+    },
+    "test_known19_mask": {
+     "n": 200,
+     "other_line": 85,
+     "other_result": 31,
+     "hits_a": 17,
+     "hits_b": 12,
+     "identical_text": 6
+    },
+    "test_known25": {
+     "n": 200,
+     "other_line": 64,
+     "other_result": 42,
+     "hits_a": 27,
+     "hits_b": 25,
+     "identical_text": 37
+    },
+    "test_known25_mask": {
+     "n": 200,
+     "other_line": 70,
+     "other_result": 25,
+     "hits_a": 20,
+     "hits_b": 18,
+     "identical_text": 46
+    }
+   },
+   "unlock_seed42": {
+    "two_start_pro": 24.500000000000004,
+    "stored": 23.499999999999996,
+    "one_start_pro": 19.499999999999996
+   }
+  },
+  "g2i": {
+   "card_only": {
+    "test_known19": {
+     "n": 200,
+     "other_line": 21,
+     "other_result": 12,
+     "hits_a": 60,
+     "hits_b": 58,
+     "identical_text": 155
+    },
+    "test_known19_mask": {
+     "n": 200,
+     "other_line": 35,
+     "other_result": 17,
+     "hits_a": 21,
+     "hits_b": 21,
+     "identical_text": 102
+    },
+    "test_known25": {
+     "n": 200,
+     "other_line": 42,
+     "other_result": 14,
+     "hits_a": 18,
+     "hits_b": 20,
+     "identical_text": 131
+    },
+    "test_known25_mask": {
+     "n": 200,
+     "other_line": 37,
+     "other_result": 16,
+     "hits_a": 13,
+     "hits_b": 15,
+     "identical_text": 91
+    }
+   },
+   "token_only": {
+    "test_known19": {
+     "n": 200,
+     "other_line": 21,
+     "other_result": 9,
+     "hits_a": 64,
+     "hits_b": 60,
+     "identical_text": 124
+    },
+    "test_known19_mask": {
+     "n": 200,
+     "other_line": 43,
+     "other_result": 22,
+     "hits_a": 17,
+     "hits_b": 21,
+     "identical_text": 47
+    },
+    "test_known25": {
+     "n": 200,
+     "other_line": 46,
+     "other_result": 15,
+     "hits_a": 17,
+     "hits_b": 18,
+     "identical_text": 111
+    },
+    "test_known25_mask": {
+     "n": 200,
+     "other_line": 54,
+     "other_result": 25,
+     "hits_a": 13,
+     "hits_b": 13,
+     "identical_text": 38
+    }
+   },
+   "unlock_seed42": {
+    "two_start_pro": 17.0,
+    "stored": 15.999999999999998,
+    "one_start_pro": 21.499999999999996
+   }
+  }
+ }
+}

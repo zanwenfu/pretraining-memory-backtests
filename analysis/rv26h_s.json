@@ -1,0 +1,413 @@
+{
+ "definitions": "Round rv26: the held-out Premier League 2018-19 test (owner's yes Nov 11, 2026; predictions, reading rules and this code registered\nin notes/predictions_rv26_heldout1819.md before any job on the test). CPU only, from saved answers.\n\n    python analysis/rv26h_s.py --repo <football-llm-scaling checkout>                 the registered analysis (writes rv26h_s.json)\n    python analysis/rv26h_s.py --repo <checkout> --known-answer                       the same code on the 2019-20 files (writes nothing)\n\nAnswers: rerun/rv26/results/<tag>/<cell>_s<seed>__test_known18[_mask].json; prompts: rerun/rv26/prompts/test_known18[_mask].jsonl.\nEvery interval is the paper's club-aware t interval (r18_s.spec and r18_s.t_based: the dyadic club variance plus the seed term,\nSatterthwaite), every Holm correction r13_s.holm; exact score unless named.\n  P1  the pool contrast on 2018-19, names shown: (known real - known fake) - (unknown real - unknown fake), the 70B's unknown pool\n      being Premier League 2024-25; the five knowing models and Mistral-7B, five seeds; Holm over the six.\n  P2  the unlock: (shown - hidden on 2018-19) - (shown - hidden on 2025-26), the real Premier League arm; the ten models with the\n      seeds and 2025-26 files of rv11_s.pl_runs (Table 2's); Holm over the ten.\n  P3  the 70B's unlock on stated-result accuracy (the Prediction line only) and on exact-score accuracy; unadjusted.\n--known-answer runs every measure with the 2019-20 files in place of the 2018-19 ones and checks the result against the paper's\nown records: P1 against r18_s.json's F1 tests, P2 against rv11_s.json's plu10, P3 against rv11_s.json's bounds.\n",
+ "p1": {
+  "holds": true,
+  "models": {
+   "g2i": {
+    "ci90": [
+     9.450801272213727,
+     25.749198727786265
+    ],
+    "ci95": [
+     7.7720194177580995,
+     27.427980582241894
+    ],
+    "df": 24.524986326316636,
+    "holds": true,
+    "n": {
+     "test_known18": 200
+    },
+    "p": 0.0011135969962861533,
+    "p_holm": 0.0022271939925723066,
+    "point": 17.599999999999998
+   },
+   "g3i": {
+    "ci90": [
+     10.987969293757466,
+     26.01203070624254
+    ],
+    "ci95": [
+     9.427627522492495,
+     27.57237247750751
+    ],
+    "df": 22.042752827870537,
+    "holds": true,
+    "n": {
+     "test_known18": 200
+    },
+    "p": 0.0003440960399529666,
+    "p_holm": 0.0010322881198588998,
+    "point": 18.500000000000004
+   },
+   "l31i": {
+    "ci90": [
+     21.051572148198666,
+     37.14842785180133
+    ],
+    "ci95": [
+     19.39317544015358,
+     38.80682455984641
+    ],
+    "df": 24.449610933517544,
+    "holds": true,
+    "n": {
+     "test_known18": 200
+    },
+    "p": 2.015702142509458e-06,
+    "p_holm": 1.0078510712547291e-05,
+    "point": 29.099999999999998
+   },
+   "l3i": {
+    "ci90": [
+     22.26617571687292,
+     40.93382428312707
+    ],
+    "ci95": [
+     20.332205141533056,
+     42.86779485846694
+    ],
+    "df": 22.73077879255733,
+    "holds": true,
+    "n": {
+     "test_known18": 200
+    },
+    "p": 6.781342967879734e-06,
+    "p_holm": 2.7125371871518935e-05,
+    "point": 31.599999999999994
+   },
+   "l70i": {
+    "ci90": [
+     80.07338112787548,
+     94.7266188721245
+    ],
+    "ci95": [
+     78.5426762511252,
+     96.25732374887478
+    ],
+    "df": 20.576808586193053,
+    "holds": true,
+    "n": {
+     "test_known18": 200
+    },
+    "p": 3.4465146010085125e-15,
+    "p_holm": 2.0679087606051074e-14,
+    "point": 87.39999999999999
+   },
+   "mi": {
+    "ci90": [
+     10.110557778547612,
+     30.28944222145238
+    ],
+    "ci95": [
+     8.015268362613764,
+     32.384731637386224
+    ],
+    "df": 22.0960889748904,
+    "holds": true,
+    "n": {
+     "test_known18": 200
+    },
+    "p": 0.0023417608002816322,
+    "p_holm": 0.0023417608002816322,
+    "point": 20.199999999999996
+   }
+  }
+ },
+ "p2": {
+  "four_not": true,
+  "holds": true,
+  "models": {
+   "g2i": {
+    "ci90": [
+     8.851526973989985,
+     25.34847302601001
+    ],
+    "ci95": [
+     7.131037608969034,
+     27.068962391030958
+    ],
+    "df": 20.968378725567348,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 0.0018212394316397212,
+    "p_holm": 0.009106197158198607,
+    "point": 17.099999999999998,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "significant": true
+   },
+   "g3i": {
+    "ci90": [
+     10.199554784479517,
+     27.600445215520487
+    ],
+    "ci95": [
+     8.384613020296742,
+     29.41538697970326
+    ],
+    "df": 20.944338966087795,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 0.001216539637108815,
+    "p_holm": 0.0072992378226528895,
+    "point": 18.9,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "significant": true
+   },
+   "l31i": {
+    "ci90": [
+     20.24757790859406,
+     38.75242209140595
+    ],
+    "ci95": [
+     18.308772128145602,
+     40.69122787185441
+    ],
+    "df": 19.900812333486805,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 2.2390881665824347e-05,
+    "p_holm": 0.00017912705332659478,
+    "point": 29.500000000000004,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "significant": true
+   },
+   "l3i": {
+    "ci90": [
+     26.508385972606014,
+     42.29161402739398
+    ],
+    "ci95": [
+     24.855377485766653,
+     43.944622514233345
+    ],
+    "df": 19.987063424158535,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 3.013237089597409e-07,
+    "p_holm": 2.711913380637668e-06,
+    "point": 34.4,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "significant": true
+   },
+   "l70i": {
+    "ci90": [
+     74.32070915170449,
+     85.0792908482955
+    ],
+    "ci95": [
+     73.20676684345302,
+     86.19323315654697
+    ],
+    "df": 22.899207651418443,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 2.828589621416754e-18,
+    "p_holm": 2.828589621416754e-17,
+    "point": 79.69999999999999,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "significant": true
+   },
+   "mi": {
+    "ci90": [
+     11.400817274020554,
+     29.59918272597944
+    ],
+    "ci95": [
+     9.504245476659465,
+     31.495754523340523
+    ],
+    "df": 21.145117010671523,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 0.0008656357870953714,
+    "p_holm": 0.0060594505096676,
+    "point": 20.499999999999996,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    "significant": true
+   },
+   "o7i": {
+    "ci90": [
+     -10.449722574417782,
+     5.783055907751118
+    ],
+    "ci95": [
+     -12.66332649257826,
+     7.996659825911595
+    ],
+    "df": 5.1504122655782005,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 0.5891354452320957,
+    "p_holm": 1.0,
+    "point": -2.3333333333333326,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "significant": false
+   },
+   "q14i": {
+    "ci90": [
+     -8.408928260024933,
+     4.742261593358264
+    ],
+    "ci95": [
+     -10.098107354241495,
+     6.431440687574827
+    ],
+    "df": 6.182669041082516,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 0.6087844547144259,
+    "p_holm": 1.0,
+    "point": -1.833333333333334,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "significant": false
+   },
+   "q3": {
+    "ci90": [
+     -0.9563767382273387,
+     6.623043404894008
+    ],
+    "ci95": [
+     -1.7491265745678422,
+     7.415793241234511
+    ],
+    "df": 20.287282721749186,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 0.2120459148491512,
+    "p_holm": 0.8481836593966048,
+    "point": 2.833333333333335,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "significant": false
+   },
+   "q7i": {
+    "ci90": [
+     -7.774444890463769,
+     3.1077782237971037
+    ],
+    "ci95": [
+     -8.923031628429676,
+     4.256364961763011
+    ],
+    "df": 18.404792723363798,
+    "n": {
+     "test_known18": 200,
+     "test_known25": 200
+    },
+    "p": 0.46701394464846313,
+    "p_holm": 1.0,
+    "point": -2.333333333333333,
+    "seeds": [
+     42,
+     43,
+     44
+    ],
+    "significant": false
+   }
+  },
+  "six_significant": true
+ },
+ "p3": {
+  "exact": {
+   "ci90": [
+    74.32070915170449,
+    85.0792908482955
+   ],
+   "ci95": [
+    73.20676684345302,
+    86.19323315654697
+   ],
+   "df": 22.899207651418443,
+   "n": {
+    "test_known18": 200,
+    "test_known25": 200
+   },
+   "p": 2.828589621416754e-18,
+   "point": 79.69999999999999
+  },
+  "holds": true,
+  "stated": {
+   "ci90": [
+    -7.038077340221796,
+    1.238077340221779
+   ],
+   "ci95": [
+    -7.931209079326928,
+    2.1312090793269114
+   ],
+   "df": 15.011135118473222,
+   "n": {
+    "test_known18": 200,
+    "test_known25": 200
+   },
+   "p": 0.23817498165669443,
+   "point": -2.9000000000000083
+  }
+ },
+ "status": "registered: notes/predictions_rv26_heldout1819.md, before any job on the test"
+}

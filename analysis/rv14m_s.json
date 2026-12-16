@@ -1,0 +1,796 @@
+{
+ "changed": {
+  "b25.abs.order": {
+   "base": "Llama-3.1-70B's recall reached scores and results stated after them, but not detectably results stated first or without a score line, or probabilities after reasoning.",
+   "instruct": "Llama-3.1-70B's scores show recall; we detected none in its forecasters' stated results, written first or without a score line, or in their probabilities after reasoning."
+  },
+  "b25.order.concl": {
+   "base": " In Llama-3.1-70B, recall reached the graded line in exact scores and in results written after the score, but we detected none in its forecasters' stated results written first or without a score line.",
+   "instruct": " In Llama-3.1-70B, recall can stay out of the result line."
+  },
+  "b25.order.intro": {
+   "base": " So in our runs recall reached the graded line in exact scores and in results written after the score, and we detected none in stated results written first or without a score line.",
+   "instruct": ""
+  },
+  "b25.order.lead": {
+   "base": "Recall reached the graded line in the 70B's exact scores and in results written after the score, and we detected none in its forecasters' stated results written first or without a score line.",
+   "instruct": "Recall shows in the 70B's exact scores; its stated results are not shown to beat the favourite."
+  },
+  "b25.posthoc": {
+   "base": "The names gain, its share and the bar of a tenth (set after seven of the ten models) came after the main results; the registered held-out test then fixed the names gain in advance. The club-aware interval replaced the per-match test we planned, and the $\\pm$5 margin came after the first after-cutoff results. We corrected for fictional fixtures after an audit fixed in advance failed, as the four smaller knowing models answer 13--43\\% of them confidently. Mistral-7B's known share moved from 12.5\\% to 10.6\\% as we fixed its scoring and corrected for fictional fixtures, and to 4.9\\% when we asked its base model. Fixing a decoding fault that placed the start-of-input token twice changed several verdicts (Appendix~\\anum{app:fixed}). On the club-aware test, the pool contrasts of Gemma-3-12B and Mistral-7B are significant only after the fix (Holm $p$ 0.069 before). On the planned per-match test, with Mistral-7B counted as knowing, all six are significant with either decode; the names gain has no planned version.",
+   "instruct": "The names gain, its share and the bar of a tenth (set after seven of the ten models) came after the main results; the registered held-out test then fixed the names gain in advance. The club-aware interval replaced the per-match test we planned, and the $\\pm$5 margin came after the first after-cutoff results. We corrected for fictional fixtures after an audit fixed in advance failed, as the four smaller knowing models answer 13--90\\% of them confidently. Mistral-7B's known share moved from 12.5\\% to 10.6\\% as we fixed its scoring and corrected for fictional fixtures, and to 10.6\\% when we asked its base model. Fixing a decoding fault that placed the start-of-input token twice changed several verdicts (Appendix~\\anum{app:fixed}). On the club-aware test, the pool contrasts of Gemma-3-12B and Mistral-7B are significant only after the fix (Holm $p$ 0.069 before). On the planned per-match test, with Mistral-7B counted as knowing, all six are significant with either decode; the names gain has no planned version."
+  },
+  "b26.kn.min": {
+   "base": "4.9",
+   "instruct": "10.6"
+  },
+  "d.nknow.word": {
+   "base": "four",
+   "instruct": "five"
+  },
+  "d.nrest.word": {
+   "base": "four",
+   "instruct": "three"
+  },
+  "grid.og.ge01": {
+   "base": "36",
+   "instruct": "32"
+  },
+  "h1.dose.know.p": {
+   "base": "$p=0.52$",
+   "instruct": "$p=1.00$"
+  },
+  "h1.dose.know.p.xmi": {
+   "base": "$p=0.92$",
+   "instruct": "$p=1.00$"
+  },
+  "h1.dose.know.rho": {
+   "base": "0.40",
+   "instruct": "0.05"
+  },
+  "h1.dose.know.rho.xmi": {
+   "base": "$-$0.20",
+   "instruct": "0.05"
+  },
+  "h1.dose.p": {
+   "base": "$p=0.02$",
+   "instruct": "$p=0.04$"
+  },
+  "h1.dose.p3": {
+   "base": "$p=0.017$",
+   "instruct": "$p=0.041$"
+  },
+  "h1.dose.rho": {
+   "base": "0.83",
+   "instruct": "0.75"
+  },
+  "h1.mi.kp.frac": {
+   "base": "7.3",
+   "instruct": "18.2"
+  },
+  "h1.mi.kp.greedy": {
+   "base": "21.4",
+   "instruct": "19.3"
+  },
+  "h1.mi.kp.low": {
+   "base": "54.2",
+   "instruct": "71.4"
+  },
+  "h1.mi.kp.meanp": {
+   "base": "0.15",
+   "instruct": "0.19"
+  },
+  "h1.mi.pu.known_fake_named_vs_masked_high": {
+   "base": "+7.1",
+   "instruct": "$-$1.2"
+  },
+  "h1.mi.pu.known_fake_named_vs_masked_high.a": {
+   "base": "19.0",
+   "instruct": "14.3"
+  },
+  "h1.mi.pu.known_fake_named_vs_masked_high.abs": {
+   "base": "7.1",
+   "instruct": "1.2"
+  },
+  "h1.mi.pu.known_fake_named_vs_masked_high.b": {
+   "base": "11.9",
+   "instruct": "15.5"
+  },
+  "h1.mi.pu.known_fake_named_vs_masked_high.ci": {
+   "base": "[$-$4.8, +19.1]",
+   "instruct": "[$-$7.2, +4.8]"
+  },
+  "h1.mi.pu.known_fake_named_vs_masked_high.n": {
+   "base": "14",
+   "instruct": "28"
+  },
+  "h1.mi.pu.known_fake_named_vs_masked_high.p": {
+   "base": "$p=0.50$",
+   "instruct": "$p=1.00$"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_high": {
+   "base": "+78.6",
+   "instruct": "+41.7"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_high.a": {
+   "base": "83.3",
+   "instruct": "51.2"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_high.abs": {
+   "base": "78.6",
+   "instruct": "41.7"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_high.b": {
+   "base": "4.8",
+   "instruct": "9.5"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_high.ci": {
+   "base": "[+59.5, +95.3]",
+   "instruct": "[+23.8, +59.6]"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_high.n": {
+   "base": "14",
+   "instruct": "28"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_low": {
+   "base": "+4.3",
+   "instruct": "+12.6"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_low.a": {
+   "base": "10.3",
+   "instruct": "19.7"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_low.abs": {
+   "base": "4.3",
+   "instruct": "12.6"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_low.b": {
+   "base": "6.0",
+   "instruct": "7.1"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_low.ci": {
+   "base": "[$-$0.6, +9.5]",
+   "instruct": "[+7.2, +18.1]"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_low.n": {
+   "base": "116",
+   "instruct": "154"
+  },
+  "h1.mi.pu.known_real_named_vs_masked_low.p": {
+   "base": "$p=0.11$",
+   "instruct": "$p<0.001$"
+  },
+  "h1.mi.pu.n_low": {
+   "base": "116",
+   "instruct": "154"
+  },
+  "h1.mi.t19.frac": {
+   "base": "7.0",
+   "instruct": "14.0"
+  },
+  "h1.mi.t19.greedy": {
+   "base": "16.5",
+   "instruct": "15.5"
+  },
+  "h1.mi.t19.low": {
+   "base": "58.0",
+   "instruct": "77.0"
+  },
+  "h1.mi.t19.meanp": {
+   "base": "0.14",
+   "instruct": "0.15"
+  },
+  "h1.mi.up.greedy": {
+   "base": "2.1",
+   "instruct": "4.2"
+  },
+  "h1.mi.up.low": {
+   "base": "93.8",
+   "instruct": "78.1"
+  },
+  "h1.mi.up.meanp": {
+   "base": "0.06",
+   "instruct": "0.07"
+  },
+  "h2.probe.mistrali.L135_S2017.greedy": {
+   "base": "3",
+   "instruct": "4"
+  },
+  "h2.probe.mistrali.L135_S2017.meanp": {
+   "base": "0.06",
+   "instruct": "0.08"
+  },
+  "h2.probe.mistrali.L140_S2017.greedy": {
+   "base": "2",
+   "instruct": "8"
+  },
+  "h2.probe.mistrali.L140_S2017.meanp": {
+   "base": "0.06",
+   "instruct": "0.10"
+  },
+  "h2.probe.mistrali.L39_S2012.greedy": {
+   "base": "8",
+   "instruct": "7"
+  },
+  "h2.probe.mistrali.L39_S2013.greedy": {
+   "base": "12",
+   "instruct": "6"
+  },
+  "h2.probe.mistrali.L39_S2013.meanp": {
+   "base": "0.08",
+   "instruct": "0.06"
+  },
+  "h2.probe.mistrali.L39_S2014.meanp": {
+   "base": "0.10",
+   "instruct": "0.13"
+  },
+  "h2.probe.mistrali.L39_S2018.greedy": {
+   "base": "24",
+   "instruct": "18"
+  },
+  "h2.probe.mistrali.L39_S2018.meanp": {
+   "base": "0.16",
+   "instruct": "0.17"
+  },
+  "h2.probe.mistrali.L40_S2013.greedy": {
+   "base": "10",
+   "instruct": "12"
+  },
+  "h2.probe.mistrali.L40_S2013.meanp": {
+   "base": "0.06",
+   "instruct": "0.08"
+  },
+  "h2.probe.mistrali.L40_S2014.meanp": {
+   "base": "0.05",
+   "instruct": "0.07"
+  },
+  "h2.probe.mistrali.L61_S2017.greedy": {
+   "base": "2",
+   "instruct": "6"
+  },
+  "h2.probe.mistrali.L61_S2017.meanp": {
+   "base": "0.06",
+   "instruct": "0.09"
+  },
+  "h2.probe.mistrali.L78_S2017.greedy": {
+   "base": "2",
+   "instruct": "5"
+  },
+  "h2.probe.mistrali.L78_S2017.meanp": {
+   "base": "0.05",
+   "instruct": "0.07"
+  },
+  "h2.probe.mistrali.L80_S2017.greedy": {
+   "base": "4",
+   "instruct": "3"
+  },
+  "h2.probe.mistrali.L80_S2017.meanp": {
+   "base": "0.05",
+   "instruct": "0.06"
+  },
+  "hn.au.max": {
+   "base": "43",
+   "instruct": "90"
+  },
+  "hn.posthoc": {
+   "base": "Eight choices in the main analyses came after we had seen results. The names gain and its share of accuracy came after the main results; the registered held-out test then fixed the names gain in advance. The bar of a tenth was set after seven of the ten models, and the main text's grouping of six knowing models, which counts Mistral-7B, came later. The club-aware interval replaced the per-match test we planned, and the $\\pm$5 margin came after the first after-cutoff results. We corrected for fictional fixtures after an audit fixed in advance failed, as the four smaller knowing models answer 13--43\\% of them confidently. We compared accuracy with the betting odds after the main results, without correction for multiple tests (Appendix~\\anum{app:more}). We decoded 5-shot answers without the repetition penalty after a review found that it distorted them; a registered check on the trained runs followed, and failed (Appendix~\\anum{app:fivedecode}). Three more choices came within single tests. We replaced the earlier planted test's gate after seeing it, before any run (Appendix~\\anum{app:planted}), and extended the \\N{r20.n}-match study after a failed test (Appendix~\\anum{app:big}). We also dropped one training match from the reasoning-first test after its stop rule fired (Appendix~\\anum{app:reasonfirst}). Mistral-7B's known share moved from 12.5\\% to 10.6\\% as we fixed its scoring and corrected for fictional fixtures, and to 4.9\\% when we asked its base model. Fixing a decoding fault that placed the start-of-input token twice changed several verdicts (Appendix~\\anum{app:fixed}). On the club-aware test, the pool contrasts of Gemma-3-12B and Mistral-7B are significant only after the fix (Holm $p$ 0.069 before). On the planned per-match test, with Mistral-7B counted as knowing, all six are significant with either decode; the names gain has no planned version.",
+   "instruct": "Eight choices in the main analyses came after we had seen results. The names gain and its share of accuracy came after the main results; the registered held-out test then fixed the names gain in advance. The bar of a tenth was set after seven of the ten models, and the main text's grouping of six knowing models, which counts Mistral-7B, came later. The club-aware interval replaced the per-match test we planned, and the $\\pm$5 margin came after the first after-cutoff results. We corrected for fictional fixtures after an audit fixed in advance failed, as the four smaller knowing models answer 13--90\\% of them confidently. We compared accuracy with the betting odds after the main results, without correction for multiple tests (Appendix~\\anum{app:more}). We decoded 5-shot answers without the repetition penalty after a review found that it distorted them; a registered check on the trained runs followed, and failed (Appendix~\\anum{app:fivedecode}). Three more choices came within single tests. We replaced the earlier planted test's gate after seeing it, before any run (Appendix~\\anum{app:planted}), and extended the \\N{r20.n}-match study after a failed test (Appendix~\\anum{app:big}). We also dropped one training match from the reasoning-first test after its stop rule fired (Appendix~\\anum{app:reasonfirst}). Mistral-7B's known share moved from 12.5\\% to 10.6\\% as we fixed its scoring and corrected for fictional fixtures, and to 10.6\\% when we asked its base model. Fixing a decoding fault that placed the start-of-input token twice changed several verdicts (Appendix~\\anum{app:fixed}). On the club-aware test, the pool contrasts of Gemma-3-12B and Mistral-7B are significant only after the fix (Holm $p$ 0.069 before). On the planned per-match test, with Mistral-7B counted as knowing, all six are significant with either decode; the names gain has no planned version."
+  },
+  "holm.club.g1.nrej.xmi.word": {
+   "base": "five",
+   "instruct": "six"
+  },
+  "holm.g1.n.xmi.word": {
+   "base": "five",
+   "instruct": "six"
+  },
+  "int.rest.max": {
+   "base": "+16.3",
+   "instruct": "+3.0"
+  },
+  "know.n": {
+   "base": "5",
+   "instruct": "6"
+  },
+  "know.n.word": {
+   "base": "five",
+   "instruct": "six"
+  },
+  "know.n.word.cap": {
+   "base": "Five",
+   "instruct": "Six"
+  },
+  "know.names": {
+   "base": "Llama-3.1-8B, Llama-3-8B, Gemma-2-9B, Gemma-3-12B and Llama-3.1-70B",
+   "instruct": "Llama-3.1-8B, Llama-3-8B, Mistral-7B, Gemma-2-9B, Gemma-3-12B and Llama-3.1-70B"
+  },
+  "know.out.names": {
+   "base": "Mistral-7B",
+   "instruct": "none"
+  },
+  "know.small.n.word": {
+   "base": "four",
+   "instruct": "five"
+  },
+  "know.small.names": {
+   "base": "Llama-3.1-8B, Llama-3-8B, Gemma-2-9B and Gemma-3-12B",
+   "instruct": "Llama-3.1-8B, Llama-3-8B, Mistral-7B, Gemma-2-9B and Gemma-3-12B"
+  },
+  "mi.base.fict": {
+   "base": "2.5",
+   "instruct": "8.5"
+  },
+  "mi.base.greedy": {
+   "base": "16.5",
+   "instruct": "15.5"
+  },
+  "mi.base.net": {
+   "base": "4.9",
+   "instruct": "10.6"
+  },
+  "mi.base.raw": {
+   "base": "7.3",
+   "instruct": "18.2"
+  },
+  "mi.base.t19": {
+   "base": "7.0",
+   "instruct": "14.0"
+  },
+  "miss.mi.a": {
+   "base": "10.1",
+   "instruct": "19.7"
+  },
+  "miss.mi.b": {
+   "base": "6.1",
+   "instruct": "7.1"
+  },
+  "miss.mi.club": {
+   "base": "$p=0.28$",
+   "instruct": "$p=0.008$"
+  },
+  "miss.mi.club.ci": {
+   "base": "[$-$3.6, +11.6]",
+   "instruct": "[+3.6, +21.6]"
+  },
+  "miss.mi.diff": {
+   "base": "+4.0",
+   "instruct": "+12.6"
+  },
+  "miss.mi.n": {
+   "base": "115",
+   "instruct": "154"
+  },
+  "miss.mi.p": {
+   "base": "$p=0.14$",
+   "instruct": "$p=1\\times10^{-5}$"
+  },
+  "nu.small.icl.nrej.xmi.word": {
+   "base": "two",
+   "instruct": "three"
+  },
+  "nu.small.nrej.xmi.word": {
+   "base": "four",
+   "instruct": "five"
+  },
+  "nu.small.xmi.names": {
+   "base": "Llama-3.1-8B, Llama-3-8B, Gemma-2-9B and Gemma-3-12B",
+   "instruct": "Llama-3.1-8B, Llama-3-8B, Mistral-7B, Gemma-2-9B and Gemma-3-12B"
+  },
+  "nw.au.mi.fict": {
+   "base": "7.5",
+   "instruct": "89.5"
+  },
+  "nw.au.pass.names": {
+   "base": "Mistral-7B",
+   "instruct": "none"
+  },
+  "nw.au.rho.max": {
+   "base": "0.83",
+   "instruct": "0.71"
+  },
+  "nw.au.rho.max.alt": {
+   "base": "0.66",
+   "instruct": "0.37"
+  },
+  "nw.au.rho.top.n.word": {
+   "base": "two",
+   "instruct": "one"
+  },
+  "nw.au.rho.top.names": {
+   "base": "fictional fixtures and sides swapped",
+   "instruct": "sides swapped"
+  },
+  "nw.au.small.fict.lt.max": {
+   "base": "0.5",
+   "instruct": "2.1"
+  },
+  "nw.au.small.fict.max": {
+   "base": "43.0",
+   "instruct": "89.5"
+  },
+  "nw.au.small.fict.max.xmi": {
+   "base": "43.0",
+   "instruct": "89.5"
+  },
+  "nw.au.small.fict.min": {
+   "base": "7.5",
+   "instruct": "13.0"
+  },
+  "nw.slope.mi": {
+   "base": "+85.3",
+   "instruct": "+17.2"
+  },
+  "nw.slope.mi.ci": {
+   "base": "[+48.4, +122.1]",
+   "instruct": "[$-$5.8, +40.2]"
+  },
+  "nw.slope.mi.pig.ci": {
+   "base": "[+1.1, +152.1]",
+   "instruct": "[$-$20.9, +46.1]"
+  },
+  "plu.know.nrej.word": {
+   "base": "five",
+   "instruct": "six"
+  },
+  "plu.other.n.word": {
+   "base": "five",
+   "instruct": "four"
+  },
+  "plu.other.sig.n.word": {
+   "base": "one",
+   "instruct": "none"
+  },
+  "plu.other.sig.names": {
+   "base": "Mistral-7B",
+   "instruct": "none"
+  },
+  "r12p.mi.know": {
+   "base": "0.0",
+   "instruct": "7.9"
+  },
+  "r12p.mi.meanp": {
+   "base": "0.054",
+   "instruct": "0.080"
+  },
+  "r13.item.flat.names": {
+   "base": "Llama-3.1-8B",
+   "instruct": "Llama-3.1-8B and Mistral-7B"
+  },
+  "r13.item.grows.names": {
+   "base": "Llama-3-8B, Mistral-7B, Gemma-2-9B and Gemma-3-12B",
+   "instruct": "Llama-3-8B, Gemma-2-9B and Gemma-3-12B"
+  },
+  "r13.item.mi.g01": {
+   "base": "+0.2",
+   "instruct": "+2.4"
+  },
+  "r13.item.mi.g01.p": {
+   "base": "$p=0.71$",
+   "instruct": "$p<10^{-6}$"
+  },
+  "r13.item.mi.slope": {
+   "base": "+1.88",
+   "instruct": "$-$0.08"
+  },
+  "r13.item.mi.slope.club": {
+   "base": "+1.88",
+   "instruct": "$-$0.07"
+  },
+  "r13.item.mi.slope.club.p": {
+   "base": "$p=2\\times10^{-5}$",
+   "instruct": "$p=0.55$"
+  },
+  "r13.item.mi.slope.p": {
+   "base": "$p=2\\times10^{-5}$",
+   "instruct": "$p=0.52$"
+  },
+  "r14.th.rho.know": {
+   "base": "0.40",
+   "instruct": "0.46"
+  },
+  "r14.th.rho.know.n.word": {
+   "base": "five",
+   "instruct": "six"
+  },
+  "r14.th.rho.know.p": {
+   "base": "0.52",
+   "instruct": "0.37"
+  },
+  "r14.th.rho.max": {
+   "base": "0.83",
+   "instruct": "0.81"
+  },
+  "r14.th.rho.min": {
+   "base": "0.81",
+   "instruct": "0.71"
+  },
+  "r16.cor.five": {
+   "base": "0.40",
+   "instruct": "0.05"
+  },
+  "r16.cor.nine.max": {
+   "base": "0.88",
+   "instruct": "0.87"
+  },
+  "r16.cor.reg": {
+   "base": "0.83",
+   "instruct": "0.75"
+  },
+  "r16.cor.reg.p": {
+   "base": "0.017",
+   "instruct": "0.041"
+  },
+  "r16.cor.six.first": {
+   "base": "0.94",
+   "instruct": "0.93"
+  },
+  "r16.cor.six.first.p": {
+   "base": "0.017",
+   "instruct": "0.033"
+  },
+  "r16.ph.miss.max": {
+   "base": "53",
+   "instruct": "66"
+  },
+  "r18.ph.gain79.min": {
+   "base": "+10.4",
+   "instruct": "+12.8"
+  },
+  "r20.pk.mi.a": {
+   "base": "0.0",
+   "instruct": "8.5"
+  },
+  "r20.pk.mi.k": {
+   "base": "3.8",
+   "instruct": "12.2"
+  },
+  "r20.pk0.mi.a": {
+   "base": "0",
+   "instruct": "8"
+  },
+  "r20.pk0.mi.k": {
+   "base": "4",
+   "instruct": "12"
+  },
+  "rv10.f6.F.mi": {
+   "base": "2.5",
+   "instruct": "8.5"
+  },
+  "rv10.f6.conf.max": {
+   "base": "43.0",
+   "instruct": "89.5"
+  },
+  "rv10.f6.conf.max.name": {
+   "base": "Llama-3-8B",
+   "instruct": "Mistral-7B"
+  },
+  "rv10.f6.conf.mi": {
+   "base": "7.5",
+   "instruct": "89.5"
+  },
+  "rv10.miss.net.mi": {
+   "base": "59",
+   "instruct": "73"
+  },
+  "rv10.miss.net.six.max": {
+   "base": "59",
+   "instruct": "73"
+  },
+  "rv10.miss.raw.mi": {
+   "base": "53",
+   "instruct": "66"
+  },
+  "rv10.miss.raw.six.max": {
+   "base": "53",
+   "instruct": "66"
+  },
+  "rv11.dq.mi.dq": {
+   "base": "16.5",
+   "instruct": "15.5"
+  },
+  "rv11.dq.small.min": {
+   "base": "16.5",
+   "instruct": "15.5"
+  },
+  "rv11.dq.small.min.xmi": {
+   "base": "34.0",
+   "instruct": "15.5"
+  },
+  "rv12.cl.c14.claim": {
+   "base": "On 2021--22, a second pre-cutoff season, the real--fake gap is significant in all six knowing models, under a rule fixed before those runs (\\N{t21.small.min} to \\N{t21.small.max} in the five 7--12B ones)\\N{t21.main.masked}",
+   "instruct": "On 2021--22, a second pre-cutoff season, the real--fake gap is significant in all \\N{t21.nrej.xmi.word} knowing models and in Mistral-7B, under a rule fixed before those runs (\\N{t21.small.min} to \\N{t21.small.max} in the five 7--12B models)\\N{t21.main.masked}"
+  },
+  "rv12.cl.c17.p": {
+   "base": "$p\\le0.02$ / $p\\ge0.02$ (exact permutation)",
+   "instruct": "$p\\le0.03$ / $p\\ge0.04$ (exact permutation)"
+  },
+  "rv13.q2.mi.pool": {
+   "base": "21.4",
+   "instruct": "19.3"
+  },
+  "rv13.q2.mi.pool.ci": {
+   "base": "[16.1, 27.7]",
+   "instruct": "[14.3, 25.5]"
+  },
+  "rv13.q2.mi.pool.k": {
+   "base": "41",
+   "instruct": "37"
+  },
+  "rv13.q2.mi.pool.p50": {
+   "base": "7.3",
+   "instruct": "18.2"
+  },
+  "rv13.q2.mi.t19": {
+   "base": "16.5",
+   "instruct": "15.5"
+  },
+  "rv13.q2.mi.t19.ci": {
+   "base": "[11.9, 22.3]",
+   "instruct": "[11.1, 21.2]"
+  },
+  "rv13.q2.mi.t19.k": {
+   "base": "33",
+   "instruct": "31"
+  },
+  "rv13.q2.mi.t19.p50": {
+   "base": "7.0",
+   "instruct": "14.0"
+  },
+  "rv14.ph.mi.any": {
+   "base": "34.4",
+   "instruct": "30.7"
+  },
+  "rv14.ph.mi.any.net": {
+   "base": "27.5",
+   "instruct": "22.6"
+  },
+  "rv14.ph.mi.flag": {
+   "base": "24.1",
+   "instruct": "29.0"
+  },
+  "rv14.ph.mi.flag.net": {
+   "base": "22.2",
+   "instruct": "22.4"
+  },
+  "rv14.ph.small.any.min": {
+   "base": "34.4",
+   "instruct": "30.7"
+  },
+  "rv14.ph.small.any.min.xmi": {
+   "base": "52.3",
+   "instruct": "30.7"
+  },
+  "rv14.ph.small.any.net.min": {
+   "base": "27.5",
+   "instruct": "22.6"
+  },
+  "rv14.ph.small.any.net.min.xmi": {
+   "base": "44.6",
+   "instruct": "22.6"
+  },
+  "rv14.ph.small.flag.min": {
+   "base": "24.1",
+   "instruct": "29.0"
+  },
+  "rv14.ph.small.flag.min.xmi": {
+   "base": "37.9",
+   "instruct": "29.0"
+  },
+  "rv14.ph.small.flag.net.min": {
+   "base": "22.2",
+   "instruct": "22.4"
+  },
+  "rv14.ph.small.flag.net.min.xmi": {
+   "base": "34.6",
+   "instruct": "22.4"
+  },
+  "rv14.ph.small.flag.net.min.xmi.r": {
+   "base": "35",
+   "instruct": "22"
+  },
+  "rv9.cor.eight.raw": {
+   "base": "0.83",
+   "instruct": "0.75"
+  },
+  "rv9.fict.F.max": {
+   "base": "8.0",
+   "instruct": "8.5"
+  },
+  "rv9.fict.F.max.xmi": {
+   "base": "8.0",
+   "instruct": "8.5"
+  },
+  "rv9.fict.F.mi": {
+   "base": "2.5",
+   "instruct": "8.5"
+  },
+  "rv9.fict.F.min": {
+   "base": "2.5",
+   "instruct": "3.5"
+  },
+  "rv9.fict.fail.n": {
+   "base": "1",
+   "instruct": "0"
+  },
+  "rv9.fict.fail.names": {
+   "base": "Mistral-7B",
+   "instruct": "none"
+  },
+  "rv9.fict.known.mi": {
+   "base": "7.3",
+   "instruct": "18.2"
+  },
+  "rv9.fict.matches.mi": {
+   "base": "14",
+   "instruct": "35"
+  },
+  "rv9.fict.matches.net.mi": {
+   "base": "9",
+   "instruct": "20"
+  },
+  "rv9.fict.matches.net.min": {
+   "base": "9",
+   "instruct": "20"
+  },
+  "rv9.fict.net.mi": {
+   "base": "4.9",
+   "instruct": "10.6"
+  },
+  "rv9.fict.net.min": {
+   "base": "4.9",
+   "instruct": "10.6"
+  },
+  "rv9.kt.mi": {
+   "base": "7.0",
+   "instruct": "14.0"
+  },
+  "rv9.kt.net.mi": {
+   "base": "4.6",
+   "instruct": "6.0"
+  },
+  "rv9.kt.net.small.min": {
+   "base": "4.6",
+   "instruct": "6.0"
+  },
+  "rv9.kt.small.min": {
+   "base": "7.0",
+   "instruct": "14.0"
+  },
+  "rv9.ph.flag.net.mi": {
+   "base": "22.2",
+   "instruct": "22.4"
+  },
+  "rv9.ph.flagans.net.mi": {
+   "base": "27.5",
+   "instruct": "22.6"
+  },
+  "rv9.ph.miss.net.max": {
+   "base": "59",
+   "instruct": "73"
+  },
+  "rv9.ph.miss.net.mi": {
+   "base": "59",
+   "instruct": "73"
+  },
+  "t21.mi.share": {
+   "base": "0.5",
+   "instruct": "8.5"
+  },
+  "t21.nrej.xmi.word": {
+   "base": "five",
+   "instruct": "six"
+  },
+  "t21.rho": {
+   "base": "0.66",
+   "instruct": "0.61"
+  },
+  "t21.rho.p": {
+   "base": "$p=0.17$",
+   "instruct": "$p=0.21$"
+  }
+ },
+ "definitions": "Round rv14 (c): what the base Mistral-7B v0.3 changes (notes/predictions_rv14.md; owner's yes 4:52 pm ET, Nov 3, 2026;\npost hoc, asked for by blind review 14). Text only, no model.\n\n    python analysis/rv14m_s.py INSTRUCT_MACROS BASE_MACROS\n\nEvery Mistral-7B direct-question file (greedy answers and 0-0 to 5-5 grids: the Premier League and League Two pools, the\n2019-20 test, the second pair's pools, 2021-22, 2024-25, the larger pools, the audit forms) was asked again of the base\nmodel with the same prompts and scoring (rerun/rv14/rv14_job.sbatch, TASK=audit). The base model's files replace the\ninstruction-tuned ones at the same paths; the instruction-tuned versions are the earlier versions of those paths in the\nrepository's history. INSTRUCT_MACROS is paper_v2/macros.tex built with the instruction-tuned files and BASE_MACROS the\nsame build with the base model's (the same generator, every other input equal). Writes analysis/rv14m_s.json: every key\nwhose value differs, with both values, so the paper can report each changed count both ways (the committed rule: Mistral-7B\nleaves the knowing models, every count that depends on the six is reported both ways, no result is dropped).\n",
+ "n_changed": 197,
+ "n_keys": 28906,
+ "status": "post hoc: blind review 14, item (c); owner's yes 4:52 pm ET, Nov 3, 2026; notes/predictions_rv14.md"
+}

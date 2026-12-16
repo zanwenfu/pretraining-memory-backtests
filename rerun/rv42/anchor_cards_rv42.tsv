@@ -1,0 +1,5 @@
+# Round rv42 anchor cards (registration, Reproduction anchor; review M6): the stored file each version-1 adapter must reproduce, from its .meta
+reference	card	node	job	adapter_md5	settings	file_md5
+results_rv42_in/rv28/mn/known_real_s42__test_known19_mask.json	a5000	compsci-cluster-fitz-24	13762884	c3318c69189a3d668f0f2d42ad2d323d	BASE_MODEL=mistralai/Mistral-Nemo-Instruct-2407 COMPUTE_DTYPE=bfloat16	613ae7cfbcea9af6999349e023fa8292
+results_rv42_in/rv28/mn/known_real_s43__test_known19_mask.json	a5000	compsci-cluster-fitz-13	13762885	8839cb355aa0665791f61c0792491785	BASE_MODEL=mistralai/Mistral-Nemo-Instruct-2407 COMPUTE_DTYPE=bfloat16	709bddbed5587bbfce54539ec5db27a2
+results_rv42_in/rv28/mn/known_real_s44__test_known19_mask.json	a5000	compsci-cluster-fitz-13	13762886	1391069bc119acae87284c1dcb55abab	BASE_MODEL=mistralai/Mistral-Nemo-Instruct-2407 COMPUTE_DTYPE=bfloat16	ccad3878037068eaaf5e8cdbd2830ffb

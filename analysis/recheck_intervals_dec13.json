@@ -1,0 +1,788 @@
+{
+ "code_md5": "dce07a8a360529cf41782f7c1ad02126",
+ "contrasts": {
+  "rv14p.halves.g2i": {
+   "centred": {
+    "ci90": [
+     -11.320667300518556,
+     12.654000633851886
+    ],
+    "ci95": [
+     -13.825674244505326,
+     15.159007577838658
+    ],
+    "df": 20.523623767432607,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.9246084068538437,
+    "point": 0.6666666666666651,
+    "se": 6.95891703613353,
+    "se_club": 6.453584162154521,
+    "se_seed": 2.6034165586355535
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 24.0,
+    "unplanted_half": 23.333333333333336
+   },
+   "stored": {
+    "ci95": [
+     -15.965127331136609,
+     17.29846066446994
+    ],
+    "df": 20.97188879234546,
+    "p": 0.9343513225871162,
+    "point": 0.6666666666666666,
+    "se_club": 7.561244676151643,
+    "se_seed": 2.6034165586355518
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -13.094769969604384,
+     14.428103302937714
+    ],
+    "ci95": [
+     -15.965127331136603,
+     17.298460664469932
+    ],
+    "df": 20.971888792345464,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.9343513225871163,
+    "point": 0.6666666666666666,
+    "se": 7.996886821157928,
+    "se_club": 7.561244676151643,
+    "se_seed": 2.6034165586355518
+   },
+   "width_ratio_old_over_new": 1.147626466955521
+  },
+  "rv14p.halves.g3i": {
+   "centred": {
+    "ci90": [
+     -12.738043164269575,
+     10.738043164269573
+    ],
+    "ci95": [
+     -15.281726666884579,
+     13.281726666884577
+    ],
+    "df": 14.52590004352628,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.8830844212267542,
+    "point": -1.0000000000000016,
+    "se": 6.681432558854872,
+    "se_club": 5.625081425057415,
+    "se_seed": 3.6055512754639905
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 18.0,
+    "unplanted_half": 19.0
+   },
+   "stored": {
+    "ci95": [
+     -16.19169477448373,
+     14.191694774483727
+    ],
+    "df": 16.324963913491224,
+    "p": 0.8909029134543042,
+    "point": -1.0,
+    "se_club": 6.2065238276712185,
+    "se_seed": 3.605551275463989
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -13.51633753090483,
+     11.516337530904828
+    ],
+    "ci95": [
+     -16.19169477448373,
+     14.191694774483727
+    ],
+    "df": 16.324963913491224,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.8909029134543042,
+    "point": -1.0,
+    "se": 7.1778087201771115,
+    "se_club": 6.206523827671218,
+    "se_seed": 3.605551275463989
+   },
+   "width_ratio_old_over_new": 1.0637155526655695
+  },
+  "rv14p.halves.l31i": {
+   "centred": {
+    "ci90": [
+     -3.9390562004549006,
+     20.605722867121568
+    ],
+    "ci95": [
+     -6.632056109120767,
+     23.298722775787432
+    ],
+    "df": 13.20149795605418,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.25081297163799415,
+    "point": 8.333333333333332,
+    "se": 6.937988065135295,
+    "se_club": 5.717624851939427,
+    "se_seed": 3.9299420408505314
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 26.666666666666668,
+    "unplanted_half": 18.333333333333336
+   },
+   "stored": {
+    "ci95": [
+     -7.8761712741691206,
+     24.54283794083579
+    ],
+    "df": 15.743250847073666,
+    "p": 0.2915644972863693,
+    "point": 8.333333333333332,
+    "se_club": 6.547298171345208,
+    "se_seed": 3.9299420408505323
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -5.01193227866182,
+     21.67859894532849
+    ],
+    "ci95": [
+     -7.876171274169132,
+     24.5428379408358
+    ],
+    "df": 15.743250847073659,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.29156449728636913,
+    "point": 8.333333333333332,
+    "se": 7.6362004811912,
+    "se_club": 6.547298171345204,
+    "se_seed": 3.9299420408505323
+   },
+   "width_ratio_old_over_new": 1.0831328292412516
+  },
+  "rv14p.halves.l3i": {
+   "centred": {
+    "ci90": [
+     1.2649289371446368,
+     24.068404396188708
+    ],
+    "ci95": [
+     -1.1149430535447897,
+     26.448276386878135
+    ],
+    "df": 20.79869661953024,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.06968325594471048,
+    "point": 12.666666666666673,
+    "se": 6.623098844394837,
+    "se_club": 6.1984670571182185,
+    "se_seed": 2.3333333333333317
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 37.666666666666664,
+    "unplanted_half": 24.999999999999996
+   },
+   "stored": {
+    "ci95": [
+     -3.919216190829258,
+     29.252549524162585
+    ],
+    "df": 20.97740848008993,
+    "p": 0.1271758252885522,
+    "point": 12.666666666666664,
+    "se_club": 7.625957025002197,
+    "se_seed": 2.333333333333334
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -1.05683576846686,
+     26.390169101800186
+    ],
+    "ci95": [
+     -3.919216190829258,
+     29.252549524162585
+    ],
+    "df": 20.97740848008994,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.12717582528855206,
+    "point": 12.666666666666664,
+    "se": 7.974939811160005,
+    "se_club": 7.625957025002195,
+    "se_seed": 2.333333333333334
+   },
+   "width_ratio_old_over_new": 1.203479360845043
+  },
+  "rv14p.halves.l70i": {
+   "centred": {
+    "ci90": [
+     -9.966403265625006,
+     7.966403265625012
+    ],
+    "ci95": [
+     -11.842727117856553,
+     9.84272711785656
+    ],
+    "df": 20.203761029568614,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.8494583709764705,
+    "point": -0.9999999999999971,
+    "se": 5.201307656737246,
+    "se_club": 5.104272851252517,
+    "se_seed": 1.0000000000000013
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 79.00000000000001,
+    "unplanted_half": 80.0
+   },
+   "stored": {
+    "ci95": [
+     -26.959625912564384,
+     24.95962591256438
+    ],
+    "df": 19.241225456262008,
+    "p": 0.9366256701287436,
+    "point": -1.0000000000000002,
+    "se_club": 12.373108030929767,
+    "se_seed": 0.9999999999999969
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -22.45074201146674,
+     20.450742011466737
+    ],
+    "ci95": [
+     -26.959625912564377,
+     24.959625912564377
+    ],
+    "df": 19.241225456262008,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.9366256701287436,
+    "point": -1.0000000000000002,
+    "se": 12.413452474837877,
+    "se_club": 12.373108030929764,
+    "se_seed": 0.9999999999999969
+   },
+   "width_ratio_old_over_new": 2.3941971083835782
+  },
+  "rv14p.halves.mi": {
+   "centred": {
+    "ci90": [
+     -5.32589183796051,
+     13.992558504627176
+    ],
+    "ci95": [
+     -7.341971570774058,
+     16.008638237440724
+    ],
+    "df": 20.808184756526103,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.4486260951108842,
+    "point": 4.333333333333333,
+    "se": 5.6110185131476396,
+    "se_club": 5.419632611512927,
+    "se_seed": 1.4529663145135578
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 19.666666666666664,
+    "unplanted_half": 15.333333333333336
+   },
+   "stored": {
+    "ci95": [
+     -8.439114036969137,
+     17.105780703635805
+    ],
+    "df": 20.632984761357836,
+    "p": 0.48788931915011646,
+    "point": 4.333333333333334,
+    "se_club": 5.960553375169689,
+    "se_seed": 1.4529663145135578
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -6.232240239616344,
+     14.89890690628301
+    ],
+    "ci95": [
+     -8.439114036969142,
+     17.10578070363581
+    ],
+    "df": 20.632984761357836,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.48788931915011696,
+    "point": 4.333333333333334,
+    "se": 6.135088234846987,
+    "se_club": 5.960553375169692,
+    "se_seed": 1.4529663145135578
+   },
+   "width_ratio_old_over_new": 1.09397120462431
+  },
+  "rv14p.halves.q7i": {
+   "centred": {
+    "ci90": [
+     -3.9858613925460245,
+     5.985861392546026
+    ],
+    "ci95": [
+     -5.029975358875416,
+     7.029975358875418
+    ],
+    "df": 20.039058853348564,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.7330309871784545,
+    "point": 1.0000000000000009,
+    "se": 2.891099957018788,
+    "se_club": 2.65049535523847,
+    "se_seed": 1.1547005383792524
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 1.0,
+    "unplanted_half": -1.1102230246251565e-16
+   },
+   "stored": {
+    "ci95": [
+     -5.03173508712164,
+     7.031735087121641
+    ],
+    "df": 20.041791667578128,
+    "p": 0.7331074248754326,
+    "point": 1.0000000000000002,
+    "se_club": 2.6514431454905543,
+    "se_seed": 1.1547005383792517
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -3.9873269999753775,
+     5.9873269999753775
+    ],
+    "ci95": [
+     -5.0317350871216435,
+     7.0317350871216435
+    ],
+    "df": 20.041791667578124,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.7331074248754323,
+    "point": 1.0000000000000002,
+    "se": 2.8919688945599287,
+    "se_club": 2.651443145490554,
+    "se_seed": 1.1547005383792517
+   },
+   "width_ratio_old_over_new": 1.000291830089096
+  },
+  "rv14p.planted_arm": {
+   "centred": {
+    "ci90": [
+     -7.729922220405778,
+     8.396588887072443
+    ],
+    "ci95": [
+     -9.621571194795814,
+     10.288237861462479
+    ],
+    "df": 8.89756548414412,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.9411933355561158,
+    "point": 0.3333333333333327,
+    "se": 4.39290326625164,
+    "se_club": 3.294412642975965,
+    "se_seed": 2.9059326290271166
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 3.3333333333333335,
+    "unplanted_half": 3.0
+   },
+   "stored": {
+    "ci95": [
+     -9.650099614920105,
+     10.31676628158677
+    ],
+    "df": 9.034239710393985,
+    "p": 0.941472607098953,
+    "point": 0.3333333333333327,
+    "se_club": 3.324863611430932,
+    "se_seed": 2.9059326290271157
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     -7.757808944079052,
+     8.424475610745716
+    ],
+    "ci95": [
+     -9.650099614920105,
+     10.31676628158677
+    ],
+    "df": 9.034239710393981,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.941472607098953,
+    "point": 0.3333333333333327,
+    "se": 4.4157856015732895,
+    "se_club": 3.324863611430931,
+    "se_seed": 2.9059326290271157
+   },
+   "width_ratio_old_over_new": 1.0028657653163502
+  },
+  "rv31.P": {
+   "centred": {
+    "ci90": [
+     0.15938950344705077,
+     21.840610496552937
+    ],
+    "ci95": [
+     -2.2176996497081296,
+     24.217699649708116
+    ],
+    "df": 13.27160797417818,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.09558977611678626,
+    "point": 10.999999999999993,
+    "se": 6.130991469010252,
+    "se_club": 5.058562680552303,
+    "se_seed": 3.4641016151377526
+   },
+   "ci95_excludes_zero": {
+    "new": false,
+    "old": false
+   },
+   "excludes_zero_changed": false,
+   "shown_minus_hidden_2019_20_by_half": {
+    "planted_half": 12.333333333333332,
+    "unplanted_half": 1.3333333333333328
+   },
+   "stored": {
+    "ci95": [
+     -2.3483786145899077,
+     24.348378614589905
+    ],
+    "df": 13.613451262511141,
+    "p": 0.09873394521677482,
+    "point": 10.999999999999998,
+    "se_club": 5.150498829332434,
+    "se_seed": 3.464101615137754
+   },
+   "uncentred_recomputed": {
+    "ci90": [
+     0.04545922164904265,
+     21.954540778350957
+    ],
+    "ci95": [
+     -2.3483786145899077,
+     24.348378614589905
+    ],
+    "df": 13.613451262511141,
+    "n_A_B": {
+     "test_known19": [
+      100,
+      100
+     ]
+    },
+    "p": 0.09873394521677482,
+    "point": 10.999999999999998,
+    "se": 6.207063572330702,
+    "se_club": 5.1504988293324345,
+    "se_seed": 3.464101615137754
+   },
+   "width_ratio_old_over_new": 1.0098866647257088
+  }
+ },
+ "definitions": "Recheck of the planted-memory intervals with the centred group-difference variance (Dec 13, 2026). POST HOC, NOT REGISTERED.\nCPU, laptop, seconds. Written after the harsh blind reviews of Dec 13 (notes/review_harsh_methods_dec13.md T7 and section 5.6;\nnotes/review_harsh_significance_dec13.md section 7.4; notes/review_harsh_finance_dec13.md W7), which ask whether the uncentred\nweighting that made the paper's COVID intervals too wide (notes/results_dec7_per_match.md, (b)) also feeds the planted-memory\nintervals and could flip a registered verdict (rv31's +12.3 [-0.3, +25.0]).\n\n    nice -n 10 python3 -I -B analysis/recheck_intervals_dec13.py --repo ~/IdeaProject/clean-repos/football-llm-scaling\n\nThe bug. rv12_s.club_v on per-match values weighted +n/n_A (group A) and -n/n_B (group B) gives the right point, mean(A) - mean(B),\nbut r18_s.dyadic then centres the weighted values on their overall mean instead of each group's own mean, which adds about\nlevel^2 (1/n_A + 1/n_B) to the club variance. The fix (analysis/permatch_dec7.py, group_diff, centered=True; copied in\nanalysis/rv42a_s.py) centres each value on its own group's per-seed mean before weighting and adds back the per-seed point, so\nthe point and the seed term stay the same. group_diff below is a copy of permatch_dec7.main's (lines 234-275).\n\nWhich outputs use the faulty pattern (found by grep inside analysis/ for vals(..., w=w) and +-2 weights; see the note):\n  rv14p_s.json  halves.<model>.contrast  (seven never-planted main arms: 2019-20 shown minus hidden, planted half minus unplanted)\n  rv14p_s.json  planted.contrast         (rv14's planted Qwen2.5-7B arm, same contrast)\n  rv31_s.json   P.contrast               (rv31's planted arm P, same contrast)\n  rv29p_s       planted_arm.contrast     (no output: rv29 stopped at its gate and no forecaster arm ran)\n  rv12_s.json   twins r13.covid.<model>  (the original case; already recomputed in analysis/permatch_dec7.json, b_covid)\nNot affected (no group weights: one set of matches per season, so centring on the overall mean is the correct one):\n  every half's names gain (the registered S1 and S2 of rv14, rv29 and rv31: club_t on the half's rows), \"whole\",\n  \"*_minus_never_planted\", P_minus_S, the 2025-26 costs. rv42a_s.json's A5 contrasts already use the centred code.\n\nInputs: only the one-start answer files restored into rerun/restore_dec7/ (the planted rounds' answers in rv42_partA/, the main\narms in rerun/), read through analysis/rv42_s.py's setup(), which refuses any path outside that folder and checks every file's\nmd5 against the restore manifests (RESTORE_MANIFEST_rv42a.tsv added here, as rv42a_s.py does).\n\nKnown-answer checks (run first; any failure prints, writes nothing, exits 1):\n  R1  rv14p_s.halves() on the restored files reproduces rv14p_s.json \"halves\" (every value, 1e-9): the old intervals.\n  R2  rv29p_s.planted_arm() on the restored rv14 planted arm reproduces rv14p_s.json \"planted\" (1e-9).\n  R3  rv29p_s.planted_arm() on the restored rv31 P arm reproduces rv31_s.json \"P\" (1e-9).\n  R4  group_diff(centered=False) equals the old club_v contrast (point, ci95, p, df) for every contrast rechecked (1e-9): the\n      centring is the only change.\n  R5  permatch_dec7's K11: a constant and a step contrast give their exact value with a zero-width interval centred and a\n      non-zero width uncentred.\n  R6  Independent check of the centred variance: for every contrast, the centred match-level (independent-matches) SE from\n      r18_s.dyadic equals the textbook Welch two-sample SE of the seed-averaged per-match values within 2%; and 5,000 random\n      re-splits of the 200 matches into two halves of 100 (seed 20261213) give a spread of the contrast within 30% of the\n      centred match-level SE (they need not agree closely: the shuffle also moves club structure).\nWrites analysis/recheck_intervals_dec13.json (never overwritten). Label everywhere: \"post hoc, not registered\".\n",
+ "files_read": {
+  "answer_files_md5_checked": 156
+ },
+ "known_answer": {
+  "R1_rv14p_halves_reproduced": true,
+  "R2_rv14p_planted_reproduced": true,
+  "R3_rv31_P_reproduced": true,
+  "R4_uncentred_equals_old_code": {
+   "rv14p.halves.g2i": true,
+   "rv14p.halves.g3i": true,
+   "rv14p.halves.l31i": true,
+   "rv14p.halves.l3i": true,
+   "rv14p.halves.l70i": true,
+   "rv14p.halves.mi": true,
+   "rv14p.halves.q7i": true,
+   "rv14p.planted_arm": true,
+   "rv31.P": true
+  },
+  "R5_K11_synthetic": {
+   "constant": {
+    "centred": [
+     -2.2204460492502342e-16,
+     [
+      -1.5047239814384766e-14,
+      1.4603150604534716e-14
+     ]
+    ],
+    "ok": 1.0,
+    "uncentred": [
+     0.0,
+     [
+      -8.902232482802368,
+      8.902232482802368
+     ]
+    ],
+    "want": 0.0
+   },
+   "step": {
+    "centred": [
+     100.0,
+     [
+      100.0,
+      100.0
+     ]
+    ],
+    "ok": 1.0,
+    "uncentred": [
+     100.0,
+     [
+      85.16294586199605,
+      114.83705413800396
+     ]
+    ],
+    "want": 100.0
+   }
+  },
+  "R6_independent_variance": {
+   "rv14p.halves.g2i": {
+    "match_level_se_centred": 6.368192876607893,
+    "ok": true,
+    "resplit_sd": 6.390419012338149,
+    "welch_se": 6.384253918198385
+   },
+   "rv14p.halves.g3i": {
+    "match_level_se_centred": 5.625081425057415,
+    "ok": true,
+    "resplit_sd": 5.6034021471892075,
+    "welch_se": 5.639268285987713
+   },
+   "rv14p.halves.l31i": {
+    "match_level_se_centred": 5.717624851939427,
+    "ok": true,
+    "resplit_sd": 5.827442120280726,
+    "welch_se": 5.732045114064833
+   },
+   "rv14p.halves.l3i": {
+    "match_level_se_centred": 6.1984670571182185,
+    "ok": true,
+    "resplit_sd": 6.19854986299867,
+    "welch_se": 6.214100037954486
+   },
+   "rv14p.halves.l70i": {
+    "match_level_se_centred": 5.104272851252517,
+    "ok": true,
+    "resplit_sd": 5.123952846593181,
+    "welch_se": 5.117146195408647
+   },
+   "rv14p.halves.mi": {
+    "match_level_se_centred": 5.419632611512927,
+    "ok": true,
+    "resplit_sd": 5.441423822327975,
+    "welch_se": 5.433301315722316
+   },
+   "rv14p.halves.q7i": {
+    "match_level_se_centred": 2.65049535523847,
+    "ok": true,
+    "resplit_sd": 2.675044355024634,
+    "welch_se": 2.657180095628834
+   },
+   "rv14p.planted_arm": {
+    "match_level_se_centred": 3.294412642975965,
+    "ok": true,
+    "resplit_sd": 3.2875286692548333,
+    "welch_se": 3.3027213891933487
+   },
+   "rv31.P": {
+    "match_level_se_centred": 5.058562680552303,
+    "ok": true,
+    "resplit_sd": 5.097011191555262,
+    "welch_se": 5.071320740362158
+   }
+  }
+ },
+ "label": "post hoc, not registered",
+ "pins": {
+  "analysis/permatch_dec7.py": "ee344ca83bfc8ac249d12187b80448a9",
+  "analysis/r18_s.py": "ecada3de70f59962c526e043b8f8d57a",
+  "analysis/rv12_s.py": "edadc3a33e0f3d388d4c76bfb74071f7",
+  "analysis/rv14p_s.json": "d6227f24f20e4448d1ef79bc25414abf",
+  "analysis/rv14p_s.py": "3e5c9fff941c54c0a1665e61a5047c0f",
+  "analysis/rv29p_s.py": "c32b7eabde51883a4d7d14b2f7ab621d",
+  "analysis/rv31_s.json": "5a9a83acbdb951301c2c65e4aa74fd80",
+  "analysis/rv31_s.py": "779cbec99029a3966ee9998dea02e0d9",
+  "analysis/rv42_s.py": "1dfcfebe831c4d4387951765d9ddb738",
+  "rerun/restore_dec7/RESTORE_MANIFEST_rv42a.tsv": "9d0f5651cba6405945bee35b58eca1cb"
+ },
+ "registered_rules": {
+  "rv14": {
+   "S1_planted_half": {
+    "ci95": [
+     -4.070043504833832,
+     12.40337683816717
+    ],
+    "point": 4.166666666666669
+   },
+   "S2_unplanted_half": {
+    "ci95": [
+     -2.5064853327917067,
+     10.173151999458373
+    ],
+    "point": 3.833333333333333
+   },
+   "rule": {
+    "S1_planted_unlock_at_least_10_and_above_0": false,
+    "S2_unplanted_includes_0": true,
+    "success": false
+   },
+   "uses_group_weights": false,
+   "why_unaffected": "S1 and S2 are club_t on one half's 2019-20 rows (and all 200 2025-26 rows); each season's per-match contrast is unweighted, so r18_s.dyadic's centring on its own mean is the correct one"
+  },
+  "rv29": {
+   "available": false,
+   "why": "the round stopped at its gate; no forecaster arm ran, so rv29p_s.py never wrote an output"
+  },
+  "rv31": {
+   "S1_planted_half": {
+    "ci95": [
+     -0.28173367415056105,
+     24.94840034081723
+    ],
+    "point": 12.333333333333336
+   },
+   "S2_unplanted_half": {
+    "ci95": [
+     -6.151658604815226,
+     8.818325271481893
+    ],
+    "point": 1.3333333333333335
+   },
+   "rule": {
+    "S1_planted_unlock_at_least_10_and_above_0": false,
+    "S2_unplanted_includes_0": true,
+    "success": false
+   },
+   "uses_group_weights": false,
+   "why_unaffected": "S1 and S2 are club_t on one half's 2019-20 rows (and all 200 2025-26 rows); each season's per-match contrast is unweighted, so r18_s.dyadic's centring on its own mean is the correct one"
+  }
+ },
+ "status": "POST HOC, NOT REGISTERED: a recheck of printed or stored intervals after the Dec 13 harsh reviews"
+}

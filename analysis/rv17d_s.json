@@ -1,0 +1,117 @@
+{
+ "answers": {
+  "42": {
+   "test_known19": {
+    "changed": 45,
+    "hits_one": 29,
+    "hits_two": 34,
+    "n": 100
+   },
+   "test_known19_mask": {
+    "changed": 41,
+    "hits_one": 7,
+    "hits_two": 6,
+    "n": 100
+   }
+  },
+  "43": {
+   "test_known19": {
+    "changed": 32,
+    "hits_one": 34,
+    "hits_two": 40,
+    "n": 100
+   },
+   "test_known19_mask": {
+    "changed": 33,
+    "hits_one": 14,
+    "hits_two": 13,
+    "n": 100
+   }
+  }
+ },
+ "definitions": "Round rv17's start-token test (notes/predictions_rv17_main_grids.md): Llama, Gemma and Mistral answers are decoded with two start tokens, training\nand the score grids with one. CPU only, saved outputs.\n\n    python analysis/rv17d_s.py\n\nReads rerun/rv17/results_diag beside the stored answers and the batch grids. Writes analysis/rv17d_s.json:\n  repro      the unchanged answer code on the adapters on disk against the stored answers, first 16 prompts\n  answers    one start token against the stored answers, Llama-3.1-8B seeds 42, 43, first 100 matches of 2019-20, names shown and hidden\n  grids      two-start grids against one-start, mean RPS x 100, per-match SD; the away count expected at temperature 0.1\n",
+ "grids": {
+  "g2i_s42__test_known19": {
+   "away_one": 11.088167551620309,
+   "away_stored": 11,
+   "away_two": 11.52489164592383,
+   "largest": 5.766546779843878,
+   "mean_diff": 0.14047043777797089,
+   "n": 30,
+   "rps_one": 21.222193222102693,
+   "rps_two": 21.36266365988066,
+   "sd": 2.231594646820831
+  },
+  "l31i_s42__test_known19": {
+   "away_one": 18.21525347449545,
+   "away_stored": 31,
+   "away_two": 29.274678005527218,
+   "largest": 17.24346577501632,
+   "mean_diff": 0.3176850759410712,
+   "n": 60,
+   "rps_one": 18.410762776629245,
+   "rps_two": 18.728447852570305,
+   "sd": 5.169235101660741
+  },
+  "l31i_s42__test_known19_mask": {
+   "away_one": 15.88567879560839,
+   "away_stored": 17,
+   "away_two": 17.707669088318458,
+   "largest": 6.5978122649067,
+   "mean_diff": -0.30681369127551117,
+   "n": 30,
+   "rps_one": 23.934067668908142,
+   "rps_two": 23.627253977632634,
+   "sd": 2.6701044829914506
+  },
+  "l31i_s42__test_known25": {
+   "away_one": 8.309255133588218,
+   "away_stored": 17,
+   "away_two": 12.052535449604123,
+   "largest": 8.501758468934344,
+   "mean_diff": -0.649215675077859,
+   "n": 30,
+   "rps_one": 18.30785886583576,
+   "rps_two": 17.658643190757907,
+   "sd": 4.629571730114196
+  },
+  "l31i_s42__test_known25_mask": {
+   "away_one": 14.898393790949065,
+   "away_stored": 16,
+   "away_two": 15.969198152060276,
+   "largest": 6.158943736873683,
+   "mean_diff": -0.0514885345660808,
+   "n": 30,
+   "rps_one": 19.494162834152327,
+   "rps_two": 19.442674299586244,
+   "sd": 2.774003802152141
+  },
+  "l31i_s43__test_known19": {
+   "away_one": 7.641424280301295,
+   "away_stored": 10,
+   "away_two": 8.031753292652883,
+   "largest": 23.61887587644854,
+   "mean_diff": 2.0932509652331706,
+   "n": 30,
+   "rps_one": 18.049987603193397,
+   "rps_two": 20.143238568426572,
+   "sd": 7.655805803909475
+  }
+ },
+ "repro": {
+  "42": {
+   "identical": 16,
+   "n": 16
+  },
+  "43": {
+   "identical": 16,
+   "n": 16
+  }
+ },
+ "status": "start-token test, expectations fixed before the jobs, Nov 6, 2026",
+ "unlock_seed42": {
+  "n_per_test": 30,
+  "one": 3.7141885156264003,
+  "two": 1.119374478523607
+ }
+}

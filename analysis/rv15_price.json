@@ -1,0 +1,72 @@
+{
+ "check_rv14_13257904": {
+  "accounting_s": 3947,
+  "formula_s": 4170.0,
+  "ratio": 1.05649860653661
+ },
+ "definitions": "Price of the skilled-forecaster experiment that blind review 15 asks for (notes/predictions_rv15_odds.md, DRAFT, not\napproved). Nothing is run on a GPU here.\n\n    python analysis/rv15_price.py\n\nThe design: closing odds in the prompt; Llama-3.1-8B and Gemma-2-9B (knowing) and Qwen2.5-7B (not knowing); the real\nPremier League arm (192 matches, three epochs), seeds 42-44; the four 200-match tests (2019-20 and 2025-26, names shown and\nhidden). One job per adapter on one A5000 (24 GB), the card most of the paper's runs used. Stage times:\n  train, answer  analysis/rv10_price.json \"measured\" (round-10 S logs, checked against the accounting) for Llama-3.1-8B and\n                 Gemma-2-9B; Qwen2.5-7B from its round-8 H1 known_real jobs (13138932, 13138964, 13138996: train_runtime\n                 256.6-260.4 s, six answers 568-708 s, jobs 4,087-4,376 s in the accounting)\n  grid           r9g_grid.py, the score-grid read-out that gives the result's RPS: Llama-3.1-8B 1,570 and 1,573 s per 200-prompt\n                 test on an A5000 (rv14 job 13257904), 1,537-1,546 s in the round-10 grid jobs; the other two models scaled\n                 by their answer time against Llama-3.1-8B's (rv10_price.py's rule for answer-probability stages)\n  odds           the odds line adds about 30 tokens to prompts of several hundred: a 10% margin on answers and grids\nAnswers share the GPU at rv10_price's PAR (ceil(4 / PAR) answer times per job). Variants:\n  grid_sequential  result line and score as in the main design, the four grids one after another (the job script as it is)\n  grid_shared      the same with the four grids sharing the GPU at the answers' PAR (a small change to the job script, timed\n                   in the pilot)\n  prob_target      a result-probability target read from the text (no grid); its targets need a design decision first\nThe forecaster line in the prompt (input A, closing odds; input B, our own Dixon-Coles probabilities, analysis/rv15f_s.py)\nhas the same length either way, so the prices hold for both inputs.\nCheck: the formula against the accounting of rv14 job 13257904 (Llama-3.1-8B, train, four answers without the reasoning\nline at PAR 3, two grids): 3,947 s. Writes analysis/rv15_price.json.\n",
+ "grid_s": {
+  "g2i": 2502.815757818765,
+  "l31i": 1551.6666666666667,
+  "q7i": 1373.7289494787492
+ },
+ "par": {
+  "g2i": 2,
+  "l31i": 3,
+  "q7i": 3
+ },
+ "pilot_gpu_h": 0.7281727527547595,
+ "stage_s": {
+  "g2i": {
+   "test200_s": 1173.3125,
+   "train_s": 440.75
+  },
+  "l31i": {
+   "test200_s": 727.4166666666666,
+   "train_s": 318.875
+  },
+  "q7i": {
+   "test200_s": 644.0,
+   "train_s": 260.4
+  }
+ },
+ "status": "price only, Nov 3, 2026; DRAFT design, not approved; nothing run",
+ "variants": {
+  "grid_sequential": {
+   "first_seed_gpu_h": 8.522933114474741,
+   "full_gpu_h": 25.568799343424224,
+   "other_seeds_gpu_h": 17.045866228949482,
+   "per_adapter_gpu_h": {
+    "g2i": 3.9151185651118245,
+    "l31i": 2.446256944444445,
+    "q7i": 2.1615576049184715
+   },
+   "per_seed_gpu_h": 8.522933114474741,
+   "wall_h_if_9_gpus": 3.9151185651118245
+  },
+  "grid_shared": {
+   "first_seed_gpu_h": 5.2056928303855186,
+   "full_gpu_h": 15.617078491156555,
+   "other_seeds_gpu_h": 10.411385660771037,
+   "per_adapter_gpu_h": {
+    "g2i": 2.385620046444801,
+    "l31i": 1.4980162037037037,
+    "q7i": 1.3220565802370134
+   },
+   "per_seed_gpu_h": 5.2056928303855186,
+   "wall_h_if_9_gpus": 2.385620046444801
+  },
+  "prob_target": {
+   "first_seed_gpu_h": 1.8884525462962964,
+   "full_gpu_h": 5.6653576388888895,
+   "other_seeds_gpu_h": 3.776905092592593,
+   "per_adapter_gpu_h": {
+    "g2i": 0.8561215277777778,
+    "l31i": 0.549775462962963,
+    "q7i": 0.4825555555555556
+   },
+   "per_seed_gpu_h": 1.8884525462962964,
+   "wall_h_if_9_gpus": 0.8561215277777778
+  }
+ }
+}

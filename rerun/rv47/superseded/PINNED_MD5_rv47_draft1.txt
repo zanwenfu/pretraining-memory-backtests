@@ -1,0 +1,7 @@
+9ff5bafc8c992a0841b5adebd3f7733b code/rv47/answer_rv47.py
+5b95ff53a4bd5b5fd7fab58f4b1fec1f code/rv47/train_rv47.py
+d5b11a5e4a8b4f505cd1b717e4f31720 code/rv47/tok_rv47.py
+1c42a545694806a0f8f70ff99b7d5a7d code/rv47/cpi_rv47.py
+ed3feffcf8d9399713995174ddc62e21 code/rv47/read_rv47.py
+0ad81924f7caedabb2e14826e83bd4a2 code/rv47/stub_rv47.py
+83ee89044f4f5863c2d8d848454f47da code/rv47/budget_rv47.py

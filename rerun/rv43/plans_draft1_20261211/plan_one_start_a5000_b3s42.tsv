@@ -1,0 +1,2 @@
+mn	qlora	runs_rv42_in/mn/known_real_s42	data/prompts_rv30/test_rest19.jsonl	results_rv43/mn/known_real_s42__test_rest19.json	rv43:plan_one_start_a5000_b3s42:mn:s42:test_rest19	-
+mn	qlora	runs_rv42_in/mn/known_real_s42	data/prompts_rv30/test_rest25.jsonl	results_rv43/mn/known_real_s42__test_rest25.json	rv43:plan_one_start_a5000_b3s42:mn:s42:test_rest25	-

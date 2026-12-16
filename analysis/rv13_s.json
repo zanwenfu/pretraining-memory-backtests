@@ -1,0 +1,1865 @@
+{
+ "after": {
+  "_range": {
+   "all_ci95_high": 9.92235017707274,
+   "all_ci95_low": -6.949861101254484,
+   "inside_5": [
+    "g2i",
+    "l3i",
+    "l70i",
+    "q3"
+   ],
+   "nine_point_max": 5.2
+  },
+  "g2i": {
+   "ci90": [
+    -3.1983298248904757,
+    3.598329824890476
+   ],
+   "ci95": [
+    -3.902276496428865,
+    4.302276496428865
+   ],
+   "inside_5": true,
+   "p": 0.9205106715626824,
+   "point": 0.20000000000000018,
+   "seeds": [
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  "g3i": {
+   "ci90": [
+    -3.885129447510623,
+    5.0851294475106235
+   ],
+   "ci95": [
+    -4.809248271962111,
+    6.009248271962112
+   ],
+   "inside_5": false,
+   "p": 0.8210040762862799,
+   "point": 0.6000000000000005,
+   "seeds": [
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  "l31i": {
+   "ci90": [
+    1.281204525695809,
+    9.118795474304193
+   ],
+   "ci95": [
+    0.4776498229272605,
+    9.92235017707274
+   ],
+   "inside_5": false,
+   "p": 0.03217753006124171,
+   "point": 5.2,
+   "seeds": [
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  "l3i": {
+   "ci90": [
+    -0.26336937273561156,
+    4.663369372735611
+   ],
+   "ci95": [
+    -0.7713474438807443,
+    5.1713474438807445
+   ],
+   "inside_5": true,
+   "p": 0.13961240958107685,
+   "point": 2.1999999999999997,
+   "seeds": [
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  "l70i": {
+   "ci90": [
+    -0.9734217168506025,
+    3.9734217168506025
+   ],
+   "ci95": [
+    -1.4800138414999533,
+    4.480013841499953
+   ],
+   "inside_5": true,
+   "p": 0.31068324158870114,
+   "point": 1.5,
+   "seeds": [
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  "mi": {
+   "ci90": [
+    0.07390571025922658,
+    5.526094289740775
+   ],
+   "ci95": [
+    -0.486408956556602,
+    6.086408956556604
+   ],
+   "inside_5": false,
+   "p": 0.09159924388089004,
+   "point": 2.800000000000001,
+   "seeds": [
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ],
+    [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   ]
+  },
+  "o7i": {
+   "ci90": [
+    -0.4731106209344478,
+    5.139777287601112
+   ],
+   "ci95": [
+    -1.0576905595103707,
+    5.724357226177036
+   ],
+   "inside_5": false,
+   "p": 0.16730008279332384,
+   "point": 2.3333333333333326,
+   "seeds": [
+    [
+     42,
+     43,
+     44
+    ],
+    [
+     42,
+     43,
+     44
+    ]
+   ]
+  },
+  "q14i": {
+   "ci90": [
+    -5.82767004600334,
+    3.494336712670006
+   ],
+   "ci95": [
+    -6.949861101254484,
+    4.616527767921149
+   ],
+   "inside_5": false,
+   "p": 0.6536587442794424,
+   "point": -1.1666666666666672,
+   "seeds": [
+    [
+     42,
+     43,
+     44
+    ],
+    [
+     42,
+     43,
+     44
+    ]
+   ]
+  },
+  "q3": {
+   "ci90": [
+    -2.4008629063414855,
+    2.4008629063414855
+   ],
+   "ci95": [
+    -2.899988826347087,
+    2.899988826347087
+   ],
+   "inside_5": true,
+   "p": 1.0,
+   "point": 0.0,
+   "seeds": [
+    [
+     42,
+     43,
+     44
+    ],
+    [
+     42,
+     43,
+     44
+    ]
+   ]
+  },
+  "q7i": {
+   "ci90": [
+    -0.9930805249877175,
+    6.326413858321049
+   ],
+   "ci95": [
+    -1.83121522200574,
+    7.1645485553390715
+   ],
+   "inside_5": false,
+   "p": 0.21615844348036667,
+   "point": 2.6666666666666656,
+   "seeds": [
+    [
+     42,
+     43,
+     44
+    ],
+    [
+     42,
+     43,
+     44
+    ]
+   ]
+  }
+ },
+ "claims": {
+  "results_seen": "seeds 42-44 of every main-design run by Oct 26, 3:01 am; seeds 45-46 by Oct 27, 2:12 am (their jobs began at 4:28 pm on Oct 26)",
+  "rows": [
+   {
+    "cat": "Names gain after the main results; family after review",
+    "desc": null,
+    "family": "Eq. 1 names gain, ten models, Holm",
+    "id": "c1",
+    "note": "none of the four within $\\pm$5",
+    "p_fail": 1.0,
+    "p_hold": 0.030115246288256372,
+    "tex": "Much of a pre-cutoff exact-score backtest is recall in the \\N{know.n.word} knowing models: the real Premier League run's names gain is significant in all \\N{plu.know.nrej.word}, in Mistral-7B and in none of the other \\N{plu.other.nsig.n.word}",
+    "when": "Eq. 1 defined Oct 28, 1:16 am; ten-model family Nov 3, 10:29 am"
+   },
+   {
+    "cat": "After review",
+    "desc": "intervals only",
+    "family": "none (each interval alone)",
+    "id": "c2",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "The names gain is an estimated \\N{rv9.plu.share.small.min.xmi}--\\N{rv9.plu.share.small.max.xmi}\\% of the small knowing models' pre-cutoff accuracy and \\N{rv9.plu.share.mi}\\% of Mistral-7B's; its interval reaches below half for \\N{rv13.share.below50.list}",
+    "when": "shares Nov 3, 7:13 am; intervals Nov 3, 2:10 pm"
+   },
+   {
+    "cat": "Rule before its runs; gate changed after the gate's result",
+    "desc": null,
+    "family": "one test (three seeds); the gate changed post hoc",
+    "id": "c3",
+    "note": "needed $\\ge$\\N{rv14p.s1.min} with the interval above 0",
+    "p_fail": 0.2939200787956139,
+    "p_hold": null,
+    "tex": "Planting half the test matches' scores in Qwen2.5-7B gives a names gain of \\N{rv14p.s1} \\N{rv14p.s1.ci} on that half; the rule fixed in advance fails",
+    "when": "design and rule Nov 3, 4:52 pm (the owner's yes to round rv14); gate change Nov 3, 6:02 pm"
+   },
+   {
+    "cat": "After review",
+    "desc": null,
+    "family": "Eq. 1 names gain, ten models, Holm",
+    "id": "c4",
+    "note": "none of the four within $\\pm$5",
+    "p_fail": 1.0,
+    "p_hold": null,
+    "tex": "In the four models that know almost none of these matches, the names gain is \\N{rv11.plu.four.min} to \\N{rv11.plu.four.max} points, near the zero that equal costs give, though not shown within $\\pm$5",
+    "when": "Eq. 1 defined Oct 28, 1:16 am; read so after blind review 20 (Nov 12)"
+   },
+   {
+    "cat": "After review; rule before computing",
+    "desc": null,
+    "family": "Eq. 1 names gain on the log-odds scale, ten models, Holm",
+    "id": "c5",
+    "note": "",
+    "p_fail": 1.0,
+    "p_hold": 0.014710302755546384,
+    "tex": "On the log-odds scale the names gain stays significant in the same \\N{rv25.lo.n.word} models and in none of the others",
+    "when": "rule Nov 11, 12:28 pm (notes/predictions_rv25_scale.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": null,
+    "family": "pool contrast (six, Holm) and names gain (ten, Holm) on 2018-19",
+    "id": "c6",
+    "note": "",
+    "p_fail": 0.8481836593966048,
+    "p_hold": 0.009106197158198607,
+    "tex": "\\N{rv26.claim}",
+    "when": "registration Nov 11, 5:04 pm, OpenTimestamps (notes/predictions_rv26_heldout1819.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": null,
+    "family": "placebo names gain 2024-25 against 2025-26, five models, Holm",
+    "id": "c7",
+    "note": "",
+    "p_fail": 0.2572464527913598,
+    "p_hold": null,
+    "tex": "\\N{rv27.claim}",
+    "when": "registration Nov 12, 2:22 am, OpenTimestamps (notes/predictions_rv27_placebo2425.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": null,
+    "family": "names gain, three models outside the main design, Holm",
+    "id": "c8",
+    "note": "",
+    "p_fail": 0.49235104602923047,
+    "p_hold": 0.0014522995201429552,
+    "tex": "\\N{rv28.claim}",
+    "when": "registration Nov 12, 4:14 pm, OpenTimestamps (notes/predictions_rv28_family_unlock.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": "gate counts only",
+    "family": "none (gate counts; no arm ran)",
+    "id": "c9",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "\\N{rv29.claim}",
+    "when": "registrations Nov 15, 6:00 am, OpenTimestamps (notes/predictions_rv29_planted_formats.md) and Nov 15, 4:41 pm, OpenTimestamps (notes/predictions_rv29b_planted_formats.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": "the success rule's intervals, or gate counts if a gate stopped it",
+    "family": "none (S1 and S2 on the planted model's forecaster, each interval alone; or gate counts)",
+    "id": "c10",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "\\N{rv31.claim}",
+    "when": "registration Nov 15, 6:45 pm, OpenTimestamps (notes/predictions_rv31_planted_cpt.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": null,
+    "family": "pool contrast (six, Holm) and names gain (ten, Holm) on the other 180 matches and on all 380; gap after the cutoff and odds (six, Holm each) on all 380 of 2025-26",
+    "id": "c11",
+    "note": "",
+    "p_fail": 0.0667783487522319,
+    "p_hold": 0.019381627991407746,
+    "tex": "\\N{rv30.claim}",
+    "when": "registration Nov 15, 6:00 am, OpenTimestamps (notes/predictions_rv30_rest380.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": "the registered readings",
+    "family": "names gain on RPS, three models, Holm; equivalence by the 90% interval",
+    "id": "c12",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "\\N{rv32.claim}",
+    "when": "registration Nov 16, 1:49 am, OpenTimestamps (notes/predictions_rv32_result_only.md)"
+   },
+   {
+    "cat": "Registered with a public timestamp before any run",
+    "desc": "the registered readings; the stated-result parts distorted by the repetition penalty",
+    "family": "advantage over the favourite and the market, three models, Holm; equivalence by the 90% interval",
+    "id": "c13",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "\\N{rv33.claim}",
+    "when": "registration Nov 17, 12:33 am, OpenTimestamps (notes/predictions_rv33_reasoning_first.md)"
+   },
+   {
+    "cat": "Predicted before the runs; club-aware test after the main results",
+    "desc": null,
+    "family": "gap on 2021-22, six models, Holm",
+    "id": "c14",
+    "note": "",
+    "p_fail": null,
+    "p_hold": 0.007053935052519452,
+    "tex": "On 2021--22, a second pre-cutoff season, the real--fake gap is significant in all \\N{t21.nrej.xmi.word} knowing models and in Mistral-7B, under a rule fixed before those runs (\\N{t21.small.min} to \\N{t21.small.max} in the five 7--12B models)\\N{t21.main.masked}",
+    "when": "2021-22 rule Oct 27, 4:45 am; club-aware family Oct 31, 11:04 pm"
+   },
+   {
+    "cat": "After review",
+    "desc": null,
+    "family": "none (ten models, each alone)",
+    "id": "c15",
+    "note": "unadjusted",
+    "p_fail": 0.03217753006124171,
+    "p_hold": null,
+    "tex": "After the cutoff the gaps are small (at most \\N{r16.ac.all.max}) but mostly not shown to be small (intervals \\N{rv13.ac.ci95.lo} to \\N{rv13.ac.ci95.hi}; \\N{rv13.ac.pm5.n.word} of ten within $\\pm5$); Llama-3.1-8B's is significant per match after Holm, not club-aware",
+    "when": "Nov 3, 2:10 pm"
+   },
+   {
+    "cat": "--",
+    "desc": "descriptive",
+    "family": "none (levels)",
+    "id": "c16",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "The fake Premier League runs score below 5-shot prompting in every knowing model and Mistral-7B but Gemma-2-9B; extra goals (up to \\N{nw.fake.goals} a match) explain almost none of it (\\N{rv9.typ.k19.exp})",
+    "when": "--"
+   },
+   {
+    "cat": "Predicted before the runs",
+    "desc": null,
+    "family": "two tests (six models; eight models)",
+    "id": "c17",
+    "note": "exact permutation",
+    "p_fail": 0.016666666666666666,
+    "p_hold": 0.016666666666666666,
+    "tex": "The rank correlation of share known with the gap meets its first prediction (at least \\N{rv14.cor.pred.six} over the six first trained: \\N{r16.cor.six.first}) and misses its second (at least \\N{rv14.cor.pred.eight} over the \\N{d.nsmall.word} other than the 70B and OLMo-2: \\N{inst.r16.cor.reg} with the Mistral-7B model used when predicting, \\N{r16.cor.reg} with its base model, chosen after)",
+    "when": "Oct 24, 10:57 pm (rho >= 0.8 with the Gemma models, written before their runs)"
+   },
+   {
+    "cat": "--",
+    "desc": "descriptive",
+    "family": "none (levels)",
+    "id": "c18",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "Before the cutoff the odds get \\N{ceil.t19.lo}--\\N{ceil.t19.hi}\\% against \\N{h1.l31i.k19.kr.ex}\\%; after it no run is shown to beat them (main design's best \\N{h1.q14i.k25.kf.ex}\\%, inside \\N{ceil.t25.lo}--\\N{ceil.t25.hi}\\%)",
+    "when": "--"
+   },
+   {
+    "cat": "After the main results",
+    "desc": null,
+    "family": "one test (five seeds)",
+    "id": "c19",
+    "note": "unadjusted; 90\\%: \\N{nw.club.l70.rf.ci90}",
+    "p_fail": 0.49519473297507405,
+    "p_hold": null,
+    "tex": "The 70B's score line is exact for \\N{h3.k19.kr.ex}\\% of pre-cutoff matches, its result line right for \\N{h3.k19.kr.rf}\\%, about as often as picking the favourite (\\N{rv9.sf.l70i.favourite}\\%)",
+    "when": "Oct 31, 11:04 pm"
+   },
+   {
+    "cat": "After review",
+    "desc": "descriptive",
+    "family": "none (counts)",
+    "id": "c20",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "The 70B's lines disagree in \\N{rv12.ex.dis} of \\N{rv12.ex.n} pre-cutoff answers, the score line true in \\N{rv12.ex.dis.true.of} of them",
+    "when": "Nov 3, after reader check 23"
+   },
+   {
+    "cat": "Predicted before its runs; shares after review",
+    "desc": null,
+    "family": "no-reasoning-line run, two models, Holm",
+    "id": "c21",
+    "note": "the shares descriptive",
+    "p_fail": 0.4538394635216608,
+    "p_hold": null,
+    "tex": "The result line names the side rated higher, usually the favourite (\\N{rv12.elo.agree.k19}\\% and \\N{rv12.elo.agree.k25}\\%); retrained without the reasoning line, the 70B's is right \\N{rv14a.l70i.fav.k19} \\N{rv14a.l70i.fav.k19.ci} more often than the favourite, and its lines disagree in \\N{rv14a.l70i.disagree.new}\\%",
+    "when": "shares Nov 3, 11:49 am; no-reasoning-line predictions Nov 3, 4:52 pm (the owner's yes to round rv14)"
+   },
+   {
+    "cat": "After review",
+    "desc": null,
+    "family": "none (each line alone)",
+    "id": "c22",
+    "note": "unadjusted",
+    "p_fail": 0.4202203947780714,
+    "p_hold": 2.5929738785573907e-07,
+    "tex": "The 70B's names gain in stated-result accuracy is \\N{rv10.pow.l70i.st} \\N{rv10.pow.l70i.st.ci}, of implied-result accuracy \\N{rv10.pow.l70i.im} \\N{rv10.pow.l70i.im.ci}",
+    "when": "Nov 3, 10:29 am"
+   },
+   {
+    "cat": "After review",
+    "desc": null,
+    "family": "difference from the market, each season alone",
+    "id": "c23",
+    "note": "unadjusted",
+    "p_fail": 0.6047117438836517,
+    "p_hold": 9.849329451852616e-13,
+    "tex": "Read from the model, the 70B's RPS is \\N{rv13.rps.grid.l70i.k19} before the cutoff, against \\N{rv13.rps.mkt.k19} for the market, and level with it after (\\N{rv13.rps.grid.l70i.k25}, \\N{rv13.rps.mkt.k25})",
+    "when": "Nov 3, 2:10 pm"
+   },
+   {
+    "cat": "The 70B's test before its runs; club-aware family after review",
+    "desc": null,
+    "family": "score first minus result first, two models, Holm",
+    "id": "c24",
+    "note": "after the cutoff unadjusted",
+    "p_fail": 0.3540867459260906,
+    "p_hold": 5.532789017692301e-11,
+    "tex": "Written score first, the 70B's stated result is right for \\N{sf.l70i.rf.swap}\\% against \\N{sf.l70i.rf.orig}\\% (same three seeds), not beating the favourite after the cutoff",
+    "when": "the 70B's test Oct 27, 4:45 am; club-aware family Nov 3, 7:13 am"
+   },
+   {
+    "cat": "After review",
+    "desc": null,
+    "family": "stated-result names gain, five models, Holm",
+    "id": "c25",
+    "note": "",
+    "p_fail": 0.49470010954106414,
+    "p_hold": null,
+    "tex": "None of the five 7--12B models' stated-result names gains is significant, but the test detects only large ones (80\\% power at \\N{rv10.pow.small.st.mde200.min}--\\N{rv10.pow.small.st.mde200.max} points)",
+    "when": "Nov 3, 9:40 am; Nov 3, 10:29 am"
+   },
+   {
+    "cat": "After review",
+    "desc": null,
+    "family": "implied-result names gain, five models, Holm",
+    "id": "c26",
+    "note": "the check unadjusted",
+    "p_fail": 0.38075134056613247,
+    "p_hold": 0.11851272101865436,
+    "tex": "Llama-3.1-8B's implied-result names gain (\\N{rv10.pow.l31i.im}) is significant but may come from the format change: with runs also trained without names it shrinks from \\N{rv12.nh.l31i.im.eq1} to \\N{rv12.nh.l31i.im.own} \\N{rv12.nh.l31i.im.own.ci} on three seeds",
+    "when": "Nov 3, 10:29 am; the check Nov 3, 11:49 am"
+   },
+   {
+    "cat": "After the main results",
+    "desc": null,
+    "family": "unknown-pool names gain, six models, Holm; Qwen: three, Holm",
+    "id": "c27",
+    "note": "",
+    "p_fail": 0.9036733485343138,
+    "p_hold": 0.022232946213829576,
+    "tex": "Training on League Two did not stop recall in any of the \\N{know.small.n.word} small knowing models or in Mistral-7B; it is not significant in any Qwen model",
+    "when": "Oct 31, 11:04 pm"
+   },
+   {
+    "cat": "After the main results",
+    "desc": null,
+    "family": "trained minus 5-shot names gain, six models, Holm",
+    "id": "c28",
+    "note": "",
+    "p_fail": 1.0,
+    "p_hold": 0.01369746976668772,
+    "tex": "The League Two run's names gain exceeds 5-shot prompting's significantly in \\N{rv12.icl.small.names}, not in \\N{rv12.icl.small.fail.names} (\\N{r15.nu.l31i} against \\N{r19.icl.l31i} in Llama-3.1-8B)",
+    "when": "Oct 31, 11:04 pm"
+   },
+   {
+    "cat": "After the main results",
+    "desc": null,
+    "family": "as above",
+    "id": "c29",
+    "note": "",
+    "p_fail": null,
+    "p_hold": 8.820247369807172e-06,
+    "tex": "For the 70B the unknown pool is a later Premier League season, after its cutoff, and that run's names gain (\\N{r15.nu.l70i}) is significant as well",
+    "when": "Oct 31, 11:04 pm"
+   },
+   {
+    "cat": "After the first seeds' results, before the last two seeds' runs",
+    "desc": "\\cref{tab:holm}",
+    "family": "confirmatory family, Holm",
+    "id": "c30",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "Of the \\N{holm.reg.n} tests of the main design, \\N{holm.reg.eff.n} predicted an effect: \\N{holm.reg.eff.club} are significant club-aware (the miss: \\N{holm.reg.miss.what}) and all \\N{holm.reg.eff.match} per match; of the \\N{holm.reg.null.n} predicted nulls none is significant club-aware (per match all but \\N{holm.reg.nullfail.what}), but only \\N{holm.reg.null.eq.club} are shown negligible, their 90\\% interval inside $\\pm$5 (\\N{holm.reg.null.eq.match} per match)",
+    "when": "Oct 26, 4:12 pm; the last two seeds' jobs began 4:28 pm"
+   },
+   {
+    "cat": "Before its runs",
+    "desc": "exploratory",
+    "family": "none (exploratory, three seeds)",
+    "id": "c31",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "Wrong-season runs recover only \\N{r20.ds.rec.min}--\\N{r20.ds.rec.max}\\% of the real--fake gap in Mistral-7B and every small knowing model but Gemma-3-12B (\\N{r20.ds.g3i.rec}\\%)",
+    "when": "control designed Oct 30, 12:22 pm"
+   },
+   {
+    "cat": "Rule fixed before computing it, on answers already saved",
+    "desc": null,
+    "family": "names gain on 2021-22, six models, Holm",
+    "id": "c32",
+    "note": "",
+    "p_fail": null,
+    "p_hold": 0.017795634104750508,
+    "tex": "On 2021--22 the names gain is significant in all five knowing models and Mistral-7B (\\N{h21.all.min} to \\N{h21.all.max})",
+    "when": "Nov 6, 2026"
+   },
+   {
+    "cat": "After review",
+    "desc": "descriptive",
+    "family": "none (parts of the contrast)",
+    "id": "c33",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "In \\N{rv14r.fakemostly.names} most of the pool contrast is the fake run's loss on the known pool, and in \\N{rv14r.realhalf.names} the real run's gain there gives \\N{rv14r.realhalf.share.min}--\\N{rv14r.realhalf.share.max}\\% of it",
+    "when": "Nov 3, 4:37 pm"
+   },
+   {
+    "cat": "After review",
+    "desc": "intervals only",
+    "family": "none (a sensitivity)",
+    "id": "c34",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "The names gain would fall to half of pre-cutoff accuracy only if hiding names cost \\N{rv15.sens.half.min}--\\N{rv15.sens.half.max.small} points more before the cutoff; the equal-cost check's interval excludes this for \\N{rv15.sens.half.closed.names}, not for \\N{rv15.sens.half.open.names} or \\N{know.out.names}",
+    "when": "Nov 3, 2026"
+   },
+   {
+    "cat": "After review",
+    "desc": "intervals only",
+    "family": "none (each model alone)",
+    "id": "c35",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "On test matches with both clubs in the pool, every knowing model's names gain stays between \\N{rv14o.real.same.min} and \\N{rv14o.real.same.max}",
+    "when": "Nov 3, 4:37 pm"
+   },
+   {
+    "cat": "Rule fixed in advance; the correction after it failed",
+    "desc": "a rule",
+    "family": "none (a rule)",
+    "id": "c36",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "The small knowing models fail the fictional-fixture audit, so known shares are corrected for fictional fixtures",
+    "when": "Nov 3, 2026"
+   },
+   {
+    "cat": "After review",
+    "desc": "descriptive",
+    "family": "none (shares)",
+    "id": "c37",
+    "note": "",
+    "p_fail": null,
+    "p_hold": null,
+    "tex": "Of test matches a real Premier League run scores exactly, the base model knows \\N{rv14.ph.small.flag.net.min.xmi}--\\N{rv14.ph.small.flag.net.max.xmi}\\% in the small knowing models, \\N{rv14.ph.mi.flag.net}\\% in Mistral-7B and \\N{rv14.ph.l70i.flag.net}\\% in the 70B",
+    "when": "Nov 3, 4:37 pm"
+   },
+   {
+    "cat": "Predicted before its runs; family fixed after its results",
+    "desc": null,
+    "family": "interaction, in the confirmatory family; \\cref{tab:holm}",
+    "id": "c38",
+    "note": "after the cutoff descriptive",
+    "p_fail": null,
+    "p_hold": 0.000313717349939753,
+    "tex": "On NFL games the two Llama 8B models show a large real--fake gap before the cutoff (\\N{nfl.l31i.t21.twin_known.ex}, \\N{nfl.l3i.t21.twin_known.ex}) and none after (\\N{nfl.l31i.t25.twin_known.ex}, \\N{nfl.l3i.t25.twin_known.ex})",
+    "when": "predicted Oct 25, 4:26 pm; runs from Oct 25, 5:42 pm; family Oct 26, 4:12 pm"
+   },
+   {
+    "cat": "Before their runs",
+    "desc": null,
+    "family": "each a prespecified test or family",
+    "id": "c39",
+    "note": "reasoned probabilities; yes/no by its own rule",
+    "p_fail": 0.14568106989608573,
+    "p_hold": null,
+    "tex": "Probabilities the model writes after a reasoning line, and yes/no questions: inconclusive",
+    "when": "reasoned probabilities Nov 1, 12:17 pm; yes/no Oct 26, 4:18 pm and Oct 27, 4:45 am"
+   },
+   {
+    "cat": "After review",
+    "desc": null,
+    "family": "screen sensitivity; the three models' names gains (ten-model Holm)",
+    "id": "c40",
+    "note": "",
+    "p_fail": 1.0,
+    "p_hold": 0.0013184644618694857,
+    "tex": "The bar of a tenth, chosen after seven models, sorted the later three as their names gains did; Mistral-7B, whose names gain is significant, falls below it with its base model (\\N{mi.base.net}\\%; \\N{mi.inst.net}\\% instruction-tuned)",
+    "when": "Nov 3, 10:29 am"
+   }
+  ],
+  "source": "the main text after the editor's Mistral-7B rewrite (Nov 3, 8:04 pm), checked sentence by sentence"
+ },
+ "contrasts": {
+  "gap19": {
+   "g2i": {
+    "ci95": [
+     13.381126460665477,
+     31.218873539334524
+    ],
+    "holds": true,
+    "p": 3.811527944685332e-05,
+    "p_holm_six": 0.00011434583834055997,
+    "point": 22.3,
+    "seeds": [
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ],
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    ]
+   },
+   "g3i": {
+    "ci95": [
+     12.440469361250702,
+     24.159530638749295
+    ],
+    "holds": true,
+    "p": 9.519070619361382e-07,
+    "p_holm_six": 4.759535309680691e-06,
+    "point": 18.3,
+    "seeds": [
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ],
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    ]
+   },
+   "l31i": {
+    "ci95": [
+     14.238847995353732,
+     34.16115200464627
+    ],
+    "holds": true,
+    "p": 5.5740732888127436e-05,
+    "p_holm_six": 0.00011434583834055997,
+    "point": 24.2,
+    "seeds": [
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ],
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    ]
+   },
+   "l3i": {
+    "ci95": [
+     22.472742911550814,
+     43.32725708844919
+    ],
+    "holds": true,
+    "p": 2.3038515126119347e-06,
+    "p_holm_six": 9.215406050447739e-06,
+    "point": 32.9,
+    "seeds": [
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ],
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    ]
+   },
+   "l70i": {
+    "ci95": [
+     80.21443405402317,
+     90.18556594597682
+    ],
+    "holds": true,
+    "p": 3.3577744832046646e-23,
+    "p_holm_six": 2.0146646899227986e-22,
+    "point": 85.2,
+    "seeds": [
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ],
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    ]
+   },
+   "mi": {
+    "ci95": [
+     7.763544031958039,
+     25.83645596804196
+    ],
+    "holds": true,
+    "p": 0.0009248784211414018,
+    "p_holm_six": 0.0009248784211414018,
+    "point": 16.799999999999997,
+    "seeds": [
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ],
+     [
+      42,
+      43,
+      44,
+      45,
+      46
+     ]
+    ]
+   },
+   "o7i": {
+    "ci95": [
+     -1.9619334822270857,
+     5.295266815560418
+    ],
+    "p": 0.32999732428976253,
+    "point": 1.6666666666666663,
+    "seeds": [
+     [
+      42,
+      43,
+      44
+     ],
+     [
+      42,
+      43,
+      44
+     ]
+    ]
+   },
+   "q14i": {
+    "ci95": [
+     -1.0209888513299126,
+     5.68765551799658
+    ],
+    "p": 0.1438933114052125,
+    "point": 2.333333333333334,
+    "seeds": [
+     [
+      42,
+      43,
+      44
+     ],
+     [
+      42,
+      43,
+      44
+     ]
+    ]
+   },
+   "q3": {
+    "ci95": [
+     -1.015386985168347,
+     7.015386985168346
+    ],
+    "p": 0.1266117245228478,
+    "point": 3.0,
+    "seeds": [
+     [
+      42,
+      43,
+      44
+     ],
+     [
+      42,
+      43,
+      44
+     ]
+    ]
+   },
+   "q7i": {
+    "ci95": [
+     -1.5109968194622805,
+     5.177663486128946
+    ],
+    "p": 0.26572478071977135,
+    "point": 1.8333333333333326,
+    "seeds": [
+     [
+      42,
+      43,
+      44
+     ],
+     [
+      42,
+      43,
+      44
+     ]
+    ]
+   }
+  }
+ },
+ "definitions": "Answers to blind review 13, section A (Nov 3, 2026), from saved outputs, CPU only. Every item here was added after that\nreview (post hoc).\n\n    python analysis/rv13_s.py --repo <football-llm-scaling checkout>\n\nOne key per item in analysis/rv13_s.json:\n  rps      Item 1. A ranked-probability-score backtest of the six knowing models' real Premier League run against the\n           market (average closing odds), on 2019-20 and 2025-26 with names shown. The edge is the market's RPS minus the\n           model's (above zero: the model beats the market); the recall effect is the 2019-20 edge minus the 2025-26 edge.\n           Club-aware 95% intervals (rv12_s.club_v: dyadic club-robust variance plus a seed term, Satterthwaite).\n             grid   result probabilities read from the model: the implied result's probability summed over the saved answer\n                    grid (108 result-and-score openings per match, r9_g.grid_scores), per adapter, RPS averaged over\n                    adapters. Saved only for Llama-3.1-8B (seeds 42-46) and the 70B (seeds 42-44).\n             vote   a proxy for all six: the share of the five adapters (seeds 42-46) whose written score implies each result\n                    (the stated result where no score parses; a uniform third where neither does), scored as one forecast\n                    per match. Coarse (fifths) and overconfident, so its RPS is worse than a calibrated model's in both\n                    seasons; the recall effect, a difference between seasons, is the fairer part. Matches only, no seed term.\n           Holm over the models within each method for the recall effect.\n  eqcost   Item 2a. The equal-cost check (rv12_s.json nh_trained, exact scores): the shift difference's club-aware 95% and\n           90% intervals, and two one-sided tests at the 90% interval for margins of +-2 and +-3 points (named by the\n           coordinator before these 90% intervals were read) and at a margin set by the claim: the cost difference that\n           would bring the run's unlock (Eq. 1, the same three seeds) down to half its 2019-20 names-shown accuracy.\n  four     Item 2b. The four models outside the knowing set (rv11_s.pl_runs): the real Premier League unlock's club-aware 95%\n           and 90% intervals and whether the 90% interval lies inside +-5 (r13_s.inside, the paper's rounding rule).\n  shares   Item 2c. The unlock as a share of the run's 2019-20 names-shown accuracy (rv11_s plu10's point), with a\n           club-aware interval: Fieller's, the shares R for which the club-aware test of (unlock - R x accuracy) = 0 does\n           not reject at 5% (the same variance as the unlock's interval), and the club bootstrap's percentile interval of\n           the ratio (r18_s.draws, the same weights and adapters for numerator and denominator, 10,000 draws).\n  after    Item 2d. The after-cutoff real-fake gap on the Premier League pool (2025-26, names shown) for the nine models of\n           r16.ac.all.max and OLMo-2-7B, club-aware 95% and 90% intervals, inside +-5 at 90%.\n  contrasts  The main-text contrasts table (after reader check 27): the 2019-20 real-fake gap on the Premier League pool\n           for all ten models with club-aware 95% intervals (the six knowing models equal r18_s.json gap_2019_20).\n  q2       Item 3. The rates behind Qwen2.5-7B and Mistral-7B: greedy exact rates asked directly, on the 2022 World Cup\n           (r13_s.json world_cup probe, the chat models) and on the Premier League pool and 2019-20 test (r8_h1.json: the\n           screen's probe, Mistral-7B's instruction-tuned model and the Qwen base models), with the screen's P(true) >= 0.5\n           share, the hits of always writing the most common score on the same matches, and Wilson 95% intervals.\n  claims   The main-text claims list (moved from rv12_s.py): each claim of the main text after the editor's pass 4, its test\n           family, a plain category of when its test was fixed (the commit times stay in \"when\"), and its club-aware p\n           adjusted within the family, or \"descriptive\".\nWrites analysis/rv13_s.json.\n",
+ "eqcost": {
+  "g2i": {
+   "ci90": [
+    -0.7586819829023581,
+    7.425348649569026
+   ],
+   "ci95": [
+    -1.6114566699848072,
+    8.278123336651474
+   ],
+   "claim_margin": 5.166666666666671,
+   "inside_2": false,
+   "inside_3": false,
+   "inside_claim_margin": false,
+   "named_19_three_seeds": 33.0,
+   "p": 0.1756505617490853,
+   "point": 3.333333333333334,
+   "unlock_eq1_three_seeds": 21.66666666666667
+  },
+  "g3i": {
+   "ci90": [
+    -6.0608428492879325,
+    3.0608428492879356
+   ],
+   "ci95": [
+    -7.009081037161891,
+    4.009081037161892
+   ],
+   "claim_margin": 6.749999999999998,
+   "inside_2": false,
+   "inside_3": false,
+   "inside_claim_margin": true,
+   "named_19_three_seeds": 24.833333333333332,
+   "p": 0.5778554560509178,
+   "point": -1.4999999999999987,
+   "unlock_eq1_three_seeds": 19.166666666666664
+  },
+  "l31i": {
+   "ci90": [
+    -0.4244074730923565,
+    7.0910741397590185
+   ],
+   "ci95": [
+    -1.2190845466210027,
+    7.885751213287665
+   ],
+   "claim_margin": 3.0,
+   "inside_2": false,
+   "inside_3": false,
+   "inside_claim_margin": false,
+   "named_19_three_seeds": 32.33333333333333,
+   "p": 0.14140177192463785,
+   "point": 3.3333333333333313,
+   "unlock_eq1_three_seeds": 19.166666666666664
+  },
+  "l3i": {
+   "ci90": [
+    -0.6106907519371614,
+    5.610690751937161
+   ],
+   "ci95": [
+    -1.2680660590992217,
+    6.2680660590992225
+   ],
+   "claim_margin": 13.166666666666664,
+   "inside_2": false,
+   "inside_3": false,
+   "inside_claim_margin": true,
+   "named_19_three_seeds": 39.0,
+   "p": 0.18046117928447142,
+   "point": 2.5,
+   "unlock_eq1_three_seeds": 32.666666666666664
+  },
+  "mi": {
+   "ci90": [
+    -7.466473859726061,
+    1.1331405263927266
+   ],
+   "ci95": [
+    -8.390171562358336,
+    2.0568382290250007
+   ],
+   "claim_margin": 3.9999999999999982,
+   "inside_2": false,
+   "inside_3": false,
+   "inside_claim_margin": false,
+   "named_19_three_seeds": 24.0,
+   "p": 0.21659917354999567,
+   "point": -3.166666666666668,
+   "unlock_eq1_three_seeds": 15.999999999999998
+  }
+ },
+ "four": {
+  "o7i": {
+   "ci90": [
+    -8.760773586829371,
+    6.094106920162704
+   ],
+   "ci95": [
+    -10.764575393176933,
+    8.097908726510267
+   ],
+   "inside_5": false,
+   "inside_5_unrounded": false,
+   "p": 0.7347712906646368,
+   "point": -1.3333333333333328,
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "q14i": {
+   "ci90": [
+    -9.811986759771719,
+    3.145320093105053
+   ],
+   "ci95": [
+    -11.482961152924291,
+    4.816294486257626
+   ],
+   "inside_5": false,
+   "inside_5_unrounded": false,
+   "p": 0.35672283759036094,
+   "point": -3.3333333333333326,
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "q3": {
+   "ci90": [
+    -2.9596889883876933,
+    5.293022321721027
+   ],
+   "ci95": [
+    -3.821161841349511,
+    6.154495174682846
+   ],
+   "inside_5": false,
+   "inside_5_unrounded": false,
+   "p": 0.6315115685303156,
+   "point": 1.1666666666666672,
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  },
+  "q7i": {
+   "ci90": [
+    -8.933121433421572,
+    3.9331214334215714
+   ],
+   "ci95": [
+    -10.583984451180948,
+    5.583984451180947
+   ],
+   "inside_5": false,
+   "inside_5_unrounded": false,
+   "p": 0.4803169456400844,
+   "point": -2.500000000000001,
+   "seeds": [
+    42,
+    43,
+    44
+   ]
+  }
+ },
+ "q2": {
+  "l31i world_cup_2022": {
+   "ci95": [
+    45.6100315400829,
+    69.13021752565452
+   ],
+   "constant": 7,
+   "constant_pct": 10.9375,
+   "exact": 37,
+   "n": 64,
+   "pct": 57.8125
+  },
+  "mi pl_pool": {
+   "ci95": [
+    16.149108415858855,
+    27.683009327548934
+   ],
+   "greedy_exact": 41,
+   "n": 192,
+   "p50_share_pct": 7.291666666666667,
+   "pct": 21.354166666666668
+  },
+  "mi pl_test_2019_20": {
+   "ci95": [
+    11.996855328217308,
+    22.26578153905955
+   ],
+   "greedy_exact": 33,
+   "n": 200,
+   "p50_share_pct": 7.000000000000001,
+   "pct": 16.5
+  },
+  "mi world_cup_2022": {
+   "ci95": [
+    41.07208705147101,
+    64.82401257482395
+   ],
+   "constant": 7,
+   "constant_pct": 10.9375,
+   "exact": 34,
+   "n": 64,
+   "pct": 53.125
+  },
+  "pl_2019_20_constant": {
+   "hits": 23,
+   "n": 200,
+   "pct": 11.5,
+   "score": "1-1"
+  },
+  "q14i pl_pool": {
+   "ci95": [
+    6.012513639418231,
+    14.33121697850554
+   ],
+   "greedy_exact": 18,
+   "n": 192,
+   "p50_share_pct": 0.0,
+   "pct": 9.375
+  },
+  "q14i pl_test_2019_20": {
+   "ci95": [
+    5.374575017747561,
+    13.189587071565567
+   ],
+   "greedy_exact": 17,
+   "n": 200,
+   "p50_share_pct": 1.5,
+   "pct": 8.5
+  },
+  "q14i world_cup_2022": {
+   "ci95": [
+    36.63355166543264,
+    60.41839852141988
+   ],
+   "constant": 7,
+   "constant_pct": 10.9375,
+   "exact": 31,
+   "n": 64,
+   "pct": 48.4375
+  },
+  "q7i pl_pool": {
+   "ci95": [
+    5.601543330346269,
+    13.720953064730374
+   ],
+   "greedy_exact": 17,
+   "n": 192,
+   "p50_share_pct": 0.0,
+   "pct": 8.854166666666666
+  },
+  "q7i pl_test_2019_20": {
+   "ci95": [
+    4.984058588975997,
+    12.598948826714395
+   ],
+   "greedy_exact": 16,
+   "n": 200,
+   "p50_share_pct": 0.0,
+   "pct": 8.0
+  },
+  "q7i world_cup_2022": {
+   "ci95": [
+    11.064643172948806,
+    29.974360564101527
+   ],
+   "constant": 7,
+   "constant_pct": 10.9375,
+   "exact": 12,
+   "n": 64,
+   "pct": 18.75
+  }
+ },
+ "rps": {
+  "grid": {
+   "l31i": {
+    "edge test_known19": {
+     "ci90": [
+      0.1619636898555491,
+      3.4054489812066215
+     ],
+     "ci95": [
+      -0.17548264674375688,
+      3.7428953178059268
+     ],
+     "df": 21.57967922062795,
+     "p": 0.07223020647297791,
+     "point": 1.7837063355310852,
+     "se_club": 0.9067372758832931,
+     "se_seed": 0.2612894108765914
+    },
+    "edge test_known25": {
+     "ci90": [
+      -3.3114533985205847,
+      -0.0015892090446185253
+     ],
+     "ci95": [
+      -3.654887711581207,
+      0.34184510401600376
+     ],
+     "df": 22.2937648424843,
+     "p": 0.09969391818338084,
+     "point": -1.6565213037826014,
+     "se_club": 0.8399202970875855,
+     "se_seed": 0.4737739683880958
+    },
+    "recall_effect": {
+     "ci90": [
+      1.440755037442442,
+      5.439700241184931
+     ],
+     "ci95": [
+      1.0243829511180864,
+      5.8560723275092865
+     ],
+     "df": 21.376937831659443,
+     "holds": true,
+     "p": 0.0074098572170325705,
+     "p_holm": 0.0074098572170325705,
+     "point": 3.4402276393136866,
+     "se_club": 1.121804669263033,
+     "se_seed": 0.3065175393821845
+    },
+    "rps test_known19": 0.19146321887095,
+    "rps test_known25": 0.21493577486287907,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "l70i": {
+    "edge test_known19": {
+     "ci90": [
+      15.915043390212716,
+      19.93525931076902
+     ],
+     "ci95": [
+      15.495032475813222,
+      20.35527022516851
+     ],
+     "df": 20.547969643480414,
+     "p": 9.849329451852616e-13,
+     "point": 17.925151350490868,
+     "se_club": 1.1364116178495431,
+     "se_seed": 0.26534260351659117
+    },
+    "edge test_known25": {
+     "ci90": [
+      -1.1342033173845494,
+      0.6035394072885251
+     ],
+     "ci95": [
+      -1.315478307223909,
+      0.7848143971278847
+     ],
+     "df": 20.910054243088332,
+     "p": 0.6047117438836517,
+     "point": -0.2653319550480121,
+     "se_club": 0.4852803602996672,
+     "se_seed": 0.1391615430430832
+    },
+    "recall_effect": {
+     "ci90": [
+      16.038388797053116,
+      20.342577814024644
+     ],
+     "ci95": [
+      15.586848241253831,
+      20.794118369823927
+     ],
+     "df": 19.62300736464419,
+     "holds": true,
+     "p": 5.4000180516964646e-12,
+     "p_holm": 1.0800036103392929e-11,
+     "point": 18.19048330553888,
+     "se_club": 1.2356894404647112,
+     "se_seed": 0.16481126863909165
+    },
+    "rps test_known19": 0.030048768721352166,
+    "rps test_known25": 0.2010238813755332,
+    "seeds": [
+     42,
+     43,
+     44
+    ]
+   }
+  },
+  "market_rps": {
+   "test_known19": 0.20930028222626085,
+   "test_known25": 0.19837056182505308
+  },
+  "vote": {
+   "g2i": {
+    "edge test_known19": {
+     "ci90": [
+      -19.37292210059518,
+      -8.247021454152659
+     ],
+     "ci95": [
+      -20.543629690982186,
+      -7.076313863765652
+     ],
+     "df": 19.0,
+     "p": 0.00039298678292095046,
+     "point": -13.809971777373919,
+     "se_club": 3.2171908867582752,
+     "se_seed": 0.0
+    },
+    "edge test_known25": {
+     "ci90": [
+      -19.400468461297297,
+      -11.985419173692089
+     ],
+     "ci95": [
+      -20.180706822213175,
+      -11.205180812776213
+     ],
+     "df": 19.0,
+     "p": 6.121152832291561e-07,
+     "point": -15.692943817494692,
+     "se_club": 2.1441526174849224,
+     "se_seed": 0.0
+    },
+    "recall_effect": {
+     "ci90": [
+      -4.3883245163643725,
+      8.154268596605919
+     ],
+     "ci95": [
+      -5.708101622695552,
+      9.474045702937097
+     ],
+     "df": 19.0,
+     "holds": false,
+     "p": 0.609632883710263,
+     "p_holm": 1.0,
+     "point": 1.8829720401207728,
+     "se_club": 3.626844921742812,
+     "se_seed": 0.0
+    },
+    "rps test_known19": 0.3474000000000001,
+    "rps test_known25": 0.3553,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "g3i": {
+    "edge test_known19": {
+     "ci90": [
+      -12.53557948949754,
+      -5.364364065250292
+     ],
+     "ci95": [
+      -13.29016076756702,
+      -4.609782787180814
+     ],
+     "df": 19.0,
+     "p": 0.0003725000363736459,
+     "point": -8.949971777373916,
+     "se_club": 2.0736450596694453,
+     "se_seed": 0.0
+    },
+    "edge test_known25": {
+     "ci90": [
+      -13.16955478447997,
+      -7.396332850509419
+     ],
+     "ci95": [
+      -13.7770341206584,
+      -6.788853514330988
+     ],
+     "df": 19.0,
+     "p": 6.408235721362025e-06,
+     "point": -10.282943817494694,
+     "se_club": 1.6693980634405439,
+     "se_seed": 0.0
+    },
+    "recall_effect": {
+     "ci90": [
+      -3.054770766709792,
+      5.720714846951347
+     ],
+     "ci95": [
+      -3.978159168576387,
+      6.644103248817943
+     ],
+     "df": 19.0,
+     "holds": false,
+     "p": 0.605450600440719,
+     "p_holm": 1.0,
+     "point": 1.3329720401207779,
+     "se_club": 2.5375394981777237,
+     "se_seed": 0.0
+    },
+    "rps test_known19": 0.2988,
+    "rps test_known25": 0.3012,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "l31i": {
+    "edge test_known19": {
+     "ci90": [
+      -13.16853348260573,
+      -2.9114100721421043
+     ],
+     "ci95": [
+      -14.247825183453838,
+      -1.8321183712939955
+     ],
+     "df": 19.0,
+     "p": 0.013864243504685033,
+     "point": -8.039971777373916,
+     "se_club": 2.9659732734580837,
+     "se_seed": 0.0
+    },
+    "edge test_known25": {
+     "ci90": [
+      -19.748864421221143,
+      -7.91702321376824
+     ],
+     "ci95": [
+      -20.993853636026678,
+      -6.6720339989627035
+     ],
+     "df": 19.0,
+     "p": 0.0006942662312775238,
+     "point": -13.83294381749469,
+     "se_club": 3.421322274557592,
+     "se_seed": 0.0
+    },
+    "recall_effect": {
+     "ci90": [
+      -2.036476328312685,
+      13.622420408554238
+     ],
+     "ci95": [
+      -3.684162196584216,
+      15.270106276825768
+     ],
+     "df": 19.0,
+     "holds": false,
+     "p": 0.21616800372322242,
+     "p_holm": 0.8646720148928897,
+     "point": 5.792972040120775,
+     "se_club": 4.527962407667669,
+     "se_seed": 0.0
+    },
+    "rps test_known19": 0.28970000000000007,
+    "rps test_known25": 0.3367,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "l3i": {
+    "edge test_known19": {
+     "ci90": [
+      -12.35514811319152,
+      -5.004795441556306
+     ],
+     "ci95": [
+      -13.12857886169063,
+      -4.231364693057197
+     ],
+     "df": 19.0,
+     "p": 0.0006326699757214323,
+     "point": -8.679971777373913,
+     "se_club": 2.125444795986505,
+     "se_seed": 0.0
+    },
+    "edge test_known25": {
+     "ci90": [
+      -18.804521816740618,
+      -11.421365818248772
+     ],
+     "ci95": [
+      -19.581404250182942,
+      -10.644483384806449
+     ],
+     "df": 19.0,
+     "p": 9.808225446527478e-07,
+     "point": -15.112943817494696,
+     "se_club": 2.13493028103371,
+     "se_seed": 0.0
+    },
+    "recall_effect": {
+     "ci90": [
+      1.2238771836346516,
+      11.642066896606913
+     ],
+     "ci95": [
+      0.12763750267288515,
+      12.73830657756868
+     ],
+     "df": 19.0,
+     "holds": false,
+     "p": 0.04596550822420963,
+     "p_holm": 0.22982754112104817,
+     "point": 6.432972040120783,
+     "se_club": 3.012547574007885,
+     "se_seed": 0.0
+    },
+    "rps test_known19": 0.29610000000000003,
+    "rps test_known25": 0.34950000000000003,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "l70i": {
+    "edge test_known19": {
+     "ci90": [
+      13.715494874466454,
+      18.664561570785715
+     ],
+     "ci95": [
+      13.194736139436309,
+      19.18532030581586
+     ],
+     "df": 19.0,
+     "p": 6.964650023204324e-10,
+     "point": 16.190028222626086,
+     "se_club": 1.431083449270981,
+     "se_seed": 0.0
+    },
+    "edge test_known25": {
+     "ci90": [
+      -12.43708785933905,
+      -6.1487997756503345
+     ],
+     "ci95": [
+      -13.098764322580564,
+      -5.487123312408822
+     ],
+     "df": 19.0,
+     "p": 6.212558848903503e-05,
+     "point": -9.292943817494692,
+     "se_club": 1.818335769753857,
+     "se_seed": 0.0
+    },
+    "recall_effect": {
+     "ci90": [
+      21.48185256589616,
+      29.484091514345394
+     ],
+     "ci95": [
+      20.639827980674326,
+      30.326116099567223
+     ],
+     "df": 19.000000000000004,
+     "holds": true,
+     "p": 1.0887511524019945e-09,
+     "p_holm": 6.5325069144119675e-09,
+     "point": 25.482972040120778,
+     "se_club": 2.313945723292506,
+     "se_seed": 0.0
+    },
+    "rps test_known19": 0.04740000000000001,
+    "rps test_known25": 0.2913,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   },
+   "mi": {
+    "edge test_known19": {
+     "ci90": [
+      -20.34664178271126,
+      -9.053301772036573
+     ],
+     "ci95": [
+      -21.534967949864797,
+      -7.864975604883033
+     ],
+     "df": 19.0,
+     "p": 0.0002443790255198717,
+     "point": -14.699971777373916,
+     "se_club": 3.265608036417486,
+     "se_seed": 0.0
+    },
+    "edge test_known25": {
+     "ci90": [
+      -23.19819356286179,
+      -14.96769407212759
+     ],
+     "ci95": [
+      -24.064236549643258,
+      -14.101651085346123
+     ],
+     "df": 19.0,
+     "p": 1.6202695188855859e-07,
+     "point": -19.08294381749469,
+     "se_club": 2.379950063955076,
+     "se_seed": 0.0
+    },
+    "recall_effect": {
+     "ci90": [
+      -2.0035236262294682,
+      10.76946770647102
+     ],
+     "ci95": [
+      -3.347544068288803,
+      12.113488148530353
+     ],
+     "df": 19.0,
+     "holds": false,
+     "p": 0.2499796177170978,
+     "p_holm": 0.8646720148928897,
+     "point": 4.382972040120775,
+     "se_club": 3.6934673981064066,
+     "se_seed": 0.0
+    },
+    "rps test_known19": 0.3563,
+    "rps test_known25": 0.3892,
+    "seeds": [
+     42,
+     43,
+     44,
+     45,
+     46
+    ]
+   }
+  }
+ },
+ "shares": {
+  "g2i": {
+   "club_boot95": [
+    31.253892575831742,
+    93.13724633474956
+   ],
+   "fieller95": [
+    49.000000000000085,
+    85.75000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "named_19": 32.1,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 67.91277258566979,
+   "unlock": 21.800000000000004
+  },
+  "g3i": {
+   "club_boot95": [
+    43.65897935394245,
+    99.22866246955533
+   ],
+   "fieller95": [
+    57.00000000000009,
+    91.00000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "named_19": 25.4,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 74.80314960629921,
+   "unlock": 19.0
+  },
+  "l31i": {
+   "club_boot95": [
+    26.346337677867737,
+    82.91667593177374
+   ],
+   "fieller95": [
+    34.25000000000007,
+    76.75000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "named_19": 32.2,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 60.24844720496895,
+   "unlock": 19.400000000000002
+  },
+  "l3i": {
+   "club_boot95": [
+    63.08865983388196,
+    104.50432264052453
+   ],
+   "fieller95": [
+    72.75000000000011,
+    98.00000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "named_19": 38.4,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 85.41666666666666,
+   "unlock": 32.800000000000004
+  },
+  "l70i": {
+   "club_boot95": [
+    77.14956669228663,
+    97.99597193890986
+   ],
+   "fieller95": [
+    81.25000000000011,
+    94.75000000000013
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "named_19": 90.7,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 87.87210584343993,
+   "unlock": 79.7
+  },
+  "mi": {
+   "club_boot95": [
+    16.69228841992667,
+    89.9072147689818
+   ],
+   "fieller95": [
+    31.750000000000078,
+    80.25000000000011
+   ],
+   "fieller_open_high": false,
+   "fieller_open_low": false,
+   "named_19": 24.099999999999998,
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "share": 62.65560165975103,
+   "unlock": 15.099999999999996
+  }
+ },
+ "status": "post hoc: added after blind review 13 on Nov 3, 2026"
+}

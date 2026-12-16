@@ -1,0 +1,2436 @@
+[
+ {
+  "family": "pool contrast",
+  "model": "l31i",
+  "point": 28.1,
+  "ci95": [
+   19.165930865377746,
+   37.03406913462226
+  ],
+  "near_end": 19.165930865377746,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "pool contrast",
+  "model": "l3i",
+  "point": 28.1,
+  "ci95": [
+   18.7367219078154,
+   37.4632780921846
+  ],
+  "near_end": 18.7367219078154,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "pool contrast",
+  "model": "mi",
+  "point": 17.5,
+  "ci95": [
+   5.760708288313871,
+   29.23929171168613
+  ],
+  "near_end": 5.760708288313871,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "pool contrast",
+  "model": "g2i",
+  "point": 21.9,
+  "ci95": [
+   11.380193950362704,
+   32.419806049637295
+  ],
+  "near_end": 11.380193950362704,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "pool contrast",
+  "model": "g3i",
+  "point": 14.500000000000002,
+  "ci95": [
+   4.873445766055212,
+   24.12655423394479
+  ],
+  "near_end": 4.873445766055212,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "pool contrast",
+  "model": "l70i",
+  "point": 78.69999999999999,
+  "ci95": [
+   63.69450411993613,
+   93.70549588006386
+  ],
+  "near_end": 63.69450411993613,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "name effect",
+  "model": "l31i",
+  "point": 12.766666666666666,
+  "ci95": [
+   6.061492874199799,
+   19.47184045913353
+  ],
+  "near_end": 6.061492874199799,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "km": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "names-hidden gap",
+  "model": "l31i",
+  "point": 1.9999999999999991,
+  "ci95": [
+   -2.6514891036417936,
+   6.651489103641792
+  ],
+  "near_end": 2.6514891036417936,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kmr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kmf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "name effect",
+  "model": "l3i",
+  "point": 12.566666666666665,
+  "ci95": [
+   6.705574739444373,
+   18.427758593888957
+  ],
+  "near_end": 6.705574739444373,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "km": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "names-hidden gap",
+  "model": "l3i",
+  "point": 2.500000000000002,
+  "ci95": [
+   -3.253330401644939,
+   8.253330401644943
+  ],
+  "near_end": 3.253330401644939,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kmr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kmf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "name effect",
+  "model": "mi",
+  "point": 2.9,
+  "ci95": [
+   -2.9895173792161294,
+   8.789517379216129
+  ],
+  "near_end": 2.9895173792161294,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "km": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "names-hidden gap",
+  "model": "mi",
+  "point": 5.333333333333334,
+  "ci95": [
+   -0.09281855644323739,
+   10.759485223109905
+  ],
+  "near_end": 0.09281855644323739,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kmr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kmf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "name effect",
+  "model": "g2i",
+  "point": 13.833333333333334,
+  "ci95": [
+   6.586509136309959,
+   21.080157530356708
+  ],
+  "near_end": 6.586509136309959,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "km": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "names-hidden gap",
+  "model": "g2i",
+  "point": -2.4999999999999996,
+  "ci95": [
+   -8.153935262312197,
+   3.1539352623121997
+  ],
+  "near_end": 3.1539352623121997,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kmr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kmf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "name effect",
+  "model": "g3i",
+  "point": 2.833333333333332,
+  "ci95": [
+   -3.04463841624376,
+   8.711305082910425
+  ],
+  "near_end": 3.04463841624376,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "km": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "names-hidden gap",
+  "model": "g3i",
+  "point": -0.6666666666666654,
+  "ci95": [
+   -6.30552584268086,
+   4.972192509347528
+  ],
+  "near_end": 4.972192509347528,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kmr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kmf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "l31i",
+  "point": 29.299999999999997,
+  "ci95": [
+   20.589891831035704,
+   38.010108168964294
+  ],
+  "near_end": 20.589891831035704,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "l31i",
+  "point": 2.5999999999999996,
+  "ci95": [
+   -0.8745327678266933,
+   6.0745327678266925
+  ],
+  "near_end": 0.8745327678266933,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs 2024-25 pool",
+  "model": "l31i",
+  "point": 17.299999999999997,
+  "ci95": [
+   10.508999975099812,
+   24.091000024900186
+  ],
+  "near_end": 10.508999975099812,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "2024-25 pool, 2025-26",
+  "model": "l31i",
+  "point": 0.2999999999999989,
+  "ci95": [
+   -4.135336410142101,
+   4.735336410142099
+  ],
+  "near_end": 4.135336410142101,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2021-22",
+  "model": "l31i",
+  "point": 17.0,
+  "ci95": [
+   9.960465672280904,
+   24.039534327719092
+  ],
+  "near_end": 9.960465672280904,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs League Two",
+  "model": "l31i",
+  "point": 15.6,
+  "ci95": [
+   9.515876628598123,
+   21.684123371401874
+  ],
+  "near_end": 9.515876628598123,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "League Two gap",
+  "model": "l31i",
+  "point": 1.1999999999999984,
+  "ci95": [
+   -3.463363421996748,
+   5.863363421996745
+  ],
+  "near_end": 3.463363421996748,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "fake part",
+  "model": "l31i",
+  "point": -12.5,
+  "ci95": [
+   -22.824914600042177,
+   -2.1750853999578212
+  ],
+  "near_end": 2.1750853999578212,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "l3i",
+  "point": 31.3,
+  "ci95": [
+   20.549082686295606,
+   42.050917313704396
+  ],
+  "near_end": 20.549082686295606,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "l3i",
+  "point": 2.4,
+  "ci95": [
+   -0.844338207271595,
+   5.644338207271595
+  ],
+  "near_end": 0.844338207271595,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs 2024-25 pool",
+  "model": "l3i",
+  "point": 25.4,
+  "ci95": [
+   18.56175062745664,
+   32.23824937254336
+  ],
+  "near_end": 18.56175062745664,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "2024-25 pool, 2025-26",
+  "model": "l3i",
+  "point": 1.2999999999999998,
+  "ci95": [
+   -1.9400409604272375,
+   4.540040960427237
+  ],
+  "near_end": 1.9400409604272375,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2021-22",
+  "model": "l3i",
+  "point": 26.5,
+  "ci95": [
+   17.150456386731637,
+   35.84954361326837
+  ],
+  "near_end": 17.150456386731637,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs League Two",
+  "model": "l3i",
+  "point": 16.9,
+  "ci95": [
+   11.390294234693693,
+   22.409705765306303
+  ],
+  "near_end": 11.390294234693693,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "League Two gap",
+  "model": "l3i",
+  "point": 3.2,
+  "ci95": [
+   0.15062355561880036,
+   6.249376444381199
+  ],
+  "near_end": 0.15062355561880036,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "fake part",
+  "model": "l3i",
+  "point": -11.200000000000001,
+  "ci95": [
+   -17.832660647327803,
+   -4.5673393526721995
+  ],
+  "near_end": 4.5673393526721995,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "mi",
+  "point": 18.8,
+  "ci95": [
+   8.948513650655196,
+   28.6514863493448
+  ],
+  "near_end": 8.948513650655196,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "mi",
+  "point": 2.3999999999999995,
+  "ci95": [
+   -1.8802393503825565,
+   6.680239350382555
+  ],
+  "near_end": 1.8802393503825565,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs 2024-25 pool",
+  "model": "mi",
+  "point": 8.1,
+  "ci95": [
+   2.830300399981577,
+   13.36969960001842
+  ],
+  "near_end": 2.830300399981577,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "2024-25 pool, 2025-26",
+  "model": "mi",
+  "point": 0.10000000000000009,
+  "ci95": [
+   -4.471497444824903,
+   4.671497444824904
+  ],
+  "near_end": 4.471497444824903,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2021-22",
+  "model": "mi",
+  "point": 8.3,
+  "ci95": [
+   2.734358023604855,
+   13.865641976395146
+  ],
+  "near_end": 2.734358023604855,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs League Two",
+  "model": "mi",
+  "point": 2.3999999999999995,
+  "ci95": [
+   -2.066255136239427,
+   6.866255136239426
+  ],
+  "near_end": 2.066255136239427,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "League Two gap",
+  "model": "mi",
+  "point": 1.3000000000000012,
+  "ci95": [
+   -2.6761478804279504,
+   5.276147880427953
+  ],
+  "near_end": 2.6761478804279504,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "fake part",
+  "model": "mi",
+  "point": -15.1,
+  "ci95": [
+   -24.261059082260584,
+   -5.938940917739415
+  ],
+  "near_end": 5.938940917739415,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "g2i",
+  "point": 21.6,
+  "ci95": [
+   11.94582775533057,
+   31.25417224466943
+  ],
+  "near_end": 11.94582775533057,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "g2i",
+  "point": -0.5000000000000004,
+  "ci95": [
+   -5.7362152046160775,
+   4.736215204616077
+  ],
+  "near_end": 4.736215204616077,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs 2024-25 pool",
+  "model": "g2i",
+  "point": 19.3,
+  "ci95": [
+   9.716372665440016,
+   28.883627334559986
+  ],
+  "near_end": 9.716372665440016,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "2024-25 pool, 2025-26",
+  "model": "g2i",
+  "point": -1.1999999999999997,
+  "ci95": [
+   -5.393910102684992,
+   2.9939101026849926
+  ],
+  "near_end": 2.9939101026849926,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2021-22",
+  "model": "g2i",
+  "point": 27.6,
+  "ci95": [
+   20.994315847521534,
+   34.20568415247847
+  ],
+  "near_end": 20.994315847521534,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs League Two",
+  "model": "g2i",
+  "point": 3.8999999999999977,
+  "ci95": [
+   -1.0528539580907035,
+   8.8528539580907
+  ],
+  "near_end": 1.0528539580907035,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "League Two gap",
+  "model": "g2i",
+  "point": -0.30000000000000027,
+  "ci95": [
+   -3.2150274256782367,
+   2.6150274256782358
+  ],
+  "near_end": 2.6150274256782358,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "fake part",
+  "model": "g2i",
+  "point": -18.000000000000004,
+  "ci95": [
+   -26.673863434689938,
+   -9.326136565310069
+  ],
+  "near_end": 9.326136565310069,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "g3i",
+  "point": 16.2,
+  "ci95": [
+   10.462924746571057,
+   21.937075253428944
+  ],
+  "near_end": 10.462924746571057,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "g3i",
+  "point": 0.30000000000000027,
+  "ci95": [
+   -4.339315018368619,
+   4.939315018368619
+  ],
+  "near_end": 4.339315018368619,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs 2024-25 pool",
+  "model": "g3i",
+  "point": 12.8,
+  "ci95": [
+   6.838212074805392,
+   18.76178792519461
+  ],
+  "near_end": 6.838212074805392,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "2024-25 pool, 2025-26",
+  "model": "g3i",
+  "point": -1.2999999999999998,
+  "ci95": [
+   -6.515785469176805,
+   3.915785469176806
+  ],
+  "near_end": 3.915785469176806,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2021-22",
+  "model": "g3i",
+  "point": 17.099999999999998,
+  "ci95": [
+   11.43734160140228,
+   22.762658398597715
+  ],
+  "near_end": 11.43734160140228,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs League Two",
+  "model": "g3i",
+  "point": 6.6000000000000005,
+  "ci95": [
+   0.34826829088070443,
+   12.851731709119296
+  ],
+  "near_end": 0.34826829088070443,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "League Two gap",
+  "model": "g3i",
+  "point": 1.6999999999999988,
+  "ci95": [
+   -6.879574071498236,
+   10.279574071498233
+  ],
+  "near_end": 6.879574071498236,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ur": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "fake part",
+  "model": "g3i",
+  "point": -7.900000000000001,
+  "ci95": [
+   -16.729483416390202,
+   0.9294834163901964
+  ],
+  "near_end": 0.9294834163901964,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44,45,46",
+    "train": "A5000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "l70i",
+  "point": 80.3,
+  "ci95": [
+   68.04960879720574,
+   92.55039120279424
+  ],
+  "near_end": 68.04960879720574,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "l70i",
+  "point": 0.9999999999999996,
+  "ci95": [
+   -2.8250799017100925,
+   4.825079901710091
+  ],
+  "near_end": 2.8250799017100925,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gain vs 2024-25 pool",
+  "model": "l70i",
+  "point": 38.4,
+  "ci95": [
+   24.074816019788408,
+   52.7251839802116
+  ],
+  "near_end": 24.074816019788408,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "2024-25 pool, 2025-26",
+  "model": "l70i",
+  "point": 1.0999999999999996,
+  "ci95": [
+   -2.459399774202501,
+   4.6593997742025
+  ],
+  "near_end": 2.459399774202501,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "pr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2021-22",
+  "model": "l70i",
+  "point": 76.8,
+  "ci95": [
+   63.130579043708934,
+   90.46942095629107
+  ],
+  "near_end": 63.130579043708934,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "kf": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "fake part",
+  "model": "l70i",
+  "point": -40.300000000000004,
+  "ci95": [
+   -50.448393515389,
+   -30.151606484610998
+  ],
+  "near_end": 30.151606484610998,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kf": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   },
+   "uf": {
+    "answers": "A6000 s42,43,44,45,46",
+    "train": "A6000 s42,43,44,45,46"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "q7i",
+  "point": 1.8333333333333326,
+  "ci95": [
+   -1.5109968194622805,
+   5.177663486128946
+  ],
+  "near_end": 1.5109968194622805,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "q7i",
+  "point": 2.6666666666666656,
+  "ci95": [
+   -1.83121522200574,
+   7.1645485553390715
+  ],
+  "near_end": 1.83121522200574,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "q14i",
+  "point": 2.333333333333334,
+  "ci95": [
+   -1.0209888513299126,
+   5.68765551799658
+  ],
+  "near_end": 1.0209888513299126,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "q14i",
+  "point": -1.1666666666666672,
+  "ci95": [
+   -6.949861101254484,
+   4.616527767921149
+  ],
+  "near_end": 4.616527767921149,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "q3",
+  "point": 3.0,
+  "ci95": [
+   -1.015386985168347,
+   7.015386985168346
+  ],
+  "near_end": 1.015386985168347,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "q3",
+  "point": 0.0,
+  "ci95": [
+   -2.899988826347087,
+   2.899988826347087
+  ],
+  "near_end": 2.899988826347087,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2019-20",
+  "model": "o7i",
+  "point": 1.6666666666666663,
+  "ci95": [
+   -1.9619334822270857,
+   5.295266815560418
+  ],
+  "near_end": 1.9619334822270857,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "gap 2025-26",
+  "model": "o7i",
+  "point": 2.3333333333333326,
+  "ci95": [
+   -1.0576905595103707,
+   5.724357226177036
+  ],
+  "near_end": 1.0576905595103707,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "replication NFL",
+  "model": "l31i",
+  "point": 27.0,
+  "ci95": [
+   16.29820924967363,
+   37.701790750326374
+  ],
+  "near_end": 16.29820924967363,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "replication second pair",
+  "model": "l31i",
+  "point": 24.666666666666664,
+  "ci95": [
+   14.072371301359492,
+   35.26096203197383
+  ],
+  "near_end": 14.072371301359492,
+  "includes_zero": false,
+  "cross_answers": true,
+  "cross_training": true,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A6000 s42; A5000 s43,44",
+    "train": "A6000 s42; A5000 s43,44"
+   },
+   "ur": {
+    "answers": "A6000 s42; A5000 s43,44",
+    "train": "A6000 s42; A5000 s43,44"
+   },
+   "uf": {
+    "answers": "A6000 s42; A5000 s43,44",
+    "train": "A6000 s42; A5000 s43,44"
+   }
+  }
+ },
+ {
+  "family": "replication NFL",
+  "model": "l3i",
+  "point": 36.833333333333336,
+  "ci95": [
+   25.16158047325806,
+   48.50508619340861
+  ],
+  "near_end": 25.16158047325806,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "replication second pair",
+  "model": "l3i",
+  "point": 20.833333333333336,
+  "ci95": [
+   11.812437777666517,
+   29.85422888900015
+  ],
+  "near_end": 11.812437777666517,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "replication GRPO",
+  "model": "l31i",
+  "point": 19.833333333333336,
+  "ci95": [
+   10.487852509976559,
+   29.178814156690112
+  ],
+  "near_end": 10.487852509976559,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "uf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "replication result-only GRPO",
+  "model": "l31i",
+  "point": 18.0,
+  "ci95": [
+   9.295379534118986,
+   26.704620465881014
+  ],
+  "near_end": 9.295379534118986,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "ur": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big gain, 3 seeds",
+  "model": "l31i",
+  "point": 12.333333333333332,
+  "ci95": [
+   4.934875891989455,
+   19.73179077467721
+  ],
+  "near_end": 4.934875891989455,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big gap 2025-26, 3 seeds",
+  "model": "l31i",
+  "point": 1.6666666666666663,
+  "ci95": [
+   -2.494346371445815,
+   5.827679704779148
+  ],
+  "near_end": 2.494346371445815,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big inflation, 3 seeds",
+  "model": "l31i",
+  "point": 10.666666666666666,
+  "ci95": [
+   1.0932564949341763,
+   20.24007683839916
+  ],
+  "near_end": 1.0932564949341763,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big gain, 3 seeds",
+  "model": "mi",
+  "point": 8.500000000000002,
+  "ci95": [
+   -0.3632537676833386,
+   17.363253767683343
+  ],
+  "near_end": 0.3632537676833386,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big gap 2025-26, 3 seeds",
+  "model": "mi",
+  "point": -0.3333333333333327,
+  "ci95": [
+   -5.845981547470154,
+   5.179314880803489
+  ],
+  "near_end": 5.179314880803489,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big inflation, 3 seeds",
+  "model": "mi",
+  "point": 8.833333333333334,
+  "ci95": [
+   -1.6402124783425565,
+   19.306879145009226
+  ],
+  "near_end": 1.6402124783425565,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big gain, 3 seeds",
+  "model": "g3i",
+  "point": 10.999999999999998,
+  "ci95": [
+   3.52416332674753,
+   18.475836673252466
+  ],
+  "near_end": 3.52416332674753,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big gap 2025-26, 3 seeds",
+  "model": "g3i",
+  "point": -0.8333333333333331,
+  "ci95": [
+   -6.2971046804428,
+   4.630438013776133
+  ],
+  "near_end": 4.630438013776133,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "big inflation, 3 seeds",
+  "model": "g3i",
+  "point": 11.833333333333332,
+  "ci95": [
+   1.5378779552431776,
+   22.128788711423486
+  ],
+  "near_end": 1.5378779552431776,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "k": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "a": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus real",
+  "model": "l31i",
+  "point": -26.0,
+  "ci95": [
+   -33.71629886388025,
+   -18.28370113611976
+  ],
+  "near_end": 18.28370113611976,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus fake",
+  "model": "l31i",
+  "point": 2.166666666666667,
+  "ci95": [
+   -3.304427196322929,
+   7.637760529656262
+  ],
+  "near_end": 3.304427196322929,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "relabel minus 2024-25",
+  "model": "l31i",
+  "point": -13.666666666666666,
+  "ci95": [
+   -22.15483946032924,
+   -5.1784938730040935
+  ],
+  "near_end": 5.1784938730040935,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "rl": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus real",
+  "model": "l3i",
+  "point": -29.333333333333332,
+  "ci95": [
+   -38.072572421139625,
+   -20.594094245527042
+  ],
+  "near_end": 20.594094245527042,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus fake",
+  "model": "l3i",
+  "point": 1.6666666666666663,
+  "ci95": [
+   -1.5036272930578132,
+   4.8369606263911455
+  ],
+  "near_end": 1.5036272930578132,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "relabel minus 2024-25",
+  "model": "l3i",
+  "point": -4.499999999999999,
+  "ci95": [
+   -11.226228193678569,
+   2.226228193678571
+  ],
+  "near_end": 2.226228193678571,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "rl": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus real",
+  "model": "mi",
+  "point": -12.833333333333336,
+  "ci95": [
+   -22.527623945138785,
+   -3.1390427215278836
+  ],
+  "near_end": 3.1390427215278836,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus fake",
+  "model": "mi",
+  "point": 5.166666666666667,
+  "ci95": [
+   -2.023183746541056,
+   12.35651707987439
+  ],
+  "near_end": 2.023183746541056,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "relabel minus 2024-25",
+  "model": "mi",
+  "point": -7.000000000000001,
+  "ci95": [
+   -12.566959109286998,
+   -1.433040890713002
+  ],
+  "near_end": 1.433040890713002,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "rl": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus real",
+  "model": "g2i",
+  "point": -16.666666666666664,
+  "ci95": [
+   -26.602739256140524,
+   -6.7305940771928086
+  ],
+  "near_end": 6.7305940771928086,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus fake",
+  "model": "g2i",
+  "point": 4.333333333333334,
+  "ci95": [
+   -1.5220256396206742,
+   10.188692306287342
+  ],
+  "near_end": 1.5220256396206742,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "relabel minus 2024-25",
+  "model": "g2i",
+  "point": 1.9999999999999991,
+  "ci95": [
+   -2.8283824162129023,
+   6.8283824162129
+  ],
+  "near_end": 2.8283824162129023,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "rl": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus real",
+  "model": "g3i",
+  "point": -9.0,
+  "ci95": [
+   -17.994338875670596,
+   -0.005661124329403577
+  ],
+  "near_end": 0.005661124329403577,
+  "includes_zero": false,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "wrong-season minus fake",
+  "model": "g3i",
+  "point": 8.5,
+  "ci95": [
+   -0.5618453093936021,
+   17.561845309393604
+  ],
+  "near_end": 0.5618453093936021,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "ws": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "kf": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "relabel minus 2024-25",
+  "model": "g3i",
+  "point": -0.9999999999999996,
+  "ci95": [
+   -6.783296971477452,
+   4.783296971477453
+  ],
+  "near_end": 4.783296971477453,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "rl": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "pr": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "no reasoning, exact",
+  "model": "l31i",
+  "point": -2.9999999999999973,
+  "ci95": [
+   -8.52606085951578,
+   2.5260608595157863
+  ],
+  "near_end": 2.5260608595157863,
+  "includes_zero": true,
+  "cross_answers": false,
+  "cross_training": false,
+  "sides": {
+   "new": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   },
+   "old": {
+    "answers": "A5000 s42,43,44",
+    "train": "A5000 s42,43,44"
+   }
+  }
+ },
+ {
+  "family": "no reasoning, exact",
+  "model": "l70i",
+  "point": -1.3333333333333308,
+  "ci95": [
+   -32.36591002396018,
+   29.69924335729352
+  ],
+  "near_end": 29.69924335729352,
+  "includes_zero": true,
+  "cross_answers": true,
+  "cross_training": true,
+  "sides": {
+   "new": {
+    "answers": "Pro6000 s42,43,44",
+    "train": "Pro6000 s42,43,44"
+   },
+   "old": {
+    "answers": "A6000 s42,43,44",
+    "train": "A6000 s42,43,44"
+   }
+  }
+ }
+]
